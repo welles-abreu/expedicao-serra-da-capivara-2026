@@ -719,6 +719,8 @@
     setText('heroCardTitle', ui('heroCardTitle'));
     setText('heroCardSub', ui('heroCardSub'));
     setText('heroPeriod', isEn ? 'May 1 to 10, 2026' : '01 a 10 de maio de 2026');
+    setText('heroMetaGps', isEn ? 'EXIF GPS & Real Routes' : 'EXIF GPS & Rotas Reais');
+    setText('heroMetaPark', isEn ? 'Serra da Capivara National Park' : 'PARNA Serra da Capivara');
 
     setText('kpiDistance', `${formatInt(mainKm)} km`);
     setText('kpiDistLabel', ui('kpiDistLabel'));
@@ -1394,7 +1396,10 @@
     state.activeChapterIdx = safeIdx;
     const ch = chapters[safeIdx];
 
-    setText('tourCounter', `${ui('tourChapterLabel')} ${safeIdx + 1}/${chapters.length}`);
+    const chLbl = ui('tourChapterLabel');
+    setText('tourCounter', chLbl.includes('{x}')
+      ? chLbl.replace('{x}', String(safeIdx + 1)).replace('{y}', String(chapters.length))
+      : `${chLbl} ${safeIdx + 1}/${chapters.length}`);
     const pct = ((safeIdx + 1) / chapters.length) * 100;
     const bar = document.getElementById('tourProgressBar');
     if (bar) bar.style.width = `${pct}%`;
@@ -1821,10 +1826,13 @@
     const deviations = Array.isArray(cmp.keyDeviations) ? cmp.keyDeviations : [];
     if (deviationsEl) {
       deviationsEl.innerHTML = deviations.map(dev => {
+        const plannedLbl = String(ui('lblPlanned') || '').replace(/:+$/, '');
+        const executedLbl = String(ui('lblExecuted') || '').replace(/:+$/, '');
+        const evidenceLbl = String(ui('lblEvidence') || '').replace(/:+$/, '');
         const bodyHtml = (dev.planned || dev.executed)
           ? `
-            ${dev.planned ? `<p class="deviation-row"><strong>${escapeHtml(ui('lblPlanned'))}:</strong> ${escapeHtml(dev.planned)}</p>` : ''}
-            ${dev.executed ? `<p class="deviation-row"><strong>${escapeHtml(ui('lblExecuted'))}:</strong> ${escapeHtml(dev.executed)}</p>` : ''}
+            ${dev.planned ? `<p class="deviation-row"><strong>${escapeHtml(plannedLbl)}:</strong> ${escapeHtml(dev.planned)}</p>` : ''}
+            ${dev.executed ? `<p class="deviation-row"><strong>${escapeHtml(executedLbl)}:</strong> ${escapeHtml(dev.executed)}</p>` : ''}
           `
           : `<p class="deviation-text">${escapeHtml(dev.description || dev.text || dev.impact || dev.summary || '')}</p>`;
 
@@ -1835,7 +1843,7 @@
             <span class="deviation-badge">${escapeHtml(dev.date || dev.tag || dev.badge || dev.type || (isEn ? 'Field finding' : 'Achado real'))}</span>
             <h3 class="deviation-title">${escapeHtml(dev.title || dev.name || '')}</h3>
             ${bodyHtml}
-            ${evidenceText ? `<div class="deviation-evidence">${escapeHtml(ui('lblEvidence'))}: ${escapeHtml(evidenceText)}</div>` : ''}
+            ${evidenceText ? `<div class="deviation-evidence">${escapeHtml(evidenceLbl)}: ${escapeHtml(evidenceText)}</div>` : ''}
           </article>
         `;
       }).join('');
@@ -2287,29 +2295,29 @@
   }
 
   function initVisualTooltips() {
-    const canHover = window.matchMedia && window.matchMedia('(hover: hover)').matches;
+    document.querySelectorAll('[data-visual-tip]').forEach(container => {
+      const key = container.getAttribute('data-visual-tip');
+      if (!key) return;
 
-    if (canHover) {
-      document.querySelectorAll('[data-visual-tip]').forEach(container => {
-        const key = container.getAttribute('data-visual-tip');
-        if (!key) return;
-
-        container.addEventListener('mouseenter', e => {
-          if (state.tooltip.pinnedKey) return;
-          showTooltip(key, e.clientX, e.clientY, null);
-        });
-
-        container.addEventListener('mousemove', e => {
-          if (state.tooltip.pinnedKey) return;
-          positionTooltip(e.clientX, e.clientY);
-        });
-
-        container.addEventListener('mouseleave', () => {
-          if (state.tooltip.pinnedKey) return;
-          hideTooltip(false);
-        });
+      container.addEventListener('mouseenter', e => {
+        if (state.tooltip.pinnedKey) return;
+        showTooltip(key, e.clientX, e.clientY, null);
       });
-    }
+
+      container.addEventListener('mousemove', e => {
+        if (state.tooltip.pinnedKey) return;
+        if (state.tooltip.key !== key) {
+          showTooltip(key, e.clientX, e.clientY, null);
+        } else {
+          positionTooltip(e.clientX, e.clientY);
+        }
+      });
+
+      container.addEventListener('mouseleave', () => {
+        if (state.tooltip.pinnedKey) return;
+        hideTooltip(false);
+      });
+    });
 
     document.querySelectorAll('[data-visual-tip-trigger]').forEach(btn => {
       const key = btn.getAttribute('data-visual-tip-trigger');

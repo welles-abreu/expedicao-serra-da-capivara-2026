@@ -2842,6 +2842,7 @@ button {
     display: inline-flex;
   }
   .nav-links {
+    display: none;
     position: fixed;
     top: var(--topbar-h);
     left: 0;
@@ -2853,17 +2854,20 @@ button {
     align-items: stretch;
     padding: 16px 24px 24px;
     border-bottom: 1px solid rgba(255, 236, 209, 0.14);
-    transform: translateY(-120%);
+    transform: translateY(-10px);
     opacity: 0;
     pointer-events: none;
+    visibility: hidden;
     transition: transform var(--transition), opacity var(--transition);
     gap: 6px;
     z-index: 999;
   }
   .nav-links.open {
+    display: flex;
     transform: translateY(0);
     opacity: 1;
     pointer-events: auto;
+    visibility: visible;
   }
   .nav-link {
     font-size: 0.95rem;

@@ -6,7 +6,7 @@ Este arquivo consolida o guia operacional definitivo para agentes de IA que prec
 
 ## 1. Contexto e Escopo do Projeto
 
-- **Projeto:** História digital interativa **exclusivamente fotográfica** da viagem rodoviária **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada de **1 a 10 de maio de 2026** (`10 dias`, `4 estados`: `DF · BA · PI · PE`).
+- **Projeto:** História digital interativa **exclusivamente fotográfica e bilíngue (PT | EN)** da viagem rodoviária **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada de **1 a 10 de maio de 2026** (`10 dias`, `4 estados`: `DF · BA · PI · PE`), com seção **História das Atrações Visitadas (`#atracoes`, 10 atrações bilíngues)**, alternância de idioma sem cookies/armazenamento local (`?lang=en`), **tooltips interativos** em cada visual e **Nota Metodológica centralizada** em `infografico.html#reconciliacao`.
 - **Acervo Oficial Publicado:**
   - **161 fotografias** (`156` com GPS original, `5` com sítio inferido por proximidade temporal) em duas resoluções (`web/` e `thumb/`, totalizando **322 JPEGs** e **29,24 MiB** — `~186 KB/foto` em média).
   - **Origem da curadoria:** a partir de **171 fotos originais** no `.zip`, a revisão visual removeu **10 imagens** (5 cenas rupestres sexuais explícitas/sugestivas inadequadas para menores, 4 fotos tremidas/escuras/inutilizáveis e 1 foto com rostos identificáveis de terceiros) e rotacionou **12 vitrines horizontais** de museu em 90°.
@@ -28,11 +28,11 @@ Este arquivo consolida o guia operacional definitivo para agentes de IA que prec
 | **1. Coordenador** | `coordinator` | Planeja pipeline, define contratos JSON/JS, orquestra subagentes em paralelo, gerencia `.gitignore`, aplica cache-busting `?v=`, executa commits e publica via `gh` / GitHub Pages. |
 | **2. Navegador Google Maps** | `browser-maps` | Opera o Google Maps autenticado, contorna a indisponibilidade da Linha do Tempo web via *Planos de viagem* e *Quero visitar*, geocodifica os 11 sítios e valida km/duração oficiais (`3.128 km`). |
 | **3. Engenheiro de Mídia & Rotas** | `media-routes` | Mantém `scripts/process_photos.ps1` e `scripts/fetch_routes.ps1`; extrai GPS/orientação das fotos originais, aplica rotação EXIF antes do resize, aplica rotações manuais, regrava JPEGs sem EXIF binário, remove `device`, gera `web/`/`thumb/` e consulta polilinhas OSRM. |
-| **4. Curador Editorial** | `editorial-curator` | Redige e revisa `data/narrative.json` e `data/narrative.js` (9 capítulos, comparativo Planejado × Executado e destaque humano para Iderlan & Museu Zabelê) com rigor factual e sem PII. |
-| **5. Cartógrafo Front-End** | `frontend-cartographer` | Mantém `index.html`, `app.js` e `styles.css` (mapa Leaflet, fallback SVG offline, Tour Guiado, galeria filtrável das 161 fotos, Lightbox e layout responsivo) consumindo `window.EXPEDICAO_DATA`, `window.EXPEDICAO_ROUTES` e `window.EXPEDICAO_NARRATIVE`. |
-| **6. Arquiteto de Infográfico** | `infographic-architect` | Mantém `infografico.html` **100% autônomo** (zero CDN externa, CSS/SVG/JS inline, compatível com `file://`), além de alinhar `README.md` e `AGENTS.md` com métricas exatas e prompt-modelo copiável/baixável. |
+| **4. Curador Editorial & Atrações** | `editorial-curator` | Redige e revisa `data/narrative.*` (9 capítulos, Planejado × Executado, Iderlan & Museu Zabelê), `data/attractions.*` (**10 atrações bilíngues**) e `data/i18n.*` (dicionários PT/EN e textos de tooltips) sem PII. |
+| **5. Cartógrafo Front-End** | `frontend-cartographer` | Mantém `index.html`, `app.js` e `styles.css` (mapa Leaflet, fallback SVG offline, Tour Guiado, seção `#atracoes`, seletor `PT \| EN` sem cookies nem armazenamento local, tooltips interativos em hover/foco/toque, galeria das 161 fotos e Lightbox) consumindo os wrappers `window.EXPEDICAO_*`. |
+| **6. Arquiteto de Infográfico** | `infographic-architect` | Mantém `infografico.html` **100% autônomo** (zero CDN externa, CSS/SVG/JS inline, bilíngue `PT \| EN` sem cookies/armazenamento local, **tooltips interativos** em 8 visuais, **Nota Metodológica centralizada** em `#reconciliacao` e prompt-modelo copiável/baixável em PT e EN), além de alinhar `README.md` e `AGENTS.md`. |
 | **7. Moderador Visual & Adequação Etária** | `visual-moderator` (×3 em paralelo) | Inspeciona visualmente **todas** as imagens (lotes paralelos) verificando adequação para menores, nitidez/exposição, orientação correta (vitrines/quadros) e ausência de rostos identificáveis de terceiros ou dados sensíveis antes da publicação. |
-| **8. Auditor QA & LGPD** | `qa-auditor` | Audita integridade referencial entre JSON/JS/HTML, valida ausência de tags EXIF binárias nos JPEGs, confirma zero telefones/e-mails/`device`, testa autonomia de `infografico.html`, verifica UTF-8 sem BOM e executa inspeção visual pós-deploy. |
+| **8. Auditor QA & LGPD** | `qa-auditor` | Audita integridade referencial entre JSON/JS/HTML (incluindo `attractions.*` e `i18n.*`), valida ausência de tags EXIF binárias nos JPEGs, confirma zero telefones/e-mails/`device`, testa autonomia e bilíngue `PT \| EN` + tooltips em `index.html` e `infografico.html`, verifica UTF-8 sem BOM e executa inspeção visual pós-deploy. |
 
 ---
 
@@ -56,6 +56,13 @@ Todos os conjuntos de dados consumidos pelo front-end seguem o padrão par **`.j
 - Capítulos editoriais (9 etapas cobrindo 1 a 10/05/2026), tabela comparativa *Planejado × Executado* e destaque especial para **Iderlan & Museu Zabelê**.
 - Referências a `photoId` / `siteId` devem existir em `data/expedicao.json` (zero links quebrados após remoções de moderação).
 
+### 3.4. `data/attractions.js` (`window.EXPEDICAO_ATTRACTIONS`) / `data/attractions.json`
+- Conteúdo editorial da seção **História das Atrações Visitadas** (`#atracoes`): **10 atrações bilíngues (`PT` e `EN`)** com título, subtítulo, localização, período/data, história cultural/científica e referências a fotos/sítios existentes em `data/expedicao.json`.
+
+### 3.5. `data/i18n.js` (`window.EXPEDICAO_I18N`) / `data/i18n.json`
+- Dicionários completos **`PT` / `EN`** para labels de UI, navegação, KPIs, botões, mensagens de filtro/Lightbox e **tooltips interativos** de `index.html`.
+- A alternância de idioma deve manter o estado apenas **em memória + parâmetro de URL `?lang=en`** (`history.replaceState`), **sem cookies e sem armazenamento local do navegador**.
+
 ---
 
 ## 4. Regras Obrigatórias para Qualquer Agente
@@ -65,12 +72,15 @@ Todos os conjuntos de dados consumidos pelo front-end seguem o padrão par **`.j
 3. **Rotação EXIF antes do resize:** Em `scripts/process_photos.ps1`, ler a tag EXIF `Orientation` (valores 1–8) e aplicar `RotateFlip` **antes** de redimensionar para `web/` (`1280 px`, q=78) ou `thumb/` (`420 px`, q=72), aplicando também eventuais rotações manuais de vitrines/quadros.
 4. **Strip EXIF binário obrigatório:** Todo JPEG salvo em `assets/photos/web/` e `assets/photos/thumb/` deve sair **sem** tags EXIF sensíveis (GPS, modelo de câmera, fabricante, data ou autor embutidos no binário).
 5. **Minimização LGPD (Lei nº 13.709/2018):** É **estritamente proibido** incluir números de telefone pessoal (como o do guia Iderlan), e-mails pessoais, campo `device`, documentos, placas identificáveis ou endereços residenciais privados em qualquer arquivo (código, dados, HTML ou documentação). Manter sempre a identificação do Controlador / Canal do Titular (Art. 18) nos rodapés e docs.
-6. **Autonomia total de `infografico.html`:** Proibido inserir `<link>`, `<script src>` ou qualquer URL de CDN externa em `infografico.html`. CSS, SVG e JS devem permanecer inline, com botões funcionais de copiar e baixar o prompt-modelo e compatibilidade com `file://`.
-7. **Codificação UTF-8:** Gravar HTML, CSS, JS, JSON e Markdown em **UTF-8 sem BOM** (`New-Object System.Text.UTF8Encoding($false)`). Scripts `.ps1` mantêm **UTF-8 com BOM** para correta interpretação de acentos no Windows PowerShell 5.1.
-8. **Cache-busting `?v=`:** Ao atualizar `data/*.js`, `app.js` ou `styles.css` em uma publicação, atualizar o parâmetro `?v=` nas referências carregadas por `index.html` para evitar cache obsoleto nos navegadores dos visitantes.
-9. **Alinhamento de rotas (Google Maps × OSRM):** Ao alterar waypoints em `scripts/fetch_routes.ps1`, conferir aderência à quilometragem oficial do Google Maps (`3.128 km` principais).
-10. **Transparência metodológica:** Distinguir sempre *GPS original comprovado* (`156`), *sítio inferido por proximidade temporal* (`5`) e *deslocamentos reconstruídos sem foto no `.zip`*.
-11. **Precisão no PowerShell:** Validar sempre os JSONs gerados com `ConvertFrom-Json` e confirmar `errorsCount -eq 0`. Evitar armadilhas com `.Count` em `OrderedDictionary` e aninhamento em `ConvertTo-Json`.
+6. **Autonomia total de `infografico.html`:** Proibido inserir `<link>`, `<script src>` ou qualquer URL de CDN externa em `infografico.html`. CSS, SVG, JS, dicionários `PT | EN` e prompt-modelo bilíngue devem permanecer inline, com **tooltips interativos**, botões funcionais de copiar/baixar e compatibilidade com `file://`.
+7. **Suporte bilíngue `PT | EN` sem rastreamento:** Manter alternância `PT | EN` estritamente em memória + `?lang=en` (`history.replaceState`), **zero** cookies e **zero** armazenamento local do navegador. Atualizar links cruzados (`index.html` ↔ `infografico.html`) preservando `?lang=en`.
+8. **Tooltips interativos acessíveis:** Todo visual principal deve exibir explicação contextual em hover, foco de teclado e toque (`ⓘ`), sempre contida na viewport e fechada em `mouseleave`, `focusout` ou `Escape`.
+9. **Nota Metodológica centralizada:** Concentrar o detalhamento técnico da reconstrução do trajeto (fim da Linha do Tempo web no Google Maps + 4 fontes verificáveis) em `infografico.html#reconciliacao` para manter `index.html` limpo e fluido.
+10. **Codificação UTF-8:** Gravar HTML, CSS, JS, JSON e Markdown em **UTF-8 sem BOM** (`New-Object System.Text.UTF8Encoding($false)`). Scripts `.ps1` mantêm **UTF-8 com BOM** para correta interpretação de acentos no Windows PowerShell 5.1.
+11. **Cache-busting `?v=`:** Ao atualizar `data/*.js`, `app.js` ou `styles.css` em uma publicação, atualizar o parâmetro `?v=` nas referências carregadas por `index.html` para evitar cache obsoleto nos navegadores dos visitantes.
+12. **Alinhamento de rotas (Google Maps × OSRM):** Ao alterar waypoints em `scripts/fetch_routes.ps1`, conferir aderência à quilometragem oficial do Google Maps (`3.128 km` principais).
+13. **Transparência metodológica:** Distinguir sempre *GPS original comprovado* (`156`), *sítio inferido por proximidade temporal* (`5`) e *deslocamentos reconstruídos sem foto no `.zip`*.
+14. **Precisão no PowerShell:** Validar sempre os JSONs gerados com `ConvertFrom-Json` e confirmar `errorsCount -eq 0`. Evitar armadilhas com `.Count` em `OrderedDictionary` e aninhamento em `ConvertTo-Json`.
 
 ---
 
@@ -105,7 +115,7 @@ $rt  = Get-Content ".\data\routes.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 Select-String -Path '.\data\expedicao.json','.\data\expedicao.js' -Pattern '"device"'
 
 # 4. Checar ausência de BOM UTF-8 nos arquivos principais
-@('index.html','app.js','styles.css','infografico.html','README.md','AGENTS.md','data\expedicao.json','data\expedicao.js','data\routes.json','data\routes.js','data\narrative.js') | ForEach-Object {
+@('index.html','app.js','styles.css','infografico.html','README.md','AGENTS.md','data\expedicao.json','data\expedicao.js','data\routes.json','data\routes.js','data\narrative.js','data\attractions.json','data\attractions.js','data\i18n.json','data\i18n.js') | Where-Object { Test-Path $_ } | ForEach-Object {
   $b = [System.IO.File]::ReadAllBytes((Resolve-Path $_))
   $bom = ($b.Length -ge 3 -and $b[0] -eq 0xEF -and $b[1] -eq 0xBB -and $b[2] -eq 0xBF)
   "{0}: BOM={1}" -f $_, $bom
@@ -148,5 +158,5 @@ gh repo view welles-abreu/expedicao-serra-da-capivara-2026 --web
 ```
 
 Após o push, aguardar o build do GitHub Pages e validar visualmente no navegador:
-1. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/` (mapa, 8 rotas, 161 fotos bem orientadas, filtros, Tour Guiado e Lightbox).
-2. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html` (SVGs nítidos, 8 papéis, layout mobile/desktop, botão *Copiar Prompt Modelo* e download `.md`).
+1. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/` (mapa, 8 rotas, `#atracoes` com 10 atrações bilíngues, seletor `PT | EN` + `?lang=en`, tooltips em cada visual, 161 fotos bem orientadas, filtros, Tour Guiado e Lightbox).
+2. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html` (SVGs nítidos em PT e EN, 8 papéis, Nota Metodológica centralizada em `#reconciliacao`, 8 tooltips interativos, layout mobile/desktop, botão *Copiar Prompt Modelo* e download `.md` no idioma ativo).

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Expedição Serra da Capivara 2026 — Mapa Georreferenciado &amp; Relato Editorial</title>
-  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 161 fotos, 11 sítios, 4 estados, 3.128 km de rotas e a história de Iderlan e do Museu Zabelê." />
+  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 161 fotos, 11 sítios, 4 estados, 3.128 km de rotas, história das atrações e a trajetória de Iderlan e do Museu Zabelê." />
   <meta name="theme-color" content="#1c1614" />
 
   <!-- Tipografia editorial opcional (fallback elegante em CSS) -->
@@ -15,17 +15,17 @@
   <!-- Leaflet 1.9.4 (com fallback offline SVG em app.js) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="styles.css?v=20261219b" />
+  <link rel="stylesheet" href="styles.css?v=20261219c" />
 </head>
 <body>
-  <a class="skip-link" href="#mapa-historia">Pular para o mapa interativo</a>
+  <a class="skip-link" id="skipLink" href="#mapa-historia">Pular para o mapa interativo</a>
 
   <!-- ====================================================================
        1. TOPBAR FIXA
        ==================================================================== -->
   <header class="topbar" id="topbar">
     <div class="topbar-inner">
-      <a href="#topo" class="brand" aria-label="Expedição Serra da Capivara 2026 — Início">
+      <a href="#topo" class="brand" id="brandLink" aria-label="Expedição Serra da Capivara 2026 — Início">
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M2 20h20" />
@@ -33,25 +33,33 @@
             <path d="M8.5 20c0-4 1.5-7 3.5-7s3.5 3 3.5 7" />
           </svg>
         </span>
-        <span>Serra da Capivara <span class="brand-year">· 2026</span></span>
+        <span class="brand-text">Serra da Capivara <span class="brand-year" id="brandSub">· 2026</span></span>
       </a>
 
-      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="7" x2="21" y2="7" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="17" x2="21" y2="17" />
-        </svg>
-      </button>
-
       <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
-        <a href="#mapa-historia" class="nav-link">Mapa &amp; História</a>
-        <a href="#iderlan-zabele" class="nav-link">Iderlan &amp; Zabelê</a>
-        <a href="#comparativo" class="nav-link">Planejado × Executado</a>
+        <a href="#mapa-historia" class="nav-link" id="navMapLink">Mapa &amp; História</a>
+        <a href="#atracoes" class="nav-link" id="navAttractionsLink">Atrações</a>
+        <a href="#iderlan-zabele" class="nav-link" id="navIderlanLink">Iderlan &amp; Zabelê</a>
+        <a href="#comparativo" class="nav-link" id="navCompareLink">Planejado × Executado</a>
         <a href="#galeria" class="nav-link" id="navGalleryLink">Galeria (161)</a>
-        <a href="infografico.html" class="nav-link nav-link-highlight">Infográfico Agêntico</a>
-        <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" class="nav-link nav-link-ghost">GitHub ↗</a>
+        <a href="infografico.html" class="nav-link nav-link-highlight" id="navInfographicLink">Infográfico Agêntico</a>
+        <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" class="nav-link nav-link-ghost" id="navGithubLink">GitHub ↗</a>
       </nav>
+
+      <div class="topbar-actions">
+        <div class="lang-switch" id="langSwitch" role="group" aria-label="Selecionar idioma">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -67,12 +75,12 @@
         <div class="hero-copy">
           <div class="eyebrow">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Expedição Fotográfica Georreferenciada · Maio de 2026</span>
+            <span id="heroEyebrow">Expedição Fotográfica Georreferenciada · Maio de 2026</span>
           </div>
           <h1 class="hero-title" id="hero-title">Expedição Serra da Capivara 2026</h1>
-          <p class="hero-subtitle">O &ldquo;S&rdquo; do Sertão — Brasília · Bahia · Piauí · Pernambuco · Piauí · Brasília</p>
+          <p class="hero-subtitle" id="heroSubtitle">O &ldquo;S&rdquo; do Sertão — Brasília · Bahia · Piauí · Pernambuco · Piauí · Brasília</p>
           <div class="hero-route-line" id="heroRouteLine">
-            <span>01 a 10 de maio de 2026</span>
+            <span id="heroPeriod">01 a 10 de maio de 2026</span>
             <span aria-hidden="true">·</span>
             <span>EXIF GPS &amp; Rotas Reais</span>
             <span aria-hidden="true">·</span>
@@ -81,50 +89,56 @@
           <div class="hero-ctas">
             <button type="button" class="btn btn-primary" id="heroStartTourBtn">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-              Iniciar Tour Guiado
+              <span id="heroCtaTour">Iniciar Tour Guiado</span>
             </button>
-            <a href="#iderlan-zabele" class="btn btn-secondary">
+            <a href="#iderlan-zabele" class="btn btn-secondary" id="heroCtaIderlan">
               Ler História do Iderlan
             </a>
           </div>
         </div>
 
-        <button type="button" class="hero-feature-card" id="heroFeatureCard" aria-label="Ampliar foto da Pedra Furada">
-          <img src="assets/photos/web/20260507_104733.jpg" alt="Boqueirão da Pedra Furada na Serra da Capivara" />
-          <div class="hero-feature-caption">
-            <span class="hero-feature-tag">Ícone do Sertão · 07/05/2026</span>
-            <h2 class="hero-feature-title">Boqueirão da Pedra Furada</h2>
-            <span class="hero-feature-meta">Parque Nacional Serra da Capivara · PI</span>
-          </div>
-        </button>
+        <div class="hero-feature-wrap tip-anchor" data-visual-tip="hero-pedra">
+          <button type="button" class="visual-tip-badge visual-tip-badge-dark" data-visual-tip-trigger="hero-pedra" aria-label="Explicar destaque da Pedra Furada">ⓘ</button>
+          <button type="button" class="hero-feature-card" id="heroFeatureCard" aria-label="Ampliar foto da Pedra Furada">
+            <img src="assets/photos/web/20260507_104733.jpg" alt="Boqueirão da Pedra Furada na Serra da Capivara" />
+            <div class="hero-feature-caption">
+              <span class="hero-feature-tag" id="heroCardEyebrow">Ícone do Sertão · 07/05/2026</span>
+              <h2 class="hero-feature-title" id="heroCardTitle">Boqueirão da Pedra Furada</h2>
+              <span class="hero-feature-meta" id="heroCardSub">Parque Nacional Serra da Capivara · PI</span>
+            </div>
+          </button>
+        </div>
       </div>
 
       <div class="container">
-        <div class="hero-kpis" id="heroKpis" aria-label="Indicadores principais da expedição">
-          <div class="kpi-card">
-            <div class="kpi-value" id="kpiDistance">3.128 km</div>
-            <div class="kpi-label">Rotas principais</div>
-            <div class="kpi-sub">Google Maps (trechos-chave)</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-value" id="kpiStates">4 Estados</div>
-            <div class="kpi-label">DF · BA · PI · PE</div>
-            <div class="kpi-sub">O &ldquo;S&rdquo; pelo Cerrado e Caatinga</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-value" id="kpiPhotos">161 Fotos</div>
-            <div class="kpi-label">Acervo curado</div>
-            <div class="kpi-sub" id="kpiPhotosSub">156 com GPS EXIF · 5 inferidas</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-value" id="kpiSites">11 Sítios</div>
-            <div class="kpi-label">Geocodificados</div>
-            <div class="kpi-sub">Cânions, museus e parques</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-value" id="kpiDays">10 Dias</div>
-            <div class="kpi-label">01 a 10 de maio de 2026</div>
-            <div class="kpi-sub">3.607,1 km com loops OSRM</div>
+        <div class="hero-kpis-wrap tip-anchor" data-visual-tip="hero-kpis">
+          <button type="button" class="visual-tip-badge visual-tip-badge-dark visual-tip-badge-corner" data-visual-tip-trigger="hero-kpis" aria-label="Explicar indicadores principais">ⓘ</button>
+          <div class="hero-kpis" id="heroKpis" aria-label="Indicadores principais da expedição">
+            <div class="kpi-card">
+              <div class="kpi-value" id="kpiDistance">3.128 km</div>
+              <div class="kpi-label" id="kpiDistLabel">Rotas principais</div>
+              <div class="kpi-sub" id="kpiDistSub">Google Maps (trechos-chave)</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-value" id="kpiStates">4 Estados</div>
+              <div class="kpi-label" id="kpiStatesLabel">DF · BA · PI · PE</div>
+              <div class="kpi-sub" id="kpiStatesSub">O &ldquo;S&rdquo; pelo Cerrado e Caatinga</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-value" id="kpiPhotos">161 Fotos</div>
+              <div class="kpi-label" id="kpiPhotosLabel">Acervo curado</div>
+              <div class="kpi-sub" id="kpiPhotosSub">156 com GPS EXIF · 5 inferidas</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-value" id="kpiSites">11 Sítios</div>
+              <div class="kpi-label" id="kpiSitesLabel">Geocodificados</div>
+              <div class="kpi-sub" id="kpiSitesSub">Cânions, museus e parques</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-value" id="kpiDays">10 Dias</div>
+              <div class="kpi-label" id="kpiDaysLabel">01 a 10 de maio de 2026</div>
+              <div class="kpi-sub" id="kpiDaysSub">3.607,1 km com loops OSRM</div>
+            </div>
           </div>
         </div>
       </div>
@@ -138,21 +152,24 @@
         <header class="section-header">
           <div class="eyebrow eyebrow-light">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Cartografia Interativa · 9 Capítulos</span>
+            <span id="mapEyebrow">Cartografia Interativa · 9 Capítulos</span>
           </div>
           <h2 class="section-title" id="map-section-title">Mapa Georreferenciado &amp; Tour Guiado</h2>
-          <p class="section-desc">
+          <p class="section-desc" id="mapSubtitle">
             Percorra os 10 dias da expedição sobre as rotas rodoviárias reais entre Brasília, Barreiras, Bom Jesus, Petrolina e a Serra da Capivara. Clique em qualquer capítulo, sítio ou ponto fotográfico para abrir os detalhes e ampliar a imagem.
           </p>
         </header>
 
         <div class="map-layout">
           <!-- Painel lateral esquerdo -->
-          <aside class="story-panel" aria-label="Capítulos da expedição e controles do tour guiado">
+          <aside class="story-panel tip-anchor" data-visual-tip="tour-panel" aria-label="Capítulos da expedição e controles do tour guiado">
             <div class="tour-controls">
               <div class="tour-controls-top">
-                <span class="tour-label">Tour Guiado</span>
-                <span class="tour-counter" id="tourCounter">Capítulo 1/9</span>
+                <span class="tour-label" id="tourPanelLabel">Tour Guiado</span>
+                <div class="tour-top-right">
+                  <span class="tour-counter" id="tourCounter">Capítulo 1/9</span>
+                  <button type="button" class="visual-tip-badge visual-tip-badge-dark visual-tip-badge-inline" data-visual-tip-trigger="tour-panel" aria-label="Explicar painel de capítulos e tour">ⓘ</button>
+                </div>
               </div>
               <div class="tour-buttons">
                 <button type="button" class="tour-btn" id="tourPrevBtn" aria-label="Capítulo anterior">‹ Anterior</button>
@@ -165,6 +182,7 @@
               <div class="tour-progress-track" aria-hidden="true">
                 <div class="tour-progress-bar" id="tourProgressBar"></div>
               </div>
+              <p class="tour-hint" id="tourHint">Selecione qualquer capítulo para voar até o trecho correspondente no mapa.</p>
             </div>
 
             <ul class="chapters-list" id="chaptersList" role="tablist" aria-label="Lista de capítulos"></ul>
@@ -176,16 +194,16 @@
 
           <!-- Coluna direita: Mapa Leaflet sticky -->
           <div class="map-stage">
-            <div class="map-toolbar">
+            <div class="map-toolbar" data-visual-tip="leaflet-map">
               <div class="map-filter-group" role="group" aria-label="Camadas de dados do mapa">
                 <button type="button" class="map-chip active" id="toggleGpsBtn" aria-pressed="true">
-                  <span aria-hidden="true">●</span> Fotos GPS (<span id="toggleGpsCount">156</span>)
+                  <span aria-hidden="true">●</span> <span id="layerPhotosLabel">Fotos (156)</span>
                 </button>
                 <button type="button" class="map-chip active" id="toggleSitesBtn" aria-pressed="true">
-                  <span aria-hidden="true">◆</span> Sítios (<span id="toggleSitesCount">11</span>)
+                  <span aria-hidden="true">◆</span> <span id="layerSitesLabel">Sítios (11)</span>
                 </button>
                 <button type="button" class="map-chip active" id="toggleCitiesBtn" aria-pressed="true">
-                  <span aria-hidden="true">◉</span> Cidades (<span id="toggleCitiesCount">9</span>)
+                  <span aria-hidden="true">◉</span> <span id="layerCitiesLabel">Cidades (9)</span>
                 </button>
                 <button type="button" class="map-chip map-chip-reset" id="fitRouteBtn">
                   Ver Rota Completa
@@ -193,9 +211,10 @@
               </div>
 
               <div class="map-layer-group" role="group" aria-label="Mapa base">
-                <button type="button" class="map-chip map-chip-layer active" data-layer="satellite">Satélite</button>
-                <button type="button" class="map-chip map-chip-layer" data-layer="topo">Relevo</button>
-                <button type="button" class="map-chip map-chip-layer" data-layer="streets">Ruas</button>
+                <button type="button" class="map-chip map-chip-layer active" data-layer="satellite" id="baseSatBtn">Satélite</button>
+                <button type="button" class="map-chip map-chip-layer" data-layer="topo" id="baseTopoBtn">Relevo</button>
+                <button type="button" class="map-chip map-chip-layer" data-layer="streets" id="baseOsmBtn">Ruas</button>
+                <button type="button" class="visual-tip-badge visual-tip-badge-inline" data-visual-tip-trigger="leaflet-map" aria-label="Explicar mapa interativo">ⓘ</button>
               </div>
             </div>
 
@@ -203,13 +222,15 @@
               <div id="map" role="application" aria-label="Mapa interativo da Expedição Serra da Capivara 2026"></div>
             </div>
 
-            <div class="map-legend" aria-label="Legenda das fases da viagem">
-              <span class="legend-item"><span class="legend-line" style="background:#c2410c"></span> Ida DF→PI</span>
-              <span class="legend-item"><span class="legend-line dashed" style="border-color:#d97706"></span> Cânions (4×4)</span>
-              <span class="legend-item"><span class="legend-line" style="background:#0284c7"></span> Travessia PI→PE</span>
-              <span class="legend-item"><span class="legend-line" style="background:#15803d"></span> Capivara</span>
-              <span class="legend-item"><span class="legend-line dashed" style="border-color:#b91c1c"></span> Circuito Iderlan</span>
-              <span class="legend-item"><span class="legend-line" style="background:#6d28d9"></span> Retorno PI→DF</span>
+            <div class="map-legend" data-visual-tip="map-legend" aria-label="Legenda das fases da viagem">
+              <span class="legend-title" id="legendTitle">Fases da rota:</span>
+              <span class="legend-item"><span class="legend-line" style="background:#c2410c"></span> <span id="legendIda">Ida DF→PI</span></span>
+              <span class="legend-item"><span class="legend-line dashed" style="border-color:#d97706"></span> <span id="legendCanions">Cânions (4×4)</span></span>
+              <span class="legend-item"><span class="legend-line" style="background:#0284c7"></span> <span id="legendTravessia">Travessia PI→PE</span></span>
+              <span class="legend-item"><span class="legend-line" style="background:#15803d"></span> <span id="legendCapivara">Capivara</span></span>
+              <span class="legend-item"><span class="legend-line dashed" style="border-color:#b91c1c"></span> <span id="legendParque">Circuito Iderlan</span></span>
+              <span class="legend-item"><span class="legend-line" style="background:#6d28d9"></span> <span id="legendRetorno">Retorno PI→DF</span></span>
+              <button type="button" class="visual-tip-badge visual-tip-badge-inline legend-tip-btn" data-visual-tip-trigger="map-legend" aria-label="Explicar legenda das fases">ⓘ</button>
             </div>
           </div>
         </div>
@@ -217,7 +238,42 @@
     </section>
 
     <!-- ==================================================================
-         4. SEÇÃO #iderlan-zabele — REPORTAGEM ESPECIAL
+         4. SEÇÃO #atracoes — HISTÓRIA DAS ATRAÇÕES VISITADAS
+         ================================================================== -->
+    <section class="section section-attractions" id="atracoes" aria-labelledby="attractions-title">
+      <div class="container">
+        <header class="section-header">
+          <div class="eyebrow eyebrow-light">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span id="attractionsEyebrow">Patrimônio Geológico, Cultural &amp; Arqueológico · 10 Destaques</span>
+          </div>
+          <h2 class="section-title" id="attractions-title">História das Atrações Visitadas</h2>
+          <p class="section-desc" id="attractionsSubtitle">
+            Conheça a origem, a importância histórica e o contexto cultural de cada cânion, oásis, cidade ribeirinha, museu e sítio arqueológico percorrido durante a expedição.
+          </p>
+        </header>
+
+        <div class="attractions-toolbar">
+          <div class="region-chips" id="attractionsFilters" role="group" aria-label="Filtrar atrações por região">
+            <button type="button" class="day-chip active" data-region="all" id="attrFilterAll">Todas (10)</button>
+            <button type="button" class="day-chip" data-region="sul-piaui" id="attrFilterSul">Sul do Piauí</button>
+            <button type="button" class="day-chip" data-region="sao-francisco" id="attrFilterSaoFrancisco">Vale do São Francisco</button>
+            <button type="button" class="day-chip" data-region="capivara" id="attrFilterCapivara">Serra da Capivara &amp; Museus</button>
+          </div>
+          <div class="visual-tip-pill-wrap">
+            <button type="button" class="visual-tip-badge visual-tip-badge-labeled" data-visual-tip-trigger="attractions-grid" aria-label="Explicar guia histórico das atrações">
+              <span aria-hidden="true">ⓘ</span>
+              <span class="visual-tip-btn-label" id="attrTipBtnLabel">Sobre este guia</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="attractions-grid" id="attractionsGrid" data-visual-tip="attractions-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         5. SEÇÃO #iderlan-zabele — REPORTAGEM ESPECIAL
          ================================================================== -->
     <section class="section section-iderlan" id="iderlan-zabele" aria-labelledby="iderlan-title">
       <div class="container">
@@ -236,24 +292,30 @@
           <aside class="iderlan-aside">
             <figure class="pull-quote">
               <blockquote id="iderlanPullQuote"></blockquote>
-              <figcaption>Relato de campo · Serra da Capivara</figcaption>
+              <figcaption id="iderlanPullCaption">Relato de campo · Serra da Capivara</figcaption>
             </figure>
 
             <button type="button" class="iderlan-portrait-card" id="iderlanFeaturedCard" aria-label="Ampliar foto do Baixão da Pedra Furada">
               <img src="assets/photos/web/20260507_104733.jpg" alt="Boqueirão da Pedra Furada sob o sol da caatinga" />
               <div class="iderlan-portrait-caption">
-                <strong style="color:#fff8ed;display:block;margin-bottom:2px;">Boqueirão da Pedra Furada</strong>
-                <span>07/05/2026 · O encontro entre a pré-história americana e a memória viva de Zabelê.</span>
+                <strong style="color:#fff8ed;display:block;margin-bottom:2px;" id="iderlanPortraitTitle">Boqueirão da Pedra Furada</strong>
+                <span id="iderlanPortraitMeta">07/05/2026 · O encontro entre a pré-história americana e a memória viva de Zabelê.</span>
               </div>
             </button>
           </aside>
         </div>
 
-        <h3 class="iderlan-subhead">Linha do Tempo: Da Pré-História ao Museu Zabelê</h3>
-        <div class="timeline-grid" id="iderlanTimeline"></div>
+        <div class="iderlan-subhead-row">
+          <h3 class="iderlan-subhead" id="iderlanTimelineTitle">Linha do Tempo: Da Pré-História ao Museu Zabelê</h3>
+          <button type="button" class="visual-tip-badge visual-tip-badge-dark visual-tip-badge-inline" data-visual-tip-trigger="iderlan-timeline" aria-label="Explicar linha do tempo">ⓘ</button>
+        </div>
+        <div class="timeline-grid" id="iderlanTimeline" data-visual-tip="iderlan-timeline"></div>
 
-        <h3 class="iderlan-subhead">Os 4 Pilares do Museu Zabelê</h3>
-        <div class="pillars-grid" id="iderlanPillars"></div>
+        <div class="iderlan-subhead-row">
+          <h3 class="iderlan-subhead" id="iderlanPillarsTitle">Os 4 Pilares do Museu Zabelê</h3>
+          <button type="button" class="visual-tip-badge visual-tip-badge-dark visual-tip-badge-inline" data-visual-tip-trigger="iderlan-pillars" aria-label="Explicar 4 pilares do Museu Zabelê">ⓘ</button>
+        </div>
+        <div class="pillars-grid" id="iderlanPillars" data-visual-tip="iderlan-pillars"></div>
 
         <div class="iderlan-cta-banner" id="iderlanCtaBanner">
           <div class="iderlan-cta-copy">
@@ -263,50 +325,55 @@
           <a href="#galeria" class="btn btn-secondary" id="iderlanPhotosBtn">Ver fotos de 07/05/2026</a>
         </div>
 
-        <h3 class="iderlan-subhead">Mosaico Fotográfico · 07/05/2026</h3>
-        <div class="mosaic-grid" id="iderlanMosaic"></div>
+        <div class="iderlan-subhead-row">
+          <h3 class="iderlan-subhead" id="iderlanMosaicTitle">Mosaico Fotográfico · 07/05/2026</h3>
+          <button type="button" class="visual-tip-badge visual-tip-badge-dark visual-tip-badge-inline" data-visual-tip-trigger="iderlan-mosaic" aria-label="Explicar mosaico fotográfico">ⓘ</button>
+        </div>
+        <div class="mosaic-grid" id="iderlanMosaic" data-visual-tip="iderlan-mosaic"></div>
       </div>
     </section>
 
     <!-- ==================================================================
-         5. SEÇÃO #comparativo — PLANEJADO × EXECUTADO
+         6. SEÇÃO #comparativo — PLANEJADO × EXECUTADO
          ================================================================== -->
     <section class="section section-compare" id="comparativo" aria-labelledby="compare-title">
       <div class="container">
         <header class="section-header">
           <div class="eyebrow eyebrow-light">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Auditoria de Campo · 10 Dias</span>
+            <span id="compareEyebrow">Auditoria de Campo · 10 Dias</span>
           </div>
           <h2 class="section-title" id="compare-title">Roteiro Planejado × Expedição Executada</h2>
-          <p class="section-desc">
+          <p class="section-desc" id="compareSubtitle">
             O mapa real da viagem revelou desvios memoráveis, antecipações logísticas e descobertas que nenhum roteiro prévio teria previsto.
           </p>
         </header>
 
-        <div class="methodology-banner" role="note">
-          <div class="methodology-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
-            </svg>
-          </div>
-          <div>
-            <h3>Nota Metodológica</h3>
-            <p id="methodologyNote"></p>
-          </div>
+        <p class="compare-infog-note" id="compareInfogNote">
+          <span id="compareInfogPrefix">Os detalhes de reconciliação entre o plano original e os registros GPS constam no </span>
+          <a href="infografico.html#reconciliacao" id="compareInfogLink">Infográfico Agêntico</a>
+          <span id="compareInfogSuffix">.</span>
+        </p>
+
+        <div class="visual-section-head">
+          <h3 class="visual-subhead" id="compareDeviationsTitle">Principais Desvios &amp; Achados</h3>
+          <button type="button" class="visual-tip-badge visual-tip-badge-inline" data-visual-tip-trigger="deviations-grid" aria-label="Explicar cartões de desvios e achados">ⓘ</button>
         </div>
+        <div class="deviations-grid" id="deviationsGrid" data-visual-tip="deviations-grid"></div>
 
-        <div class="deviations-grid" id="deviationsGrid"></div>
-
-        <div class="table-card">
+        <div class="visual-section-head">
+          <h3 class="visual-subhead" id="compareTableTitle">Comparativo Dia a Dia</h3>
+          <button type="button" class="visual-tip-badge visual-tip-badge-inline" data-visual-tip-trigger="comparison-table" aria-label="Explicar tabela comparativa">ⓘ</button>
+        </div>
+        <div class="table-card" data-visual-tip="comparison-table">
           <div class="table-responsive">
             <table class="compare-table">
               <thead>
                 <tr>
-                  <th style="width:140px;">Dia / Data</th>
-                  <th>Roteiro Planejado</th>
-                  <th>Expedição Executada</th>
-                  <th style="width:145px;">Status</th>
+                  <th style="width:140px;" id="colDay">Dia / Data</th>
+                  <th id="colPlanned">Roteiro Planejado</th>
+                  <th id="colExecuted">Expedição Executada</th>
+                  <th style="width:145px;" id="colStatus">Status</th>
                 </tr>
               </thead>
               <tbody id="comparisonTableBody"></tbody>
@@ -317,17 +384,17 @@
     </section>
 
     <!-- ==================================================================
-         6. SEÇÃO #galeria — FOTOS (161)
+         7. SEÇÃO #galeria — FOTOS (161)
          ================================================================== -->
     <section class="section section-gallery" id="galeria" aria-labelledby="gallery-title">
       <div class="container">
         <header class="section-header">
           <div class="eyebrow eyebrow-light">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Acervo Digital Georreferenciado · 29,24 MiB</span>
+            <span id="galleryEyebrow">Acervo Digital Georreferenciado · 29,24 MiB</span>
           </div>
           <h2 class="section-title" id="gallery-title">Galeria de Fotos</h2>
-          <p class="section-desc">
+          <p class="section-desc" id="gallerySubtitle">
             Explore as 161 fotografias otimizadas para a web (156 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.
           </p>
         </header>
@@ -337,30 +404,33 @@
             <div class="day-chips" id="dayChips" role="group" aria-label="Filtrar por dia"></div>
           </div>
           <div class="filter-row">
-            <label for="siteFilterSelect" class="sr-only">Filtrar por sítio</label>
+            <label for="siteFilterSelect" class="sr-only" id="filterSiteLabel">Filtrar por sítio</label>
             <select id="siteFilterSelect" class="filter-select">
               <option value="all">Todos os sítios (11)</option>
             </select>
 
-            <label for="gallerySearch" class="sr-only">Buscar fotos</label>
+            <label for="gallerySearch" class="sr-only" id="filterSearchLabel">Buscar fotos</label>
             <input type="search" id="gallerySearch" class="filter-search" placeholder="Buscar por arquivo, sítio, cidade ou horário..." />
 
             <label class="filter-check">
               <input type="checkbox" id="gpsOnlyCheck" />
-              <span>Somente GPS original</span>
+              <span id="filterGpsOnlyLabel">Somente GPS original</span>
             </label>
           </div>
         </div>
 
         <div class="gallery-status-bar">
           <span id="galleryCountText">Exibindo 0 de 161 fotos</span>
-          <button type="button" class="gallery-clear-btn" id="clearFiltersBtn" hidden>Limpar filtros</button>
+          <div class="gallery-status-actions">
+            <button type="button" class="gallery-clear-btn" id="clearFiltersBtn" hidden>Limpar filtros</button>
+            <button type="button" class="visual-tip-badge visual-tip-badge-inline" data-visual-tip-trigger="photo-gallery" aria-label="Explicar galeria de fotos">ⓘ</button>
+          </div>
         </div>
 
-        <div class="photo-grid" id="photoGrid"></div>
+        <div class="photo-grid" id="photoGrid" data-visual-tip="photo-gallery"></div>
 
         <div class="gallery-empty" id="galleryEmpty" hidden>
-          <p><strong>Nenhuma foto encontrada</strong> com os filtros atuais. Tente limpar a busca ou escolher outro dia.</p>
+          <p id="galleryEmptyText"><strong>Nenhuma foto encontrada</strong> com os filtros atuais. Tente limpar a busca ou escolher outro dia.</p>
         </div>
 
         <div class="gallery-pagination" id="galleryPagination"></div>
@@ -375,8 +445,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Expedição Serra da Capivara 2026</h4>
-          <p>
+          <h4 id="footerBrandTitle">Expedição Serra da Capivara 2026</h4>
+          <p id="footerTagline">
             Registro editorial e cartográfico independente da viagem realizada entre 1 e 10 de maio de 2026, unindo o Cerrado do Planalto Central, os cânions do sul do Piauí, o Vale do São Francisco e o Parque Nacional Serra da Capivara.
           </p>
           <p style="font-size:0.8rem;color:#9c8d7f;" id="footerSource">
@@ -385,39 +455,40 @@
         </div>
 
         <div>
-          <h4>Navegação</h4>
+          <h4 id="footerNavTitle">Navegação</h4>
           <ul class="footer-links">
-            <li><a href="#mapa-historia">Mapa &amp; Tour Guiado</a></li>
-            <li><a href="#iderlan-zabele">Iderlan &amp; Museu Zabelê</a></li>
-            <li><a href="#comparativo">Planejado × Executado</a></li>
-            <li><a href="#galeria">Galeria (161 fotos)</a></li>
-            <li><a href="infografico.html">Infográfico Agêntico →</a></li>
-            <li><a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">Repositório no GitHub ↗</a></li>
+            <li><a href="#mapa-historia" id="footerNavMap">Mapa &amp; Tour Guiado</a></li>
+            <li><a href="#atracoes" id="footerNavAttractions">História das Atrações</a></li>
+            <li><a href="#iderlan-zabele" id="footerNavIderlan">Iderlan &amp; Museu Zabelê</a></li>
+            <li><a href="#comparativo" id="footerNavCompare">Planejado × Executado</a></li>
+            <li><a href="#galeria" id="footerNavGallery">Galeria (161 fotos)</a></li>
+            <li><a href="infografico.html" id="footerNavInfographic">Infográfico Agêntico →</a></li>
+            <li><a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" id="footerNavGithub">Repositório no GitHub ↗</a></li>
           </ul>
         </div>
 
         <div>
           <div class="lgpd-box">
-            <strong>Aviso de Privacidade &amp; LGPD (Lei nº 13.709/2018)</strong>
+            <strong id="footerLgpdTitle">Aviso de Privacidade &amp; LGPD (Lei nº 13.709/2018)</strong>
             <div id="footerPrivacy">
-              <p>Zero cookies, zero armazenamento local ou de sessão no navegador e zero rastreadores ou ferramentas de análise de audiência. Dados pessoais privados — como telefones, e-mails pessoais e modelo do aparelho fotográfico — foram intencionalmente omitidos desta publicação.</p>
-              <p><strong>Recursos externos:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap e Google Fonts recebem apenas o endereço IP técnico necessário à entrega dos mapas e da tipografia.</p>
-              <p><strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 161 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.</p>
-              <p><strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.</p>
+              <p id="footerLgpdP1">Zero cookies, zero armazenamento local ou de sessão no navegador e zero rastreadores ou ferramentas de análise de audiência. Dados pessoais privados — como telefones, e-mails pessoais e modelo do aparelho fotográfico — foram intencionalmente omitidos desta publicação.</p>
+              <p id="footerLgpdP2"><strong>Recursos externos:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap e Google Fonts recebem apenas o endereço IP técnico necessário à entrega dos mapas e da tipografia.</p>
+              <p id="footerLgpdP3"><strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 161 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.</p>
+              <p id="footerLgpdCtrl"><strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.</p>
             </div>
           </div>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 Expedição Serra da Capivara · Acervo Fotográfico &amp; Cartografia Digital</span>
-        <span>Construído em HTML, CSS &amp; JS puro · Leaflet 1.9.4</span>
+        <span id="footerCopy">© 2026 Expedição Serra da Capivara · Acervo Fotográfico &amp; Cartografia Digital</span>
+        <span id="footerStack">Construído em HTML, CSS &amp; JS puro · Leaflet 1.9.4</span>
       </div>
     </div>
   </footer>
 
   <!-- ====================================================================
-       7. LIGHTBOX MODAL PROFISSIONAL
+       9. LIGHTBOX MODAL PROFISSIONAL
        ==================================================================== -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
     <div class="lightbox-top">
@@ -444,11 +515,18 @@
     </div>
   </div>
 
+  <!-- ====================================================================
+       10. TOOLTIP FLUTUANTE INTERATIVO (EXPLICAÇÃO DE CADA VISUAL)
+       ==================================================================== -->
+  <div id="visualTooltip" class="visual-tooltip" role="tooltip" aria-hidden="true"></div>
+
   <!-- Scripts de dados e aplicação (ordem obrigatória) -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/expedicao.js?v=20261219b"></script>
-  <script src="data/routes.js?v=20261219b"></script>
-  <script src="data/narrative.js?v=20261219b"></script>
-  <script src="app.js?v=20261219b"></script>
+  <script src="data/expedicao.js?v=20261219c"></script>
+  <script src="data/routes.js?v=20261219c"></script>
+  <script src="data/narrative.js?v=20261219c"></script>
+  <script src="data/attractions.js?v=20261219c"></script>
+  <script src="data/i18n.js?v=20261219c"></script>
+  <script src="app.js?v=20261219c"></script>
 </body>
 </html>

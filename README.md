@@ -6,7 +6,7 @@
 ![Acervo](https://img.shields.io/badge/acervo-161%20fotos%20%7C%2029%2C24%20MiB-b45309)
 ![Privacidade](https://img.shields.io/badge/LGPD-conforme%20%280%20EXIF%20%7C%20sem%20PII%29-0369a1)
 
-História digital interativa exclusivamente fotográfica da viagem rodoviária **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada entre **1 e 10 de maio de 2026**, construída com colaboração de **8 papéis agênticos de IA** (incluindo **3 moderadores visuais** em paralelo), extração controlada de coordenadas GPS, geocodificação validada no Google Maps, rotas rodoviárias OSRM e governança estrita de privacidade (LGPD).
+História digital interativa exclusivamente fotográfica e **bilíngue (PT | EN)** da viagem rodoviária **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada entre **1 e 10 de maio de 2026**, construída com colaboração de **8 papéis agênticos de IA** (incluindo **3 moderadores visuais** em paralelo), extração controlada de coordenadas GPS, geocodificação validada no Google Maps, rotas rodoviárias OSRM, **10 histórias das atrações visitadas (`#atracoes`)**, tooltips interativos em cada visual e governança estrita de privacidade (LGPD).
 
 ---
 
@@ -16,7 +16,14 @@ História digital interativa exclusivamente fotográfica da viagem rodoviária *
 - **Infográfico Agêntico & Prompt Modelo:** [https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html](https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html)
 - **Repositório GitHub:** [https://github.com/welles-abreu/expedicao-serra-da-capivara-2026](https://github.com/welles-abreu/expedicao-serra-da-capivara-2026)
 
-> O infográfico (`infografico.html`) é **100% autônomo** (zero CDNs externas, zero cookies, zero analytics) e traz um **prompt-modelo reutilizável** com botões de copiar e baixar (`.md`) para replicar esta arquitetura em novas expedições.
+> O infográfico (`infografico.html`) é **100% autônomo** (zero CDNs externas, zero cookies, zero armazenamento local do navegador e zero analytics), oferece alternância bilíngue **`PT | EN`**, **tooltips interativos** em cada visual, **Nota Metodológica centralizada** (`#reconciliacao`) e traz um **prompt-modelo reutilizável** em Português e Inglês com botões de copiar e baixar (`.md`) para replicar esta arquitetura em novas expedições.
+
+## Recursos de Experiência & Bilíngue (`PT | EN`)
+
+- **História das Atrações Visitadas (`#atracoes`):** nova seção editorial dedicada com **10 atrações bilíngues (PT/EN)** contextualizando os sítios arqueológicos, museus, cânions e paradas culturais visitadas.
+- **Suporte Bilíngue Completo (`PT | EN`) sem cookies:** alternância instantânea entre Português e Inglês em `index.html` e `infografico.html`, mantida apenas em memória + parâmetro `?lang=en` via `history.replaceState` — sem cookies e sem armazenamento local do navegador.
+- **Tooltips Interativos em Cada Visual:** explicações contextuais acessíveis em **hover, foco de teclado e toque** (`ⓘ`) nos principais gráficos, mapas, KPIs, linhas do tempo, tabelas e painéis em ambos os idiomas.
+- **Nota Metodológica Centralizada:** o detalhamento técnico sobre o fim da Linha do Tempo do Google Maps na Web e a triangulação das 4 fontes verificáveis fica concentrado em [`infografico.html#reconciliacao`](https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html#reconciliacao), mantendo a página principal (`index.html`) mais fluida.
 
 ---
 
@@ -40,7 +47,7 @@ O coração humano da viagem acontece em **07/05/2026**, na jornada guiada por *
 | **Metadados EXIF binários** | `0 tags sensíveis` | Validado nos **322 JPEGs** (`161 web + 161 thumb`) — sem GPS, câmera, data ou autor embutidos |
 | **Sítios geocodificados** | `11 sítios` | Coordenadas validadas no Google Maps entre Bom Jesus, SRN e Coronel José Dias |
 | **Extensão rodoviária** | `3.128 km` (Google Maps) | **3.607,1 km** com loops locais (8 rotas OSRM, 1.396 pontos simplificados) |
-| **Arquitetura de construção** | `8 papéis agênticos` | Inclui 3 moderadores visuais em paralelo, auditoria QA/LGPD e verificação no navegador |
+| **Arquitetura de construção** | `8 papéis agênticos` | Inclui 3 moderadores visuais em paralelo, PT/EN, `#atracoes`, tooltips e auditoria LGPD |
 
 ---
 
@@ -63,7 +70,7 @@ Antes da publicação, **3 agentes moderadores visuais** inspecionaram individua
 
 ## Reconciliação Planejado × Executado
 
-> **Nota sobre o Google Maps Timeline na Web:** Ao inspecionar a conta logada no navegador, o Google Maps exibiu a mensagem *"A Linha do Tempo não está mais disponível em navegadores da Web"*. Para contornar essa limitação, os agentes triangularam **4 fontes complementares**: (1) print do roteiro planejado (`Planejamento.docx` + `Roteiro.xlsx`), (2) *Planos de viagem* / *Quero visitar* e geocodificação no Google Maps, (3) coordenadas GPS originais e horários das fotos (extraídos durante o processamento antes da limpeza binária) e (4) distâncias oficiais do Google Maps + geometrias rodoviárias OSRM.
+> **Nota Metodológica Centralizada:** Ao inspecionar a conta logada no navegador, o Google Maps exibiu a mensagem *"A Linha do Tempo não está mais disponível em navegadores da Web"*. O detalhamento técnico completo da triangulação das **4 fontes verificáveis** (lista `Planos de viagem`/locais salvos, geocodificação dos 11 clusters GPS de 156 fotos + 5 inferidas, timestamps das 161 fotos e distâncias Google Maps + OSRM) está centralizado em [`infografico.html#reconciliacao`](https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html#reconciliacao) para manter `index.html` limpo e fluido.
 
 | Data | Trecho / Local | Planejado × Executado | Evidência no Acervo |
 | :--- | :--- | :--- | :--- |
@@ -86,9 +93,9 @@ Antes da publicação, **3 agentes moderadores visuais** inspecionaram individua
 | **1. Coordenador** | `coordinator` | Orquestração paralela, contratos de dados, `.gitignore`, cache-busting e deploy | Estrutura do repo, integração e publicação no GitHub Pages |
 | **2. Navegador (Google Maps)** | `browser-maps` | Contorno ao Timeline web via *Planos de viagem*, geocodificação e rotas | 11 sítios validados e km/duração oficiais |
 | **3. Engenheiro de Mídia & Rotas** | `media-routes` | Extração GPS/orientação, resize, strip EXIF binário, remoção de `device` e OSRM | `scripts/process_photos.ps1`, `scripts/fetch_routes.ps1`, `data/expedicao.*`, `data/routes.*` |
-| **4. Curador Editorial** | `editorial-curator` | Redação dos 9 capítulos, comparativo e reportagem sobre Iderlan & Museu Zabelê | `data/narrative.js` |
-| **5. Cartógrafo Front-End** | `frontend-cartographer` | Mapa interativo, Tour Guiado, galeria filtrável das 161 fotos e Lightbox | `index.html`, `app.js`, `styles.css` |
-| **6. Arquiteto de Infográfico** | `infographic-architect` | Página visual autônoma explicando pipeline, LGPD e prompt-modelo copiável | `infografico.html`, documentação técnica |
+| **4. Curador Editorial & Atrações** | `editorial-curator` | Redação dos 9 capítulos, comparativo, **10 atrações bilíngues**, dicionários PT/EN e reportagem sobre Iderlan & Museu Zabelê | `data/narrative.js`, `data/attractions.js`, `data/i18n.js` |
+| **5. Cartógrafo Front-End** | `frontend-cartographer` | Mapa interativo, Tour Guiado, seção **`#atracoes`**, seletor **`PT \| EN`**, **tooltips**, galeria das 161 fotos e Lightbox | `index.html`, `app.js`, `styles.css` |
+| **6. Arquiteto de Infográfico** | `infographic-architect` | Página visual autônoma bilíngue (`PT \| EN`) com **tooltips**, Nota Metodológica centralizada e prompt-modelo em PT e EN | `infografico.html`, `README.md`, `AGENTS.md` |
 | **7. Moderador Visual & Adequação** | `visual-moderator` (×3) | Inspeção visual paralela das 171 fotos originais (adequação etária, nitidez, rotação, LGPD) | 10 removidas, 12 rotacionadas → 161 aprovadas |
 | **8. Auditor QA & LGPD** | `qa-auditor` | Integridade referencial, checagem de 0 tags EXIF binárias, PII e teste visual real | Auditoria aprovada sem erros e sem dados pessoais expostos |
 
@@ -98,10 +105,10 @@ Antes da publicação, **3 agentes moderadores visuais** inspecionaram individua
 
 ```text
 expedicao-serra-da-capivara-2026/
-├── index.html                  # História interativa (mapa Leaflet, Tour Guiado, galeria e Lightbox)
-├── app.js                      # Lógica interativa do mapa, filtros, Tour Guiado e Lightbox
-├── styles.css                  # Estilos responsivos da história interativa
-├── infografico.html            # Infográfico multiagente 100% autônomo + prompt-modelo copiável
+├── index.html                  # História interativa bilíngue (mapa, #atracoes, PT/EN, tooltips, Lightbox)
+├── app.js                      # Lógica do mapa, filtros, Tour Guiado, #atracoes, PT/EN, tooltips e Lightbox
+├── styles.css                  # Estilos responsivos da história interativa (inclui .lang-switch e .visual-tooltip)
+├── infografico.html            # Infográfico 100% autônomo PT/EN + tooltips + Nota Metodológica + prompt-modelo
 ├── README.md                   # Documentação pública do projeto
 ├── AGENTS.md                   # Guia operacional para agentes de IA
 ├── .gitignore                  # Ignora arquivos .zip brutos e temporários
@@ -115,7 +122,11 @@ expedicao-serra-da-capivara-2026/
 │   ├── routes.json             # 8 trechos rodoviários (Google Maps + OSRM simplificado)
 │   ├── routes.js               # Wrapper window.EXPEDICAO_ROUTES (suporte a file://)
 │   ├── narrative.json          # Narrativa editorial estruturada
-│   └── narrative.js            # Wrapper window.EXPEDICAO_NARRATIVE (9 capítulos + destaques)
+│   ├── narrative.js            # Wrapper window.EXPEDICAO_NARRATIVE (9 capítulos + destaques)
+│   ├── attractions.json        # História das 10 atrações visitadas (bilíngue PT/EN)
+│   ├── attractions.js          # Wrapper window.EXPEDICAO_ATTRACTIONS (suporte a file://)
+│   ├── i18n.json               # Dicionários de tradução PT/EN da interface e tooltips
+│   └── i18n.js                 # Wrapper window.EXPEDICAO_I18N (suporte a file://)
 └── scripts/
     ├── process_photos.ps1      # Extrai GPS/orientação, aplica rotações, remove EXIF e gera web/thumb
     └── fetch_routes.ps1        # Consulta API OSRM e gera data/routes.json e routes.js
@@ -156,7 +167,7 @@ Em conformidade com a **Lei Geral de Proteção de Dados Pessoais (Lei nº 13.70
 - **Remoção do campo `device`:** nenhum dado de modelo de câmera ou fabricante é exposto em `data/expedicao.json` ou `data/expedicao.js`.
 - **Strip de EXIF binário (0 tags sensíveis):** todos os **322 JPEGs publicados** (`161 web + 161 thumb`) passam por regravação limpa, removendo GPS, modelo de câmera, data e autor embutidos nos arquivos de imagem.
 - **Moderação visual de terceiros e adequação etária:** uma fotografia com rostos identificáveis de terceiros e cinco cenas rupestres inadequadas para menores foram excluídas antes da publicação.
-- **Zero cookies e zero analytics:** o site não define cookies, não utiliza `localStorage` para rastreamento e não incorpora scripts de analytics ou publicidade.
+- **Zero cookies, zero armazenamento local e zero analytics:** o site não define cookies, não usa armazenamento local do navegador (a alternância `PT | EN` funciona apenas em memória + `?lang=en` via `history.replaceState`) e não incorpora scripts de analytics ou publicidade.
 - **Transparência sobre provedores externos:**
   - `index.html` carrega recursos externos opcionais de renderização cartográfica e tipografia: **Leaflet** (`unpkg.com`), **Google Fonts** (`fonts.googleapis.com` / `fonts.gstatic.com`) e camadas de mapa (**ArcGIS World Imagery**, **OpenTopoMap** e **OpenStreetMap**), além de links de saída para o Google Maps e o GitHub quando clicados pelo visitante.
   - `infografico.html` é **100% autônomo**: não carrega nenhuma CDN externa, fonte remota, script externo, cookie ou rastreador, funcionando integralmente tanto em `https://` quanto em `file://`.

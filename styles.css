@@ -171,24 +171,25 @@ button {
   max-width: var(--container-max);
   height: 100%;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   text-decoration: none;
   color: var(--ink-on-dark);
   font-family: var(--font-serif);
   font-weight: 600;
-  font-size: 1.05rem;
+  font-size: 0.98rem;
   letter-spacing: -0.01em;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -211,18 +212,21 @@ button {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  flex-wrap: nowrap;
+  min-width: 0;
 }
 
 .nav-link {
   color: rgba(247, 241, 232, 0.86);
   text-decoration: none;
-  font-size: 0.88rem;
+  font-size: 0.81rem;
   font-weight: 500;
-  padding: 8px 12px;
+  padding: 7px 9px;
   border-radius: var(--radius-pill);
   transition: color var(--transition), background var(--transition);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .nav-link:hover,
@@ -235,7 +239,7 @@ button {
   background: linear-gradient(135deg, var(--terra-500), var(--terra-600));
   color: var(--white) !important;
   font-weight: 600;
-  padding: 8px 15px;
+  padding: 7px 11px;
   box-shadow: 0 4px 14px rgba(194, 65, 12, 0.35);
 }
 
@@ -246,7 +250,48 @@ button {
 
 .nav-link-ghost {
   border: 1px solid rgba(247, 241, 232, 0.22);
-  padding: 7px 13px;
+  padding: 6px 10px;
+}
+
+.topbar-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(247, 241, 232, 0.22);
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: rgba(247, 241, 232, 0.78);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  line-height: 1.2;
+  transition: background var(--transition), color var(--transition);
+}
+
+.lang-btn:hover {
+  color: var(--white);
+}
+
+.lang-btn.active {
+  background: linear-gradient(135deg, var(--terra-500), var(--terra-600));
+  color: var(--white);
+  box-shadow: 0 2px 8px rgba(194, 65, 12, 0.4);
 }
 
 .nav-toggle {
@@ -259,6 +304,7 @@ button {
   border-radius: 10px;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
@@ -432,6 +478,13 @@ button {
 }
 
 /* Destaque lateral da Pedra Furada */
+.hero-feature-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  justify-self: end;
+}
+
 .hero-feature-card {
   position: relative;
   border-radius: var(--radius-lg);
@@ -444,8 +497,13 @@ button {
   text-align: left;
   padding: 0;
   width: 100%;
-  max-width: 340px;
-  justify-self: end;
+  display: block;
+}
+
+.hero-kpis-wrap {
+  position: relative;
+  z-index: 2;
+  margin-top: 12px;
 }
 
 .hero-feature-card:hover {
@@ -608,6 +666,19 @@ button {
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 12px;
+}
+
+.tour-top-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tour-hint {
+  margin: 10px 0 0;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: rgba(247, 241, 232, 0.7);
 }
 
 .tour-label {
@@ -1080,6 +1151,16 @@ button {
   color: var(--ink-700);
 }
 
+.legend-title {
+  font-weight: 700;
+  color: var(--ink-900);
+  margin-right: 2px;
+}
+
+.legend-tip-btn {
+  margin-left: auto;
+}
+
 .legend-item {
   display: inline-flex;
   align-items: center;
@@ -1282,6 +1363,289 @@ button {
 }
 
 /* ==========================================================================
+   Seção #atracoes — História das Atrações Visitadas
+   ========================================================================== */
+.section-attractions {
+  background: var(--sand-100);
+  border-bottom: 1px solid var(--sand-200);
+}
+
+.attractions-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.region-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.attractions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.attraction-card {
+  background: var(--white);
+  border: 1px solid var(--sand-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.attraction-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--terra-400);
+}
+
+.attraction-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--canyon-900);
+}
+
+.attraction-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.attraction-card:hover .attraction-media img {
+  transform: scale(1.04);
+}
+
+.attraction-placeholder {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #7c2d12 0%, #9a3412 36%, #0369a1 100%);
+  color: #fff8ed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.attraction-placeholder svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.22;
+  pointer-events: none;
+}
+
+.attraction-placeholder-content {
+  position: relative;
+  z-index: 1;
+  max-width: 340px;
+}
+
+.attraction-placeholder-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(20, 15, 13, 0.45);
+  border: 1px solid rgba(255, 240, 220, 0.28);
+  color: #fed7aa;
+  margin-bottom: 10px;
+}
+
+.attraction-placeholder strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.attraction-placeholder span {
+  display: block;
+  font-size: 0.82rem;
+  color: rgba(255, 248, 237, 0.88);
+  line-height: 1.4;
+}
+
+.attraction-badges {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.attraction-badge-region,
+.attraction-badge-era {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.attraction-badge-region {
+  background: rgba(20, 15, 13, 0.78);
+  color: #fff8ed;
+  border: 1px solid rgba(255, 240, 220, 0.22);
+}
+
+.attraction-badge-region.region-sul-piaui {
+  background: rgba(180, 83, 9, 0.9);
+}
+
+.attraction-badge-region.region-sao-francisco {
+  background: rgba(3, 105, 161, 0.9);
+}
+
+.attraction-badge-region.region-capivara {
+  background: rgba(21, 128, 61, 0.9);
+}
+
+.attraction-badge-era {
+  background: rgba(255, 248, 237, 0.92);
+  color: var(--ink-900);
+}
+
+.attraction-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.attraction-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.attraction-title {
+  font-family: var(--font-serif);
+  font-size: 1.42rem;
+  line-height: 1.2;
+  color: var(--ink-900);
+  margin: 0;
+}
+
+.attraction-subtitle {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--terra-700);
+  margin: 0;
+}
+
+.attraction-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  color: var(--ink-500);
+}
+
+.attraction-prose {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.92rem;
+  line-height: 1.66;
+  color: var(--ink-700);
+}
+
+.attraction-prose p {
+  margin: 0;
+}
+
+.attraction-highlight {
+  background: var(--sand-50);
+  border-left: 3px solid var(--terra-500);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 11px 14px;
+  font-size: 0.85rem;
+  line-height: 1.52;
+  color: var(--ink-700);
+}
+
+.attraction-highlight strong {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--terra-700);
+  margin-bottom: 3px;
+}
+
+.attraction-actions {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.attraction-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 700;
+  border: 1px solid var(--sand-300);
+  background: var(--white);
+  color: var(--ink-900);
+  transition: all var(--transition);
+}
+
+.attraction-btn:hover {
+  border-color: var(--terra-500);
+  color: var(--terra-700);
+  background: var(--terra-soft);
+}
+
+.attraction-btn-primary {
+  background: var(--terra-600);
+  border-color: var(--terra-600);
+  color: var(--white);
+}
+
+.attraction-btn-primary:hover {
+  background: var(--terra-700);
+  border-color: var(--terra-700);
+  color: var(--white);
+}
+
+/* ==========================================================================
    Seção #iderlan-zabele — Reportagem Especial (Revista)
    ========================================================================== */
 .section-iderlan {
@@ -1398,14 +1762,22 @@ button {
 }
 
 /* Subtítulos internos do Iderlan */
+.iderlan-subhead-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 22px;
+}
+
 .iderlan-subhead {
   font-family: var(--font-serif);
   font-size: 1.65rem;
   color: #fff8ed;
-  margin: 0 0 22px;
+  margin: 0;
   display: flex;
   align-items: center;
   gap: 12px;
+  flex: 1;
 }
 
 .iderlan-subhead::after {
@@ -1612,43 +1984,38 @@ button {
   border-bottom: 1px solid var(--sand-200);
 }
 
-.methodology-banner {
+.compare-infog-note {
+  margin: -18px 0 30px;
+  font-size: 0.88rem;
+  color: var(--ink-500);
+  line-height: 1.5;
+}
+
+.compare-infog-note a {
+  color: var(--terra-700);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  margin: 0 3px;
+}
+
+.compare-infog-note a:hover {
+  color: var(--terra-500);
+}
+
+.visual-section-head {
   display: flex;
-  gap: 16px;
-  align-items: flex-start;
-  background: var(--white);
-  border: 1px solid var(--sand-200);
-  border-left: 4px solid var(--river-700);
-  border-radius: var(--radius-md);
-  padding: 18px 22px;
-  margin-bottom: 34px;
-  box-shadow: var(--shadow-sm);
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 14px;
 }
 
-.methodology-icon {
-  flex-shrink: 0;
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: var(--river-soft);
-  color: var(--river-700);
-  display: grid;
-  place-items: center;
-}
-
-.methodology-banner h3 {
-  font-size: 0.92rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--river-700);
-  margin: 0 0 4px;
-}
-
-.methodology-banner p {
+.visual-subhead {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  color: var(--ink-900);
   margin: 0;
-  font-size: 0.92rem;
-  color: var(--ink-700);
-  line-height: 1.58;
 }
 
 .deviations-grid {
@@ -1874,6 +2241,12 @@ button {
   font-size: 0.88rem;
   color: var(--ink-500);
   margin-bottom: 18px;
+}
+
+.gallery-status-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .gallery-clear-btn {
@@ -2328,8 +2701,177 @@ button {
 }
 
 /* ==========================================================================
+   Tooltips Interativos Flutuantes (Explicação de Cada Visual)
+   ========================================================================== */
+.tip-anchor {
+  position: relative;
+}
+
+.visual-tip-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid rgba(154, 52, 18, 0.3);
+  background: rgba(255, 250, 242, 0.92);
+  color: var(--terra-700);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0;
+  transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+  flex-shrink: 0;
+}
+
+.visual-tip-badge:hover,
+.visual-tip-badge:focus-visible,
+.visual-tip-badge[aria-expanded="true"] {
+  background: var(--terra-600);
+  color: var(--white);
+  border-color: var(--terra-600);
+  transform: scale(1.08);
+}
+
+.visual-tip-badge-dark {
+  background: rgba(20, 15, 13, 0.72);
+  color: var(--terra-300);
+  border-color: rgba(245, 158, 11, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.visual-tip-badge-dark:hover,
+.visual-tip-badge-dark:focus-visible,
+.visual-tip-badge-dark[aria-expanded="true"] {
+  background: var(--terra-500);
+  color: var(--white);
+  border-color: var(--terra-300);
+}
+
+.hero-feature-wrap > .visual-tip-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+}
+
+.visual-tip-badge-corner {
+  position: absolute;
+  top: -12px;
+  right: 12px;
+  z-index: 5;
+}
+
+.visual-tip-badge-inline {
+  position: static;
+}
+
+.visual-tip-badge-labeled {
+  width: auto;
+  height: auto;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  gap: 6px;
+  font-size: 0.78rem;
+}
+
+.visual-tip-btn-label {
+  font-weight: 600;
+}
+
+.visual-tooltip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 3000;
+  max-width: min(320px, calc(100vw - 24px));
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  background: rgba(20, 15, 13, 0.96);
+  color: #fff8ed;
+  border: 1px solid rgba(245, 158, 11, 0.42);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.visual-tooltip.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.visual-tooltip-title {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--terra-300);
+  margin: 0 0 4px;
+  line-height: 1.25;
+}
+
+.visual-tooltip-text {
+  display: block;
+  font-size: 0.79rem;
+  line-height: 1.48;
+  color: #f3e8d8;
+  margin: 0;
+}
+
+.visual-tooltip-hint {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.68rem;
+  color: rgba(203, 188, 169, 0.78);
+  letter-spacing: 0.02em;
+}
+
+/* ==========================================================================
    Responsividade
    ========================================================================== */
+@media (max-width: 1180px) {
+  .nav-toggle {
+    display: inline-flex;
+  }
+  .nav-links {
+    position: fixed;
+    top: var(--topbar-h);
+    left: 0;
+    right: 0;
+    background: rgba(20, 15, 13, 0.98);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 16px 24px 24px;
+    border-bottom: 1px solid rgba(255, 236, 209, 0.14);
+    transform: translateY(-120%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--transition), opacity var(--transition);
+    gap: 6px;
+    z-index: 999;
+  }
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .nav-link {
+    font-size: 0.95rem;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+  }
+}
+
 @media (max-width: 1120px) {
   .map-layout {
     grid-template-columns: 1fr;
@@ -2355,42 +2897,11 @@ button {
   .iderlan-aside {
     position: static;
   }
-}
-
-@media (max-width: 1120px) {
-  .nav-toggle {
-    display: inline-flex;
-  }
-  .nav-links {
-    position: fixed;
-    top: var(--topbar-h);
-    left: 0;
-    right: 0;
-    background: rgba(20, 15, 13, 0.98);
-    backdrop-filter: blur(14px);
-    flex-direction: column;
-    align-items: stretch;
-    padding: 16px 24px 24px;
-    border-bottom: 1px solid rgba(255, 236, 209, 0.14);
-    transform: translateY(-120%);
-    opacity: 0;
-    pointer-events: none;
-    transition: transform var(--transition), opacity var(--transition);
-  }
-  .nav-links.open {
-    transform: translateY(0);
-    opacity: 1;
-    pointer-events: auto;
-  }
-  .nav-link {
-    padding: 12px 14px;
-    border-radius: var(--radius-sm);
-  }
   .hero-content {
     grid-template-columns: 1fr;
     gap: 28px;
   }
-  .hero-feature-card {
+  .hero-feature-wrap {
     justify-self: start;
     max-width: 320px;
   }
@@ -2402,6 +2913,13 @@ button {
   }
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .attractions-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
 }
 

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Infográfico Agêntico — Como a Expedição Serra da Capivara 2026 Foi Construída</title>
-  <meta name="description" content="Arquitetura multiagente, reconciliação de fontes, decisões técnicas, governança LGPD e prompt-modelo reutilizável da Expedição Serra da Capivara 2026." />
+  <meta name="description" content="Arquitetura multiagente, reconciliação de fontes, decisões técnicas, governança LGPD, suporte bilíngue PT/EN, tooltips interativos e prompt-modelo reutilizável da Expedição Serra da Capivara 2026." />
   <style>
     :root {
       --charcoal-950: #1c1614;
@@ -64,7 +64,7 @@
     .hero {
       background: linear-gradient(128deg, var(--charcoal-950) 0%, #331e17 48%, var(--terracotta-900) 100%);
       color: #fffaf3;
-      padding: 40px 24px 52px;
+      padding: 40px 24px 54px;
       border-bottom: 5px solid var(--sandstone);
       position: relative;
       overflow: hidden;
@@ -141,6 +141,78 @@
       align-items: center;
     }
 
+    /* ===== LANGUAGE SWITCHER (PT | EN) ===== */
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(255, 250, 243, 0.12);
+      border: 1px solid rgba(255, 250, 243, 0.34);
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .lang-switch button {
+      border: none;
+      background: transparent;
+      color: #f3e8da;
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+      line-height: 1;
+    }
+
+    .lang-switch button:hover {
+      color: #ffffff;
+      background: rgba(255, 250, 243, 0.14);
+    }
+
+    .lang-switch button.active,
+    .lang-switch button[aria-pressed="true"] {
+      background: var(--sandstone);
+      color: #1c1614;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .lang-switch button:focus-visible {
+      outline: 2px solid #fde68a;
+      outline-offset: 2px;
+    }
+
+    .lang-switch-light {
+      background: var(--bg-subtle);
+      border-color: var(--border-strong);
+      margin-left: auto;
+    }
+
+    .lang-switch-light button {
+      color: var(--muted);
+      padding: 5px 10px;
+      font-size: 0.72rem;
+    }
+
+    .lang-switch-light button:hover {
+      color: var(--charcoal-950);
+      background: rgba(28, 22, 20, 0.06);
+    }
+
+    .lang-switch-light button.active,
+    .lang-switch-light button[aria-pressed="true"] {
+      background: var(--terracotta-900);
+      color: #fde68a;
+      box-shadow: none;
+    }
+
+    .lang-switch-light button:focus-visible {
+      outline: 2px solid var(--terracotta-700);
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -179,7 +251,7 @@
       border-color: rgba(255, 250, 243, 0.5);
     }
 
-    /* ===== QUICK NAV ===== */
+    /* ===== QUICK NAV (6 KPIs) ===== */
     .quick-nav {
       max-width: 1200px;
       margin: -22px auto 0;
@@ -192,6 +264,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 14px;
+      position: relative;
     }
 
     .kpi-card {
@@ -244,18 +317,24 @@
     }
 
     .jump-bar {
+      position: sticky;
+      top: 10px;
+      z-index: 25;
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 22px;
       padding: 10px 14px;
-      background: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 252, 247, 0.93);
       border: 1px solid var(--border);
       border-radius: 12px;
       align-items: center;
+      box-shadow: 0 6px 18px rgba(28, 22, 20, 0.07);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
     }
 
-    .jump-bar span {
+    .jump-bar-label {
       font-size: 0.76rem;
       font-weight: 800;
       text-transform: uppercase;
@@ -265,7 +344,7 @@
     }
 
     .jump-bar a {
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       font-weight: 600;
       color: var(--terracotta-900);
       text-decoration: none;
@@ -280,6 +359,128 @@
       color: #fff;
     }
 
+    .jump-bar a.jump-home {
+      background: var(--terracotta-soft);
+      color: var(--terracotta-900);
+      border: 1px solid #fdba74;
+    }
+
+    .jump-bar a.jump-home:hover {
+      background: var(--terracotta-700);
+      border-color: var(--terracotta-700);
+      color: #fff;
+    }
+
+    /* ===== INTERACTIVE VISUAL TOOLTIP & INFO BADGE ===== */
+    [data-visual-tip] {
+      position: relative;
+    }
+
+    .visual-tip-bar {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+
+    .visual-tip-bar--kpi {
+      margin-top: 8px;
+      margin-bottom: 0;
+      justify-content: flex-end;
+    }
+
+    .info-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-sans);
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: var(--terracotta-900);
+      background: rgba(255, 247, 237, 0.94);
+      border: 1px solid #f0cba0;
+      border-radius: 999px;
+      padding: 3px 10px;
+      cursor: help;
+      line-height: 1.3;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    .info-badge:hover,
+    .info-badge:focus-visible {
+      background: var(--terracotta-900);
+      border-color: var(--terracotta-900);
+      color: #fde68a;
+      outline: none;
+      transform: translateY(-1px);
+    }
+
+    .info-badge .info-icon {
+      font-size: 0.85rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .info-badge--inline {
+      vertical-align: middle;
+      margin-left: 8px;
+      padding: 2px 8px;
+      font-size: 0.7rem;
+    }
+
+    .visual-tooltip {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      max-width: min(340px, calc(100vw - 24px));
+      background: rgba(28, 22, 20, 0.96);
+      color: #fffaf3;
+      border: 1px solid rgba(217, 119, 6, 0.65);
+      border-left: 4px solid var(--sandstone);
+      border-radius: 12px;
+      padding: 11px 14px;
+      box-shadow: 0 14px 36px rgba(15, 10, 8, 0.36);
+      font-size: 0.81rem;
+      line-height: 1.48;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease, visibility 0.14s ease;
+    }
+
+    .visual-tooltip.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .visual-tooltip-title {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #fcd34d;
+      margin-bottom: 4px;
+    }
+
+    .visual-tooltip-body {
+      display: block;
+      color: #f3e8da;
+    }
+
+    .visual-hint-strip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
     /* ===== SECTION CARDS ===== */
     .section-card {
       background: var(--surface);
@@ -288,6 +489,7 @@
       padding: 28px;
       box-shadow: var(--shadow);
       margin-bottom: 26px;
+      scroll-margin-top: 72px;
     }
 
     .section-head {
@@ -335,10 +537,77 @@
     }
 
     .section-lead {
-      margin: -4px 0 20px;
+      margin: -4px 0 18px;
       font-size: 0.94rem;
       color: var(--text-secondary);
-      max-width: 900px;
+      max-width: 940px;
+    }
+
+    /* ===== METHODOLOGICAL NOTE (CENTRALIZED IN SECTION 3) ===== */
+    .method-note {
+      margin: 0 0 20px;
+      background: linear-gradient(135deg, #fffaf0 0%, #fef3c7 100%);
+      border: 1px solid #f59e0b;
+      border-left: 5px solid var(--terracotta-700);
+      border-radius: 13px;
+      padding: 18px 20px;
+      color: #45240b;
+      font-size: 0.89rem;
+      line-height: 1.56;
+    }
+
+    .method-note-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .method-note h3 {
+      margin: 0;
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: #7c2d12;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .method-note-pill {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: #7c2d12;
+      color: #fde68a;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .method-note p {
+      margin: 0 0 10px;
+    }
+
+    .method-note ul {
+      margin: 0 0 10px;
+      padding-left: 20px;
+      display: grid;
+      gap: 4px;
+    }
+
+    .method-note li {
+      font-size: 0.86rem;
+    }
+
+    .method-note-foot {
+      margin: 0;
+      padding-top: 9px;
+      border-top: 1px dashed rgba(180, 83, 9, 0.35);
+      font-size: 0.79rem;
+      color: #6b4114;
+      font-style: italic;
     }
 
     /* ===== SVG CONTAINERS ===== */
@@ -348,7 +617,7 @@
       background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 13px;
-      padding: 14px 10px;
+      padding: 12px 12px 14px;
       margin-bottom: 20px;
     }
 
@@ -359,14 +628,24 @@
       display: block;
     }
 
-    .svg-caption {
-      text-align: center;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 8px;
+    /* ===== AGENT CARDS (8) ===== */
+    .agents-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
     }
 
-    /* ===== AGENT CARDS (6) ===== */
+    .agents-header-title {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+
     .agents-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -596,13 +875,16 @@
       border-top: 5px solid var(--terracotta-700);
     }
 
+    .prompt-wrapper {
+      border-radius: 12px;
+    }
+
     .prompt-toolbar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 12px;
       padding: 12px 14px;
       background: var(--charcoal-950);
       color: #f5f0e8;
@@ -634,6 +916,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
+      align-items: center;
     }
 
     .btn-copy {
@@ -728,7 +1011,7 @@
 
     .copy-toast.show { opacity: 1; }
 
-    /* ===== DECISIONS & LGPD TABLE ===== */
+    /* ===== DECISIONS & LGPD ===== */
     .decisions-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
@@ -779,7 +1062,7 @@
       border-radius: 12px;
       padding: 16px 18px;
       display: grid;
-      gap: 6px;
+      gap: 8px;
       font-size: 0.87rem;
       color: #2e1065;
     }
@@ -872,7 +1155,7 @@
       body { background: #fff; }
       .hero { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .prompt-box { max-height: none; overflow: visible; }
-      .jump-bar, .prompt-actions, .hero-actions { display: none; }
+      .jump-bar, .prompt-actions, .hero-actions, .visual-tip-bar, .visual-tooltip, .lang-switch, .info-badge { display: none !important; }
       .section-card { break-inside: avoid; box-shadow: none; }
     }
 
@@ -882,6 +1165,8 @@
       .quick-nav { padding: 0 14px; }
       .container { padding: 22px 14px 48px; }
       .prompt-toolbar { flex-direction: column; align-items: flex-start; }
+      .jump-bar { position: static; }
+      .lang-switch-light { margin-left: 0; }
     }
   </style>
 </head>
@@ -891,77 +1176,98 @@
   <header class="hero">
     <div class="hero-inner">
       <div class="hero-copy">
-        <div class="eyebrow">Arquitetura Agêntica · Engenharia de Viagem Digital</div>
-        <h1>Como a Expedição Serra da Capivara 2026 Foi Construída</h1>
-        <p>
-          De um arquivo <strong>.zip fotográfico</strong>, um print de roteiro, um relato autoral e dados do Google Maps até uma história interativa publicada na web: veja como <strong>8 papéis agênticos</strong> colaboraram em paralelo — incluindo <strong>3 moderadores visuais</strong> — para extrair coordenadas geográficas, reconciliar fontes, moderar o acervo para adequação etária e LGPD, eliminar metadados EXIF binários e validar tudo no navegador.
+        <div class="eyebrow" data-i18n="hero.eyebrow">Arquitetura Agêntica · Engenharia de Viagem Digital</div>
+        <h1 data-i18n="hero.title">Como a Expedição Serra da Capivara 2026 Foi Construída</h1>
+        <p data-i18n-html="hero.subtitle">
+          De um arquivo <strong>.zip fotográfico</strong>, um print de roteiro, um relato autoral e dados do Google Maps até uma história interativa bilíngue (PT/EN) publicada na web: veja como <strong>8 papéis agênticos</strong> colaboraram em paralelo — incluindo <strong>3 moderadores visuais</strong> — para extrair coordenadas geográficas, reconciliar fontes, moderar o acervo para adequação etária e LGPD, eliminar metadados EXIF binários e entregar atrações bilíngues e tooltips interativos.
         </p>
       </div>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="index.html">← Voltar à História Interativa</a>
-        <a class="btn btn-ghost" href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">Repositório GitHub ↗</a>
+        <div class="lang-switch" role="group" aria-label="Selecionar idioma" data-i18n-aria="lang.groupAria">
+          <button type="button" data-lang-btn="pt" aria-pressed="true" class="active">PT</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn-primary" id="hero-back-link" href="index.html" data-i18n="hero.backBtn">← Voltar à História Interativa</a>
+        <a class="btn btn-ghost" href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" data-i18n="hero.githubBtn">Repositório GitHub ↗</a>
       </div>
     </div>
   </header>
 
   <!-- FAIXA DE MÉTRICAS REAIS (6 KPIs) -->
   <div class="quick-nav">
-    <div class="kpi-strip" aria-label="Métricas reais do projeto">
+    <div class="kpi-strip" data-visual-tip="infog-kpis" aria-label="Métricas reais do projeto" data-i18n-aria="kpis.aria">
       <div class="kpi-card k-terra">
-        <div class="kpi-label">Acervo Otimizado</div>
-        <div class="kpi-value">29,24 MiB</div>
-        <div class="kpi-sub">Web 26,40 MiB (1280px) + Thumb 2,83 MiB (420px) · ~186 KB/foto em média</div>
+        <div class="kpi-label" data-i18n="kpi1.label">Acervo Otimizado</div>
+        <div class="kpi-value" data-i18n="kpi1.value">29,24 MiB</div>
+        <div class="kpi-sub" data-i18n="kpi1.sub">Web 26,40 MiB (1280px) + Thumb 2,83 MiB (420px) · ~186 KB/foto em média</div>
       </div>
       <div class="kpi-card k-blue">
-        <div class="kpi-label">Fotografias &amp; GPS</div>
-        <div class="kpi-value">161 Fotos / 156 GPS</div>
-        <div class="kpi-sub">5 com sítio inferido por horário · 0 tags EXIF sensíveis nos 322 JPEGs</div>
+        <div class="kpi-label" data-i18n="kpi2.label">Fotografias &amp; GPS</div>
+        <div class="kpi-value" data-i18n="kpi2.value">161 Fotos / 156 GPS</div>
+        <div class="kpi-sub" data-i18n="kpi2.sub">5 com sítio inferido por horário · 0 tags EXIF sensíveis nos 322 JPEGs</div>
       </div>
       <div class="kpi-card k-amber">
-        <div class="kpi-label">Revisão Visual &amp; LGPD</div>
-        <div class="kpi-value">100% Revisado</div>
-        <div class="kpi-sub">10 removidas · 12 rotacionadas (adequação etária e LGPD)</div>
+        <div class="kpi-label" data-i18n="kpi3.label">Revisão Visual &amp; LGPD</div>
+        <div class="kpi-value" data-i18n="kpi3.value">100% Revisado</div>
+        <div class="kpi-sub" data-i18n="kpi3.sub">10 removidas · 12 rotacionadas (adequação etária e LGPD)</div>
       </div>
       <div class="kpi-card k-green">
-        <div class="kpi-label">Sítios Geocodificados</div>
-        <div class="kpi-value">11 Sítios</div>
-        <div class="kpi-sub">10 dias · 4 estados (DF · BA · PI · PE) · validados no Google Maps</div>
+        <div class="kpi-label" data-i18n="kpi4.label">Sítios Geocodificados</div>
+        <div class="kpi-value" data-i18n="kpi4.value">11 Sítios</div>
+        <div class="kpi-sub" data-i18n="kpi4.sub">10 dias · 4 estados (DF · BA · PI · PE) · 10 atrações bilíngues</div>
       </div>
       <div class="kpi-card k-rose">
-        <div class="kpi-label">Extensão Rodoviária</div>
-        <div class="kpi-value">3.128 km</div>
-        <div class="kpi-sub">Rotas principais Google Maps · 3.607,1 km com loops OSRM</div>
+        <div class="kpi-label" data-i18n="kpi5.label">Extensão Rodoviária</div>
+        <div class="kpi-value" data-i18n="kpi5.value">3.128 km</div>
+        <div class="kpi-sub" data-i18n="kpi5.sub">Rotas principais Google Maps · 3.607,1 km com loops OSRM</div>
       </div>
       <div class="kpi-card k-purple">
-        <div class="kpi-label">Orquestração IA</div>
-        <div class="kpi-value">8 Papéis Agênticos</div>
-        <div class="kpi-sub">Inclui 3 moderadores visuais em paralelo e auditoria LGPD</div>
+        <div class="kpi-label" data-i18n="kpi6.label">Orquestração IA</div>
+        <div class="kpi-value" data-i18n="kpi6.value">8 Papéis Agênticos</div>
+        <div class="kpi-sub" data-i18n="kpi6.sub">Inclui 3 moderadores, PT/EN, atrações e tooltips</div>
       </div>
+    </div>
+    <div class="visual-tip-bar visual-tip-bar--kpi">
+      <button type="button" class="info-badge" data-visual-tip-trigger="infog-kpis" aria-label="Explicar faixa de KPIs" data-i18n-aria="tipAria.kpis">
+        <span class="info-icon" aria-hidden="true">ⓘ</span>
+        <span data-i18n="tip.hintKpis">Passe o mouse ou toque para entender os KPIs</span>
+      </button>
     </div>
   </div>
 
   <main class="container">
-    <!-- Navegação rápida -->
-    <nav class="jump-bar" aria-label="Navegação por seções">
-      <span>Ir para:</span>
-      <a href="#arquitetura">1. Arquitetura Multiagente</a>
-      <a href="#timeline">2. Processo (6 Etapas)</a>
-      <a href="#reconciliacao">3. Reconciliação de Fontes</a>
-      <a href="#prompt-modelo">4. Prompt Modelo Reutilizável</a>
-      <a href="#decisoes">5. Decisões &amp; LGPD</a>
+    <!-- Navegação rápida (sticky, 6 links) -->
+    <nav class="jump-bar" aria-label="Navegação por seções" data-i18n-aria="nav.aria">
+      <span class="jump-bar-label" data-i18n="nav.label">Ir para:</span>
+      <a href="index.html" class="jump-home" id="nav-back-link" data-i18n="nav.home">← História Interativa</a>
+      <a href="#arquitetura" data-i18n="nav.s1">1. Arquitetura</a>
+      <a href="#timeline" data-i18n="nav.s2">2. Processo (6 Etapas)</a>
+      <a href="#reconciliacao" data-i18n="nav.s3">3. Reconciliação</a>
+      <a href="#prompt-modelo" data-i18n="nav.s4">4. Prompt Modelo</a>
+      <a href="#decisoes" data-i18n="nav.s5">5. Decisões &amp; LGPD</a>
+      <div class="lang-switch lang-switch-light" role="group" aria-label="Selecionar idioma" data-i18n-aria="lang.groupAria">
+        <button type="button" data-lang-btn="pt" aria-pressed="true" class="active">PT</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
 
     <!-- SEÇÃO 1 — ARQUITETURA MULTIAGENTE -->
     <section class="section-card" id="arquitetura">
       <div class="section-head">
-        <h2><span class="section-num">1</span>Arquitetura Multiagente</h2>
-        <span class="section-tag">Coordenação Paralela · Separação Clara de Papéis</span>
+        <h2><span class="section-num">1</span><span data-i18n="s1.title">Arquitetura Multiagente</span></h2>
+        <span class="section-tag" data-i18n="s1.tag">Coordenação Paralela · Separação Clara de Papéis</span>
       </div>
-      <p class="section-lead">
-        Em vez de pedir tudo em um único prompt monolítico, o trabalho foi fatiado em <strong>8 papéis especializados</strong> com contratos de dados claros (<code>expedicao.js</code>, <code>routes.js</code> e <code>narrative.js</code>). Isso permitiu extração em PowerShell, navegação autenticada no Google Maps, revisão visual paralela por <strong>3 moderadores</strong>, curadoria editorial, cartografia front-end e infográfico autônomo convergindo para uma auditoria QA/LGPD antes da publicação.
+      <p class="section-lead" data-i18n-html="s1.lead">
+        Em vez de pedir tudo em um único prompt monolítico, o trabalho foi fatiado em <strong>8 papéis especializados</strong> com contratos de dados claros (<code>expedicao.js</code>, <code>routes.js</code>, <code>narrative.js</code>, <code>attractions.js</code> e <code>i18n.js</code>). Isso permitiu extração em PowerShell, navegação autenticada no Google Maps, revisão visual paralela por <strong>3 moderadores</strong>, curadoria editorial bilíngue (PT/EN), cartografia front-end com tooltips e infográfico autônomo convergindo para uma auditoria QA/LGPD antes da publicação.
       </p>
 
-      <div class="svg-wrap" role="img" aria-label="Diagrama SVG da arquitetura multiagente com 8 papéis em fluxo paralelo">
+      <div class="visual-tip-bar">
+        <button type="button" class="info-badge" data-visual-tip-trigger="svg-architecture" aria-label="Explicar diagrama de arquitetura multiagente" data-i18n-aria="tipAria.arch">
+          <span class="info-icon" aria-hidden="true">ⓘ</span>
+          <span data-i18n="tip.btnLabel">Como ler este diagrama</span>
+        </button>
+      </div>
+      <div class="svg-wrap" data-visual-tip="svg-architecture" role="img" aria-label="Diagrama SVG da arquitetura multiagente com 8 papéis em fluxo paralelo" data-i18n-aria="svg1.aria">
         <svg viewBox="0 0 1080 410" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
           <defs>
             <marker id="arr-dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -980,19 +1286,19 @@
 
           <!-- Background lane bands -->
           <rect x="382" y="10" width="382" height="390" rx="14" fill="#f5efe4" stroke="#e2d6c3" stroke-dasharray="5 5"/>
-          <text x="573" y="29" text-anchor="middle" font-size="10" font-weight="800" fill="#7c2d12" letter-spacing="0.8">EXECUÇÃO PARALELA ESPECIALIZADA (6 FRENTES)</text>
+          <text x="573" y="29" text-anchor="middle" font-size="10" font-weight="800" fill="#7c2d12" letter-spacing="0.8" data-svg-i18n="svg1.lane">EXECUÇÃO PARALELA ESPECIALIZADA (6 FRENTES)</text>
 
           <!-- Node 0: Entrada do Usuário -->
           <g filter="url(#card-shadow)">
             <rect x="14" y="127" width="146" height="156" rx="12" fill="#1c1614" stroke="#d97706" stroke-width="2"/>
-            <text x="87" y="153" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fcd34d" letter-spacing="0.5">ENTRADA DO USUÁRIO</text>
+            <text x="87" y="153" text-anchor="middle" font-size="9.5" font-weight="800" fill="#fcd34d" letter-spacing="0.5" data-svg-i18n="svg1.in.title">ENTRADA DO USUÁRIO</text>
             <line x1="30" y1="163" x2="144" y2="163" stroke="#57483e" stroke-width="1"/>
-            <text x="87" y="184" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fffaf3">Arquivo .zip</text>
-            <text x="87" y="199" text-anchor="middle" font-size="9.5" fill="#d6cbc0">171 fotos originais</text>
-            <text x="87" y="221" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fffaf3">Print do Roteiro</text>
-            <text x="87" y="236" text-anchor="middle" font-size="9.5" fill="#d6cbc0">Planejamento + Excel</text>
-            <text x="87" y="256" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fffaf3">Relato + Google Maps</text>
-            <text x="87" y="271" text-anchor="middle" font-size="9.5" fill="#d6cbc0">Notas autorais &amp; conta</text>
+            <text x="87" y="184" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fffaf3" data-svg-i18n="svg1.in.zip">Arquivo .zip</text>
+            <text x="87" y="199" text-anchor="middle" font-size="9.5" fill="#d6cbc0" data-svg-i18n="svg1.in.zipSub">171 fotos originais</text>
+            <text x="87" y="221" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fffaf3" data-svg-i18n="svg1.in.plan">Print do Roteiro</text>
+            <text x="87" y="236" text-anchor="middle" font-size="9.5" fill="#d6cbc0" data-svg-i18n="svg1.in.planSub">Planejamento + Excel</text>
+            <text x="87" y="256" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fffaf3" data-svg-i18n="svg1.in.notes">Relato + Google Maps</text>
+            <text x="87" y="271" text-anchor="middle" font-size="9.5" fill="#d6cbc0" data-svg-i18n="svg1.in.notesSub">Notas autorais &amp; conta</text>
           </g>
 
           <!-- Arrow 0 -> 1 -->
@@ -1003,12 +1309,12 @@
             <rect x="192" y="137" width="164" height="136" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2.2"/>
             <rect x="192" y="137" width="164" height="26" rx="11" fill="#c2410c"/>
             <rect x="192" y="153" width="164" height="10" fill="#c2410c"/>
-            <text x="274" y="154" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff" letter-spacing="0.4">1. COORDENADOR</text>
-            <text x="274" y="183" text-anchor="middle" font-size="11" font-weight="800" fill="#1c1614">Orquestração &amp; Pipeline</text>
-            <text x="274" y="203" text-anchor="middle" font-size="9.5" fill="#443a34">• Define contratos JSON/JS</text>
-            <text x="274" y="219" text-anchor="middle" font-size="9.5" fill="#443a34">• Dispara 8 papéis agênticos</text>
-            <text x="274" y="235" text-anchor="middle" font-size="9.5" fill="#443a34">• Integra entregas &amp; Git</text>
-            <text x="274" y="255" text-anchor="middle" font-size="9" font-weight="700" fill="#9a3412">GitHub Pages + Cache-Busting</text>
+            <text x="274" y="154" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff" letter-spacing="0.4" data-svg-i18n="svg1.n1.title">1. COORDENADOR</text>
+            <text x="274" y="183" text-anchor="middle" font-size="11" font-weight="800" fill="#1c1614" data-svg-i18n="svg1.n1.sub">Orquestração &amp; Pipeline</text>
+            <text x="274" y="203" text-anchor="middle" font-size="9.5" fill="#443a34" data-svg-i18n="svg1.n1.b1">• Define contratos JSON/JS</text>
+            <text x="274" y="219" text-anchor="middle" font-size="9.5" fill="#443a34" data-svg-i18n="svg1.n1.b2">• Dispara 8 papéis agênticos</text>
+            <text x="274" y="235" text-anchor="middle" font-size="9.5" fill="#443a34" data-svg-i18n="svg1.n1.b3">• Integra entregas &amp; Git</text>
+            <text x="274" y="255" text-anchor="middle" font-size="9" font-weight="700" fill="#9a3412" data-svg-i18n="svg1.n1.foot">GitHub Pages + Cache-Busting</text>
           </g>
 
           <!-- Fan-out arrows from 1 to 2..7 -->
@@ -1023,48 +1329,48 @@
           <g filter="url(#card-shadow)">
             <rect x="402" y="40" width="342" height="48" rx="9" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.7"/>
             <rect x="402" y="40" width="8" height="48" rx="4" fill="#0369a1"/>
-            <text x="420" y="59" font-size="9.8" font-weight="800" fill="#0369a1">2. NAVEGADOR GOOGLE MAPS (browser-maps)</text>
-            <text x="420" y="75" font-size="9.1" fill="#1e293b">Planos de viagem · geocodifica 11 sítios · 3.128 km oficiais</text>
+            <text x="420" y="59" font-size="9.8" font-weight="800" fill="#0369a1" data-svg-i18n="svg1.n2.title">2. NAVEGADOR GOOGLE MAPS (browser-maps)</text>
+            <text x="420" y="75" font-size="9.1" fill="#1e293b" data-svg-i18n="svg1.n2.sub">Planos de viagem · geocodifica 11 sítios · 3.128 km oficiais</text>
           </g>
 
           <!-- Node 3: Engenheiro de Mídia & Rotas -->
           <g filter="url(#card-shadow)">
             <rect x="402" y="98" width="342" height="48" rx="9" fill="#fef3c7" stroke="#b45309" stroke-width="1.7"/>
             <rect x="402" y="98" width="8" height="48" rx="4" fill="#b45309"/>
-            <text x="420" y="117" font-size="9.8" font-weight="800" fill="#b45309">3. ENGENHEIRO DE MÍDIA &amp; ROTAS (media-routes)</text>
-            <text x="420" y="133" font-size="9.1" fill="#1e293b">161 fotos (29,24 MiB) · strip EXIF binário · sem device · OSRM</text>
+            <text x="420" y="117" font-size="9.8" font-weight="800" fill="#b45309" data-svg-i18n="svg1.n3.title">3. ENGENHEIRO DE MÍDIA &amp; ROTAS (media-routes)</text>
+            <text x="420" y="133" font-size="9.1" fill="#1e293b" data-svg-i18n="svg1.n3.sub">161 fotos (29,24 MiB) · strip EXIF binário · sem device · OSRM</text>
           </g>
 
           <!-- Node 4: Moderadores Visuais (3 em paralelo) -->
           <g filter="url(#card-shadow)">
             <rect x="402" y="156" width="342" height="48" rx="9" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.9"/>
             <rect x="402" y="156" width="8" height="48" rx="4" fill="#0f766e"/>
-            <text x="420" y="175" font-size="9.8" font-weight="800" fill="#115e59">4. MODERADOR VISUAL &amp; ADEQUAÇÃO (×3 agentes)</text>
-            <text x="420" y="191" font-size="9.1" fill="#134e4a">Revisa 171 fotos · remove 10 · rotaciona 12 vitrines (90°)</text>
+            <text x="420" y="175" font-size="9.8" font-weight="800" fill="#115e59" data-svg-i18n="svg1.n4.title">4. MODERADOR VISUAL &amp; ADEQUAÇÃO (×3 agentes)</text>
+            <text x="420" y="191" font-size="9.1" fill="#134e4a" data-svg-i18n="svg1.n4.sub">Revisa 171 fotos · remove 10 · rotaciona 12 vitrines (90°)</text>
           </g>
 
           <!-- Node 5: Curador Editorial -->
           <g filter="url(#card-shadow)">
             <rect x="402" y="214" width="342" height="48" rx="9" fill="#ffe4e6" stroke="#be123c" stroke-width="1.7"/>
             <rect x="402" y="214" width="8" height="48" rx="4" fill="#be123c"/>
-            <text x="420" y="233" font-size="9.8" font-weight="800" fill="#9f1239">5. CURADOR EDITORIAL (editorial-curator)</text>
-            <text x="420" y="249" font-size="9.1" fill="#1e293b">9 capítulos · comparativo · Iderlan &amp; Museu Zabelê (sem PII)</text>
+            <text x="420" y="233" font-size="9.8" font-weight="800" fill="#9f1239" data-svg-i18n="svg1.n5.title">5. CURADOR EDITORIAL &amp; ATRAÇÕES (editorial-curator)</text>
+            <text x="420" y="249" font-size="9.1" fill="#1e293b" data-svg-i18n="svg1.n5.sub">9 capítulos · 10 atrações PT/EN · Iderlan &amp; Museu Zabelê</text>
           </g>
 
           <!-- Node 6: Cartógrafo Front-End -->
           <g filter="url(#card-shadow)">
             <rect x="402" y="272" width="342" height="48" rx="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.7"/>
             <rect x="402" y="272" width="8" height="48" rx="4" fill="#15803d"/>
-            <text x="420" y="291" font-size="9.8" font-weight="800" fill="#166534">6. CARTÓGRAFO FRONT-END (frontend-cartographer)</text>
-            <text x="420" y="307" font-size="9.1" fill="#1e293b">Mapa Leaflet · Tour Guiado · galeria 161 fotos · Lightbox</text>
+            <text x="420" y="291" font-size="9.8" font-weight="800" fill="#166534" data-svg-i18n="svg1.n6.title">6. CARTÓGRAFO FRONT-END (frontend-cartographer)</text>
+            <text x="420" y="307" font-size="9.1" fill="#1e293b" data-svg-i18n="svg1.n6.sub">Leaflet · PT/EN · #atracoes · tooltips · 161 fotos</text>
           </g>
 
           <!-- Node 7: Arquiteto de Infográfico -->
           <g filter="url(#card-shadow)">
             <rect x="402" y="330" width="342" height="48" rx="9" fill="#e2e8f0" stroke="#334155" stroke-width="1.7"/>
             <rect x="402" y="330" width="8" height="48" rx="4" fill="#334155"/>
-            <text x="420" y="349" font-size="9.8" font-weight="800" fill="#1e293b">7. ARQUITETO DE INFOGRÁFICO (infographic-architect)</text>
-            <text x="420" y="365" font-size="9.1" fill="#334155">infografico.html 100% autônomo · zero CDN · prompt copiável</text>
+            <text x="420" y="349" font-size="9.8" font-weight="800" fill="#1e293b" data-svg-i18n="svg1.n7.title">7. ARQUITETO DE INFOGRÁFICO (infographic-architect)</text>
+            <text x="420" y="365" font-size="9.1" fill="#334155" data-svg-i18n="svg1.n7.sub">Autônomo · zero CDN · PT/EN · tooltips · prompt copiável</text>
           </g>
 
           <!-- Converge arrows from 2..7 to 8 -->
@@ -1080,13 +1386,13 @@
             <rect x="800" y="127" width="166" height="156" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2.2"/>
             <rect x="800" y="127" width="166" height="26" rx="11" fill="#6d28d9"/>
             <rect x="800" y="143" width="166" height="10" fill="#6d28d9"/>
-            <text x="883" y="144" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff" letter-spacing="0.4">8. AUDITOR QA &amp; LGPD</text>
-            <text x="883" y="173" text-anchor="middle" font-size="10.8" font-weight="800" fill="#2e1065">qa-auditor + Coordenador</text>
-            <text x="883" y="194" text-anchor="middle" font-size="9.4" fill="#3b0764">• Integridade referencial</text>
-            <text x="883" y="210" text-anchor="middle" font-size="9.4" fill="#3b0764">• 0 EXIF nos 322 JPEGs</text>
-            <text x="883" y="226" text-anchor="middle" font-size="9.4" fill="#3b0764">• 0 PII / 0 CDNs (infogr.)</text>
-            <text x="883" y="242" text-anchor="middle" font-size="9.4" fill="#3b0764">• Teste visual no browser</text>
-            <text x="883" y="265" text-anchor="middle" font-size="9.2" font-weight="800" fill="#6d28d9">✓ Aprovado p/ Publicação</text>
+            <text x="883" y="144" text-anchor="middle" font-size="9.5" font-weight="800" fill="#ffffff" letter-spacing="0.4" data-svg-i18n="svg1.n8.title">8. AUDITOR QA &amp; LGPD</text>
+            <text x="883" y="173" text-anchor="middle" font-size="10.8" font-weight="800" fill="#2e1065" data-svg-i18n="svg1.n8.sub">qa-auditor + Coordenador</text>
+            <text x="883" y="194" text-anchor="middle" font-size="9.4" fill="#3b0764" data-svg-i18n="svg1.n8.b1">• Integridade referencial</text>
+            <text x="883" y="210" text-anchor="middle" font-size="9.4" fill="#3b0764" data-svg-i18n="svg1.n8.b2">• 0 EXIF nos 322 JPEGs</text>
+            <text x="883" y="226" text-anchor="middle" font-size="9.4" fill="#3b0764" data-svg-i18n="svg1.n8.b3">• 0 PII / 0 CDNs (infogr.)</text>
+            <text x="883" y="242" text-anchor="middle" font-size="9.4" fill="#3b0764" data-svg-i18n="svg1.n8.b4">• Teste PT/EN &amp; tooltips</text>
+            <text x="883" y="265" text-anchor="middle" font-size="9.2" font-weight="800" fill="#6d28d9" data-svg-i18n="svg1.n8.foot">✓ Aprovado p/ Publicação</text>
           </g>
 
           <!-- Final Output Arrow -->
@@ -1095,128 +1401,135 @@
           <!-- Final Delivery Badge -->
           <g filter="url(#card-shadow)">
             <rect x="992" y="141" width="76" height="128" rx="11" fill="#15803d" stroke="#14532d" stroke-width="1.5"/>
-            <text x="1030" y="169" text-anchor="middle" font-size="9" font-weight="800" fill="#dcfce7">NO AR</text>
+            <text x="1030" y="169" text-anchor="middle" font-size="9" font-weight="800" fill="#dcfce7" data-svg-i18n="svg1.out.live">NO AR</text>
             <text x="1030" y="190" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">GitHub</text>
             <text x="1030" y="204" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">Pages</text>
             <line x1="1006" y1="215" x2="1054" y2="215" stroke="#86efac" stroke-width="1"/>
             <text x="1030" y="232" text-anchor="middle" font-size="8.6" fill="#ecfdf5">index.html</text>
-            <text x="1030" y="246" text-anchor="middle" font-size="8.6" fill="#ecfdf5">infografico</text>
-            <text x="1030" y="260" text-anchor="middle" font-size="8.6" fill="#ecfdf5">docs .md</text>
+            <text x="1030" y="246" text-anchor="middle" font-size="8.6" fill="#ecfdf5" data-svg-i18n="svg1.out.info">infografico</text>
+            <text x="1030" y="260" text-anchor="middle" font-size="8.6" fill="#ecfdf5" data-svg-i18n="svg1.out.docs">docs .md</text>
           </g>
         </svg>
       </div>
 
       <!-- 8 Cards Detalhados -->
-      <div class="agents-grid">
+      <div class="agents-header-row">
+        <span class="agents-header-title" data-i18n="agents.groupLabel">Detalhamento dos 8 Papéis Agênticos</span>
+        <button type="button" class="info-badge" data-visual-tip-trigger="agent-cards" aria-label="Explicar cards dos 8 papéis agênticos" data-i18n-aria="tipAria.cards">
+          <span class="info-icon" aria-hidden="true">ⓘ</span>
+          <span data-i18n="tip.btnCards">Sobre os 8 papéis</span>
+        </button>
+      </div>
+      <div class="agents-grid" data-visual-tip="agent-cards">
         <article class="agent-card a-terra">
           <div class="badge-row">
-            <span class="agent-badge b-terra">Papel 1 · Orquestração</span>
+            <span class="agent-badge b-terra" data-i18n="a1.badge">Papel 1 · Orquestração</span>
             <span class="agent-id">coordinator</span>
           </div>
-          <h3>Agente Coordenador</h3>
-          <p>Planejou a arquitetura ponta a ponta, definiu contratos JSON/JS, disparou os subagentes em paralelo, integrou entregas e executou a publicação no GitHub Pages com cache-busting.</p>
+          <h3 data-i18n="a1.title">Agente Coordenador</h3>
+          <p data-i18n="a1.desc">Planejou a arquitetura ponta a ponta, definiu contratos JSON/JS (incluindo atrações e i18n PT/EN), disparou os subagentes em paralelo, integrou entregas e executou a publicação no GitHub Pages com cache-busting.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> Shell/PowerShell, Git CLI, GitHub CLI (<code>gh</code>), gestão de subagentes</div>
-            <div><strong>Entregas:</strong> Estrutura do repo, <code>.gitignore</code>, integração final, deploy HTTPS</div>
-            <div><strong>Decisão-chave:</strong> Wrappers <code>window.*</code> em JS para funcionar online e offline via <code>file://</code></div>
+            <div data-i18n-html="a1.m1"><strong>Ferramentas:</strong> Shell/PowerShell, Git CLI, GitHub CLI (<code>gh</code>), gestão de subagentes</div>
+            <div data-i18n-html="a1.m2"><strong>Entregas:</strong> Estrutura do repo, <code>.gitignore</code>, integração final, deploy HTTPS</div>
+            <div data-i18n-html="a1.m3"><strong>Decisão-chave:</strong> Wrappers <code>window.*</code> em JS para funcionar online e offline via <code>file://</code></div>
           </div>
         </article>
 
         <article class="agent-card a-blue">
           <div class="badge-row">
-            <span class="agent-badge b-blue">Papel 2 · Navegação Web</span>
+            <span class="agent-badge b-blue" data-i18n="a2.badge">Papel 2 · Navegação Web</span>
             <span class="agent-id">browser-maps</span>
           </div>
-          <h3>Agente Navegador (Google Maps)</h3>
-          <p>Acessou a conta logada do Google Maps, identificou a restrição web da Linha do Tempo, inspecionou <em>Planos de viagem</em> e <em>Quero visitar</em>, validou os 11 sítios e extraiu distâncias oficiais.</p>
+          <h3 data-i18n="a2.title">Agente Navegador (Google Maps)</h3>
+          <p data-i18n-html="a2.desc">Acessou a conta logada do Google Maps, identificou a restrição web da Linha do Tempo, inspecionou <em>Planos de viagem</em> e <em>Quero visitar</em>, validou os 11 sítios e extraiu distâncias oficiais.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> Navegador automatizado autenticado no Google Maps</div>
-            <div><strong>Entregas:</strong> Coordenadas exatas dos 11 pontos, km/duração oficiais (3.128 km)</div>
-            <div><strong>Decisão-chave:</strong> Contornar o bloqueio da Timeline web com <em>Planos de viagem</em> + GPS das fotos</div>
+            <div data-i18n-html="a2.m1"><strong>Ferramentas:</strong> Navegador automatizado autenticado no Google Maps</div>
+            <div data-i18n-html="a2.m2"><strong>Entregas:</strong> Coordenadas exatas dos 11 pontos, km/duração oficiais (3.128 km)</div>
+            <div data-i18n-html="a2.m3"><strong>Decisão-chave:</strong> Contornar o bloqueio da Timeline web com <em>Planos de viagem</em> + GPS das fotos</div>
           </div>
         </article>
 
         <article class="agent-card a-amber">
           <div class="badge-row">
-            <span class="agent-badge b-amber">Papel 3 · Engenharia de Dados</span>
+            <span class="agent-badge b-amber" data-i18n="a3.badge">Papel 3 · Engenharia de Dados</span>
             <span class="agent-id">media-routes</span>
           </div>
-          <h3>Engenheiro de Mídia &amp; Rotas</h3>
-          <p>Processou o arquivo <code>.zip</code> fotográfico em PowerShell puro usando <code>System.Drawing</code>, removeu o campo <code>device</code> e todas as tags EXIF binárias dos 322 JPEGs publicados, e obteve polilinhas OSRM.</p>
+          <h3 data-i18n="a3.title">Engenheiro de Mídia &amp; Rotas</h3>
+          <p data-i18n-html="a3.desc">Processou o arquivo <code>.zip</code> fotográfico em PowerShell puro usando <code>System.Drawing</code>, removeu o campo <code>device</code> e todas as tags EXIF binárias dos 322 JPEGs publicados, e obteve polilinhas OSRM.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> PowerShell, <code>System.IO.Compression</code>, <code>System.Drawing</code>, OSRM</div>
-            <div><strong>Entregas:</strong> <code>process_photos.ps1</code>, <code>fetch_routes.ps1</code>, <code>expedicao.js</code>, <code>routes.js</code></div>
-            <div><strong>Decisão-chave:</strong> Rotação EXIF antes do resize + regravação limpa (0 tags EXIF binárias)</div>
+            <div data-i18n-html="a3.m1"><strong>Ferramentas:</strong> PowerShell, <code>System.IO.Compression</code>, <code>System.Drawing</code>, OSRM</div>
+            <div data-i18n-html="a3.m2"><strong>Entregas:</strong> <code>process_photos.ps1</code>, <code>fetch_routes.ps1</code>, <code>expedicao.js</code>, <code>routes.js</code></div>
+            <div data-i18n-html="a3.m3"><strong>Decisão-chave:</strong> Rotação EXIF antes do resize + regravação limpa (0 tags EXIF binárias)</div>
           </div>
         </article>
 
         <article class="agent-card a-teal">
           <div class="badge-row">
-            <span class="agent-badge b-teal">Papel 4 · Moderação (×3)</span>
+            <span class="agent-badge b-teal" data-i18n="a4.badge">Papel 4 · Moderação (×3)</span>
             <span class="agent-id">visual-moderator</span>
           </div>
-          <h3>Moderador Visual &amp; Adequação Etária</h3>
-          <p>Três agentes moderadores inspecionaram visualmente as 171 fotos originais em paralelo para verificar adequação para menores, nitidez técnica, orientação de vitrines e exposição de terceiros.</p>
+          <h3 data-i18n="a4.title">Moderador Visual &amp; Adequação Etária</h3>
+          <p data-i18n="a4.desc">Três agentes moderadores inspecionaram visualmente as 171 fotos originais em paralelo para verificar adequação para menores, nitidez técnica, orientação de vitrines e exposição de terceiros.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> Inspeção visual direta imagem a imagem em 3 lotes paralelos</div>
-            <div><strong>Entregas:</strong> 10 remoções (5 cenas impróprias, 4 tremidas/escuras, 1 com terceiros) + 12 rotações 90°</div>
-            <div><strong>Decisão-chave:</strong> Acervo final reduzido a 161 fotos seguras, nítidas e bem orientadas</div>
+            <div data-i18n-html="a4.m1"><strong>Ferramentas:</strong> Inspeção visual direta imagem a imagem em 3 lotes paralelos</div>
+            <div data-i18n-html="a4.m2"><strong>Entregas:</strong> 10 remoções (5 cenas impróprias, 4 tremidas/escuras, 1 com terceiros) + 12 rotações 90°</div>
+            <div data-i18n-html="a4.m3"><strong>Decisão-chave:</strong> Acervo final reduzido a 161 fotos seguras, nítidas e bem orientadas</div>
           </div>
         </article>
 
         <article class="agent-card a-rose">
           <div class="badge-row">
-            <span class="agent-badge b-rose">Papel 5 · Narrativa</span>
+            <span class="agent-badge b-rose" data-i18n="a5.badge">Papel 5 · Narrativa Bilíngue</span>
             <span class="agent-id">editorial-curator</span>
           </div>
-          <h3>Curador Editorial</h3>
-          <p>Transformou o relato autoral, o planejamento e os achados georreferenciados em uma história jornalística envolvente, estruturada em 9 capítulos e comparativo Planejado × Executado.</p>
+          <h3 data-i18n="a5.title">Curador Editorial &amp; Atrações</h3>
+          <p data-i18n="a5.desc">Transformou o relato autoral e os achados em 9 capítulos, comparativo Planejado × Executado, 10 histórias das atrações visitadas e dicionário bilíngue (PT/EN) — com destaque humano para Iderlan e o Museu Zabelê.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> Análise de texto, síntese factual e curadoria de memória</div>
-            <div><strong>Entregas:</strong> <code>narrative.js</code> com capítulos, marcos e reportagem especial</div>
-            <div><strong>Decisão-chave:</strong> Destaque humano para o guia Iderlan e o Museu Zabelê, sem telefone pessoal</div>
+            <div data-i18n-html="a5.m1"><strong>Ferramentas:</strong> Análise de texto, síntese factual e redação bilíngue (PT/EN)</div>
+            <div data-i18n-html="a5.m2"><strong>Entregas:</strong> <code>narrative.js</code>, <code>attractions.js</code> (10 atrações) e <code>i18n.js</code></div>
+            <div data-i18n-html="a5.m3"><strong>Decisão-chave:</strong> Destaque humano para o guia Iderlan e o Museu Zabelê, sem telefone pessoal</div>
           </div>
         </article>
 
         <article class="agent-card a-green">
           <div class="badge-row">
-            <span class="agent-badge b-green">Papel 6 · Visualização</span>
+            <span class="agent-badge b-green" data-i18n="a6.badge">Papel 6 · Visualização</span>
             <span class="agent-id">frontend-cartographer</span>
           </div>
-          <h3>Cartógrafo Front-End</h3>
-          <p>Desenhou e programou a experiência interativa da história principal: mapa com rotas coloridas, Tour Guiado dia a dia, galeria filtrável das 161 fotos, Lightbox com metadados e responsividade.</p>
+          <h3 data-i18n="a6.title">Cartógrafo Front-End</h3>
+          <p data-i18n-html="a6.desc">Programou a história interativa: mapa com rotas coloridas, Tour Guiado dia a dia, nova seção <strong>História das Atrações Visitadas</strong> (<code>#atracoes</code>), seletor PT/EN sem cookies, tooltips em cada visual, galeria das 161 fotos e Lightbox.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> HTML5, CSS3, JavaScript vanilla, Leaflet.js</div>
-            <div><strong>Entregas:</strong> <code>index.html</code>, interface do mapa, Tour Guiado, galeria e Lightbox</div>
-            <div><strong>Decisão-chave:</strong> Consumo direto de miniaturas <code>thumb/</code> na grade e <code>web/</code> no zoom</div>
+            <div data-i18n-html="a6.m1"><strong>Ferramentas:</strong> HTML5, CSS3, JavaScript vanilla, Leaflet.js</div>
+            <div data-i18n-html="a6.m2"><strong>Entregas:</strong> <code>index.html</code>, mapa, Tour Guiado, <code>#atracoes</code>, galeria e Lightbox</div>
+            <div data-i18n-html="a6.m3"><strong>Decisão-chave:</strong> Estado PT/EN em memória + <code>?lang=en</code> e miniaturas <code>thumb/</code> na grade</div>
           </div>
         </article>
 
         <article class="agent-card a-slate">
           <div class="badge-row">
-            <span class="agent-badge b-slate">Papel 7 · Documentação Visual</span>
+            <span class="agent-badge b-slate" data-i18n="a7.badge">Papel 7 · Documentação Visual</span>
             <span class="agent-id">infographic-architect</span>
           </div>
-          <h3>Arquiteto de Infográfico</h3>
-          <p>Construiu esta página técnica e didática 100% autônoma — sem CDNs externas, cookies ou analytics — reunindo fluxos SVG, reconciliação de fontes, governança LGPD e prompt-modelo copiável.</p>
+          <h3 data-i18n="a7.title">Arquiteto de Infográfico</h3>
+          <p data-i18n="a7.desc">Construiu esta página técnica e didática 100% autônoma — sem CDNs externas, cookies ou analytics — com suporte bilíngue PT/EN inline, tooltips explicativos, Nota Metodológica centralizada e prompt-modelo copiável nos dois idiomas.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> HTML5, CSS3, SVG vetorial inline e JS vanilla</div>
-            <div><strong>Entregas:</strong> <code>infografico.html</code>, <code>README.md</code> e <code>AGENTS.md</code> alinhados</div>
-            <div><strong>Decisão-chave:</strong> Zero dependências externas para funcionar online e offline (<code>file://</code>)</div>
+            <div data-i18n-html="a7.m1"><strong>Ferramentas:</strong> HTML5, CSS3, SVG vetorial inline e JS vanilla</div>
+            <div data-i18n-html="a7.m2"><strong>Entregas:</strong> <code>infografico.html</code> (PT/EN), <code>README.md</code> e <code>AGENTS.md</code> alinhados</div>
+            <div data-i18n-html="a7.m3"><strong>Decisão-chave:</strong> Zero dependências externas para funcionar online e offline (<code>file://</code>)</div>
           </div>
         </article>
 
         <article class="agent-card a-purple">
           <div class="badge-row">
-            <span class="agent-badge b-purple">Papel 8 · Qualidade &amp; LGPD</span>
+            <span class="agent-badge b-purple" data-i18n="a8.badge">Papel 8 · Qualidade &amp; LGPD</span>
             <span class="agent-id">qa-auditor</span>
           </div>
-          <h3>Auditor QA &amp; LGPD</h3>
-          <p>Auditou integridade entre IDs de fotos, sítios e capítulos; validou ausência de tags EXIF sensíveis nos 322 JPEGs, ausência de PII e CDNs no infográfico; e concluiu o teste visual publicado.</p>
+          <h3 data-i18n="a8.title">Auditor QA &amp; LGPD</h3>
+          <p data-i18n="a8.desc">Auditou integridade entre IDs de fotos, sítios, capítulos e atrações; validou ausência de tags EXIF sensíveis nos 322 JPEGs, ausência de PII e CDNs no infográfico, funcionamento PT/EN e tooltips no navegador.</p>
           <div class="agent-meta">
-            <div><strong>Ferramentas:</strong> Validação de scripts, varredura anti-PII/EXIF, navegador real</div>
-            <div><strong>Entregas:</strong> Relatório de correções, conformidade LGPD, smoke test HTTPS</div>
-            <div><strong>Decisão-chave:</strong> Bloquear qualquer vazamento de metadados ou PII antes do <code>git push</code></div>
+            <div data-i18n-html="a8.m1"><strong>Ferramentas:</strong> Validação de scripts, varredura anti-PII/EXIF, navegador real</div>
+            <div data-i18n-html="a8.m2"><strong>Entregas:</strong> Relatório de correções, conformidade LGPD, smoke test HTTPS</div>
+            <div data-i18n-html="a8.m3"><strong>Decisão-chave:</strong> Bloquear qualquer vazamento de metadados ou PII antes do <code>git push</code></div>
           </div>
         </article>
       </div>
@@ -1225,68 +1538,74 @@
     <!-- SEÇÃO 2 — LINHA DO TEMPO (6 ETAPAS) -->
     <section class="section-card" id="timeline">
       <div class="section-head">
-        <h2><span class="section-num">2</span>Linha do Tempo do Processo de Criação</h2>
-        <span class="section-tag">Do Arquivo Bruto ao Deploy Verificado</span>
+        <h2><span class="section-num">2</span><span data-i18n="s2.title">Linha do Tempo do Processo de Criação</span></h2>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span class="section-tag" data-i18n="s2.tag">Do Arquivo Bruto ao Deploy Verificado</span>
+          <button type="button" class="info-badge" data-visual-tip-trigger="process-timeline" aria-label="Explicar linha do tempo de 6 etapas" data-i18n-aria="tipAria.timeline">
+            <span class="info-icon" aria-hidden="true">ⓘ</span>
+            <span data-i18n="tip.btnTimeline">Sobre as etapas</span>
+          </button>
+        </div>
       </div>
-      <div class="timeline">
+      <div class="timeline" data-visual-tip="process-timeline">
         <article class="step-box">
           <div class="step-top">
             <span class="step-num">1</span>
-            <span class="step-phase">Descoberta</span>
+            <span class="step-phase" data-i18n="t1.phase">Descoberta</span>
           </div>
-          <h3>Inventário &amp; Diagnóstico do Timeline</h3>
-          <p>Inspeção do <code>.zip</code> com 171 fotos originais, leitura do print do roteiro planejado e do relato autoral. Ao acessar o Google Maps, detectou-se o aviso de que a Linha do Tempo agora é exclusiva do celular.</p>
-          <span class="step-deliverable">→ Estratégia multi-fonte definida</span>
+          <h3 data-i18n="t1.title">Inventário &amp; Diagnóstico do Timeline</h3>
+          <p data-i18n-html="t1.desc">Inspeção do <code>.zip</code> com 171 fotos originais, leitura do print do roteiro planejado e do relato autoral. Ao acessar o Google Maps, detectou-se o aviso de que a Linha do Tempo agora é exclusiva do celular.</p>
+          <span class="step-deliverable" data-i18n="t1.out">→ Estratégia multi-fonte definida</span>
         </article>
 
         <article class="step-box">
           <div class="step-top">
             <span class="step-num">2</span>
-            <span class="step-phase">Extração Paralela</span>
+            <span class="step-phase" data-i18n="t2.phase">Extração Paralela</span>
           </div>
-          <h3>Coordenadas, Rotação &amp; OSRM</h3>
-          <p>Extração das coordenadas geográficas e orientação original das fotos, geração de versões <code>web/</code> e <code>thumb/</code> sem metadados EXIF binários, geocodificação dos 11 sítios e download das 8 polilinhas no OSRM.</p>
-          <span class="step-deliverable">→ 322 JPEGs limpos + data/*.js</span>
+          <h3 data-i18n="t2.title">Coordenadas, Rotação &amp; OSRM</h3>
+          <p data-i18n-html="t2.desc">Extração das coordenadas geográficas e orientação original das fotos, geração de versões <code>web/</code> e <code>thumb/</code> sem metadados EXIF binários, geocodificação dos 11 sítios e download das 8 polilinhas no OSRM.</p>
+          <span class="step-deliverable" data-i18n="t2.out">→ 322 JPEGs limpos + data/*.js</span>
         </article>
 
         <article class="step-box">
           <div class="step-top">
             <span class="step-num">3</span>
-            <span class="step-phase">Moderação Visual</span>
+            <span class="step-phase" data-i18n="t3.phase">Moderação Visual</span>
           </div>
-          <h3>Revisão por 3 Moderadores em Paralelo</h3>
-          <p>Inspeção imagem a imagem das 171 fotos para adequação etária, nitidez técnica, orientação e LGPD: 10 imagens foram removidas (5 cenas impróprias, 4 tremidas/escuras e 1 com terceiros) e 12 vitrines rotacionadas em 90°.</p>
-          <span class="step-deliverable">→ 161 fotos publicáveis (29,24 MiB)</span>
+          <h3 data-i18n="t3.title">Revisão por 3 Moderadores em Paralelo</h3>
+          <p data-i18n="t3.desc">Inspeção imagem a imagem das 171 fotos para adequação etária, nitidez técnica, orientação e LGPD: 10 imagens foram removidas (5 cenas impróprias, 4 tremidas/escuras e 1 com terceiros) e 12 vitrines rotacionadas em 90°.</p>
+          <span class="step-deliverable" data-i18n="t3.out">→ 161 fotos publicáveis (29,24 MiB)</span>
         </article>
 
         <article class="step-box">
           <div class="step-top">
             <span class="step-num">4</span>
-            <span class="step-phase">Reconciliação &amp; Construção</span>
+            <span class="step-phase" data-i18n="t4.phase">Reconciliação &amp; Construção</span>
           </div>
-          <h3>Planejado × Executado, Narrativa &amp; Mapa</h3>
-          <p>Cruzamento entre datas/horas reais e o roteiro de Excel, revelando paradas fora do plano e a chegada antecipada em 06/05. Geração dos 9 capítulos, destaque a Iderlan &amp; Museu Zabelê e app web interativo.</p>
-          <span class="step-deliverable">→ index.html + narrative.js</span>
+          <h3 data-i18n="t4.title">Narrativa Bilíngue, Atrações &amp; Mapa</h3>
+          <p data-i18n-html="t4.desc">Cruzamento de datas/horas reais com o roteiro, criando 9 capítulos, <strong>10 atrações bilíngues</strong> (<code>#atracoes</code>), seletor PT/EN sem cookies, tooltips em cada visual e destaque a Iderlan &amp; Museu Zabelê.</p>
+          <span class="step-deliverable" data-i18n="t4.out">→ index.html + narrative/attractions/i18n.js</span>
         </article>
 
         <article class="step-box">
           <div class="step-top">
             <span class="step-num">5</span>
-            <span class="step-phase">Auditoria</span>
+            <span class="step-phase" data-i18n="t5.phase">Auditoria</span>
           </div>
-          <h3>QA Técnico &amp; Governança LGPD</h3>
-          <p>Checagem cruzada de referências entre arquivos, remoção do campo <code>device</code>, confirmação de 0 tags EXIF sensíveis nos 322 JPEGs, ajuste de waypoints OSRM e omissão de telefone e e-mail pessoais.</p>
-          <span class="step-deliverable">→ Zero erros, zero EXIF e zero PII</span>
+          <h3 data-i18n="t5.title">QA Técnico &amp; Governança LGPD</h3>
+          <p data-i18n-html="t5.desc">Checagem cruzada de referências entre arquivos, remoção do campo <code>device</code>, confirmação de 0 tags EXIF sensíveis nos 322 JPEGs, ajuste de waypoints OSRM e omissão de telefone e e-mail pessoais.</p>
+          <span class="step-deliverable" data-i18n="t5.out">→ Zero erros, zero EXIF e zero PII</span>
         </article>
 
         <article class="step-box">
           <div class="step-top">
             <span class="step-num">6</span>
-            <span class="step-phase">Publicação</span>
+            <span class="step-phase" data-i18n="t6.phase">Publicação</span>
           </div>
-          <h3>Infográfico, Docs, Deploy &amp; Teste Visual</h3>
-          <p>Atualização deste infográfico autônomo (com prompt-modelo copiável), <code>README.md</code> e <code>AGENTS.md</code>, publicação no GitHub Pages com cache-busting e inspeção visual final em navegador real.</p>
-          <span class="step-deliverable">→ Online via HTTPS + file://</span>
+          <h3 data-i18n="t6.title">Infográfico Bilíngue, Docs &amp; Deploy</h3>
+          <p data-i18n-html="t6.desc">Centralização da Nota Metodológica neste infográfico autônomo PT/EN (com tooltips e prompt-modelo nos dois idiomas), alinhamento de <code>README.md</code> e <code>AGENTS.md</code>, deploy HTTPS e teste visual.</p>
+          <span class="step-deliverable" data-i18n="t6.out">→ Online via HTTPS + file://</span>
         </article>
       </div>
     </section>
@@ -1294,14 +1613,40 @@
     <!-- SEÇÃO 3 — RECONCILIAÇÃO INTELIGENTE DE FONTES -->
     <section class="section-card" id="reconciliacao">
       <div class="section-head">
-        <h2><span class="section-num">3</span>Reconciliação Inteligente de Fontes</h2>
-        <span class="section-tag">Solução para o Fim da Linha do Tempo Web no Google Maps</span>
+        <h2><span class="section-num">3</span><span data-i18n="s3.title">Reconciliação Inteligente de Fontes</span></h2>
+        <span class="section-tag" data-i18n="s3.tag">Solução para o Fim da Linha do Tempo Web no Google Maps</span>
       </div>
-      <p class="section-lead">
-        Durante a etapa de navegador, o Google Maps exibiu a limitação <strong><em>"A Linha do Tempo não está mais disponível em navegadores da Web"</em></strong> (dados migrados para armazenamento local no smartphone). Em vez de interromper o projeto, os agentes triangularam <strong>4 fontes complementares</strong> para reconstruir o trajeto real com precisão cirúrgica.
+      <p class="section-lead" data-i18n-html="s3.lead">
+        Durante a etapa de navegador, o Google Maps exibiu a limitação <strong><em>"A Linha do Tempo não está mais disponível em navegadores da Web"</em></strong> (recurso restrito ao aplicativo móvel). Em vez de interromper o projeto, os agentes triangularam <strong>4 fontes verificáveis</strong> para reconstruir o trajeto real com precisão cirúrgica.
       </p>
 
-      <div class="svg-wrap" role="img" aria-label="Diagrama SVG mostrando 4 fontes convergindo para a reconciliação real da expedição">
+      <!-- NOTA METODOLÓGICA CENTRALIZADA -->
+      <aside class="method-note" role="note" aria-label="Nota Metodológica sobre a Reconstrução do Trajeto" data-i18n-aria="method.aria">
+        <div class="method-note-header">
+          <h3 data-i18n="method.title">📌 Nota Metodológica — Reconstrução do Trajeto sem Timeline Web</h3>
+          <span class="method-note-pill" data-i18n="method.pill">Detalhe Técnico Centralizado</span>
+        </div>
+        <p data-i18n-html="method.p1">
+          Ao inspecionar a conta logada no navegador, o Google Maps Web exibiu a mensagem: <strong><em>"A Linha do Tempo não está mais disponível em navegadores da Web"</em></strong> (o histórico de deslocamentos passou a ficar restrito ao aplicativo móvel). Por isso, o trajeto real foi reconstruído de forma auditável a partir de <strong>4 fontes verificáveis</strong>:
+        </p>
+        <ul>
+          <li data-i18n-html="method.li1"><strong>Lista <code>Planos de viagem</code> / locais salvos</strong> na conta do Google Maps (confrontada com o roteiro planejado em <code>Planejamento.docx</code> e <code>Roteiro.xlsx</code>);</li>
+          <li data-i18n-html="method.li2"><strong>Geocodificação dos 11 clusters GPS</strong> formados por <strong>156 fotos com coordenadas originais</strong> somadas a <strong>5 fotos inferidas</strong> por proximidade temporal;</li>
+          <li data-i18n-html="method.li3"><strong>Timestamps exatos das 161 fotos publicadas</strong> (lidos antes da limpeza binária de EXIF), permitindo ordenar paradas e detectar a chegada antecipada em 06/05;</li>
+          <li data-i18n-html="method.li4"><strong>Distâncias rodoviárias oficiais do Google Maps (3.128 km principais)</strong> combinadas às polilinhas detalhadas da API <strong>OSRM (3.607,1 km com loops locais)</strong>.</li>
+        </ul>
+        <p class="method-note-foot" data-i18n-html="method.foot">
+          Nota editorial: este detalhamento técnico foi concentrado aqui no infográfico para manter a leitura da página principal da expedição (<code>index.html</code>) mais fluida e convidativa.
+        </p>
+      </aside>
+
+      <div class="visual-tip-bar">
+        <button type="button" class="info-badge" data-visual-tip-trigger="svg-reconciliation" aria-label="Explicar diagrama de reconciliação de fontes" data-i18n-aria="tipAria.rec">
+          <span class="info-icon" aria-hidden="true">ⓘ</span>
+          <span data-i18n="tip.btnRec">Como funciona a triangulação</span>
+        </button>
+      </div>
+      <div class="svg-wrap" data-visual-tip="svg-reconciliation" role="img" aria-label="Diagrama SVG mostrando 4 fontes convergindo para a reconciliação real da expedição" data-i18n-aria="svg2.aria">
         <svg viewBox="0 0 1080 300" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
           <defs>
             <marker id="arr-rec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -1314,31 +1659,31 @@
 
           <!-- Top alert bar showing obstacle -->
           <rect x="20" y="10" width="1040" height="34" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.4"/>
-          <text x="540" y="31" text-anchor="middle" font-size="11" font-weight="800" fill="#92400e">⚠ OBSTÁCULO REAL: "A Linha do Tempo não está mais disponível em navegadores da Web" → SOLUÇÃO: Triangulação de 4 Fontes</text>
+          <text x="540" y="31" text-anchor="middle" font-size="11" font-weight="800" fill="#92400e" data-svg-i18n="svg2.alert">⚠ OBSTÁCULO REAL: "A Linha do Tempo não está mais disponível em navegadores da Web" → SOLUÇÃO: Triangulação de 4 Fontes</text>
 
           <!-- 4 Source Boxes (left column) -->
           <g filter="url(#rec-sh)">
             <rect x="20" y="64" width="320" height="50" rx="9" fill="#faf7f2" stroke="#7c2d12" stroke-width="1.7"/>
-            <text x="36" y="84" font-size="10.2" font-weight="800" fill="#7c2d12">FONTE A · PRINT DO ROTEIRO PLANEJADO</text>
-            <text x="36" y="101" font-size="9.5" fill="#443a34">Planejamento.docx + Roteiro.xlsx (intenção original)</text>
+            <text x="36" y="84" font-size="10.2" font-weight="800" fill="#7c2d12" data-svg-i18n="svg2.srcA.title">FONTE A · PLANOS DE VIAGEM / ROTEIRO</text>
+            <text x="36" y="101" font-size="9.5" fill="#443a34" data-svg-i18n="svg2.srcA.sub">Locais salvos + Planejamento.docx + Roteiro.xlsx</text>
           </g>
 
           <g filter="url(#rec-sh)">
             <rect x="20" y="124" width="320" height="50" rx="9" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.7"/>
-            <text x="36" y="144" font-size="10.2" font-weight="800" fill="#0369a1">FONTE B · GOOGLE MAPS (CONTA LOGADA)</text>
-            <text x="36" y="161" font-size="9.5" fill="#1e293b">Planos de viagem + Quero visitar + 11 geocodificações</text>
+            <text x="36" y="144" font-size="10.2" font-weight="800" fill="#0369a1" data-svg-i18n="svg2.srcB.title">FONTE B · 11 CLUSTERS GPS GEOCODIFICADOS</text>
+            <text x="36" y="161" font-size="9.5" fill="#1e293b" data-svg-i18n="svg2.srcB.sub">156 fotos GPS original + 5 inferidas validadas no Maps</text>
           </g>
 
           <g filter="url(#rec-sh)">
             <rect x="20" y="184" width="320" height="50" rx="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.7"/>
-            <text x="36" y="204" font-size="10.2" font-weight="800" fill="#15803d">FONTE C · COORDENADAS DAS FOTOS</text>
-            <text x="36" y="221" font-size="9.5" fill="#14532d">156 coordenadas GPS originais + timestamps (0 EXIF publicado)</text>
+            <text x="36" y="204" font-size="10.2" font-weight="800" fill="#15803d" data-svg-i18n="svg2.srcC.title">FONTE C · TIMESTAMPS DAS 161 FOTOS</text>
+            <text x="36" y="221" font-size="9.5" fill="#14532d" data-svg-i18n="svg2.srcC.sub">Sequência horária exata (0 EXIF nos JPEGs publicados)</text>
           </g>
 
           <g filter="url(#rec-sh)">
             <rect x="20" y="244" width="320" height="46" rx="9" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.7"/>
-            <text x="36" y="263" font-size="10.2" font-weight="800" fill="#6d28d9">FONTE D · GEOMETRIA RODOVIÁRIA</text>
-            <text x="36" y="279" font-size="9.5" fill="#3b0764">Google Maps (km oficiais) + OSRM (polilinhas detalhadas)</text>
+            <text x="36" y="263" font-size="10.2" font-weight="800" fill="#6d28d9" data-svg-i18n="svg2.srcD.title">FONTE D · GOOGLE MAPS + OSRM</text>
+            <text x="36" y="279" font-size="9.5" fill="#3b0764" data-svg-i18n="svg2.srcD.sub">3.128 km oficiais + 3.607,1 km (polilinhas OSRM)</text>
           </g>
 
           <!-- Arrows converging to Engine -->
@@ -1350,13 +1695,13 @@
           <!-- Center Engine -->
           <g filter="url(#rec-sh)">
             <rect x="438" y="102" width="218" height="146" rx="14" fill="#1c1614" stroke="#d97706" stroke-width="2.2"/>
-            <text x="547" y="131" text-anchor="middle" font-size="10" font-weight="800" fill="#fcd34d" letter-spacing="0.5">MOTOR DE RECONCILIAÇÃO</text>
+            <text x="547" y="131" text-anchor="middle" font-size="10" font-weight="800" fill="#fcd34d" letter-spacing="0.5" data-svg-i18n="svg2.eng.title">MOTOR DE RECONCILIAÇÃO</text>
             <line x1="458" y1="142" x2="636" y2="142" stroke="#57483e"/>
-            <text x="547" y="164" text-anchor="middle" font-size="10.2" font-weight="700" fill="#fffaf3">Haversine + Janela Temporal</text>
-            <text x="547" y="184" text-anchor="middle" font-size="9.4" fill="#d6cbc0">• Vincula foto → sítio mais próximo</text>
-            <text x="547" y="200" text-anchor="middle" font-size="9.4" fill="#d6cbc0">• Infere as 5 fotos sem GPS</text>
-            <text x="547" y="216" text-anchor="middle" font-size="9.4" fill="#d6cbc0">• Contrasta datas reais vs. plano</text>
-            <text x="547" y="232" text-anchor="middle" font-size="9.4" fill="#fcd34d" font-weight="700">100% auditável e reproduzível</text>
+            <text x="547" y="164" text-anchor="middle" font-size="10.2" font-weight="700" fill="#fffaf3" data-svg-i18n="svg2.eng.sub">Haversine + Janela Temporal</text>
+            <text x="547" y="184" text-anchor="middle" font-size="9.4" fill="#d6cbc0" data-svg-i18n="svg2.eng.b1">• Vincula foto → sítio mais próximo</text>
+            <text x="547" y="200" text-anchor="middle" font-size="9.4" fill="#d6cbc0" data-svg-i18n="svg2.eng.b2">• Infere as 5 fotos sem GPS</text>
+            <text x="547" y="216" text-anchor="middle" font-size="9.4" fill="#d6cbc0" data-svg-i18n="svg2.eng.b3">• Contrasta datas reais vs. plano</text>
+            <text x="547" y="232" text-anchor="middle" font-size="9.4" fill="#fcd34d" font-weight="700" data-svg-i18n="svg2.eng.foot">100% auditável e reproduzível</text>
           </g>
 
           <!-- Arrows out to 4 Findings -->
@@ -1368,144 +1713,150 @@
           <!-- 4 Findings Boxes (right column) -->
           <g filter="url(#rec-sh)">
             <rect x="742" y="64" width="318" height="50" rx="9" fill="#fff7ed" stroke="#d97706" stroke-width="1.7"/>
-            <text x="758" y="84" font-size="10.2" font-weight="800" fill="#b45309">ACHADO 1 · GALINHADA DA CLAUDIANA</text>
-            <text x="758" y="101" font-size="9.5" fill="#443a34">03/05 · Bom Jesus (Conceição) — fora do piquenique</text>
+            <text x="758" y="84" font-size="10.2" font-weight="800" fill="#b45309" data-svg-i18n="svg2.f1.title">ACHADO 1 · GALINHADA DA CLAUDIANA</text>
+            <text x="758" y="101" font-size="9.5" fill="#443a34" data-svg-i18n="svg2.f1.sub">03/05 · Bom Jesus (Conceição) — fora do piquenique</text>
           </g>
 
           <g filter="url(#rec-sh)">
             <rect x="742" y="124" width="318" height="50" rx="9" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.7"/>
-            <text x="758" y="144" font-size="10.2" font-weight="800" fill="#0369a1">ACHADO 2 · POÇO VIOLETO</text>
-            <text x="758" y="161" font-size="9.5" fill="#1e293b">04/05 · Alvorada do Gurguéia — desvio rumo a PE</text>
+            <text x="758" y="144" font-size="10.2" font-weight="800" fill="#0369a1" data-svg-i18n="svg2.f2.title">ACHADO 2 · POÇO VIOLETO</text>
+            <text x="758" y="161" font-size="9.5" fill="#1e293b" data-svg-i18n="svg2.f2.sub">04/05 · Alvorada do Gurguéia — desvio rumo a PE</text>
           </g>
 
           <g filter="url(#rec-sh)">
             <rect x="742" y="184" width="318" height="50" rx="9" fill="#dcfce7" stroke="#15803d" stroke-width="1.7"/>
-            <text x="758" y="204" font-size="10.2" font-weight="800" fill="#15803d">ACHADO 3 · CHEGADA ANTECIPADA (06/05)</text>
-            <text x="758" y="221" font-size="9.5" fill="#14532d">125 fotos em 1 dia: Museus + Cerâmica + João Pimenta</text>
+            <text x="758" y="204" font-size="10.2" font-weight="800" fill="#15803d" data-svg-i18n="svg2.f3.title">ACHADO 3 · CHEGADA ANTECIPADA (06/05)</text>
+            <text x="758" y="221" font-size="9.5" fill="#14532d" data-svg-i18n="svg2.f3.sub">125 fotos em 1 dia: Museus + Cerâmica + João Pimenta</text>
           </g>
 
           <g filter="url(#rec-sh)">
             <rect x="742" y="244" width="318" height="46" rx="9" fill="#ffe4e6" stroke="#c2410c" stroke-width="1.7"/>
-            <text x="758" y="263" font-size="10.2" font-weight="800" fill="#9a3412">ACHADO 4 · JORNADA COM IDERLAN (07/05)</text>
-            <text x="758" y="279" font-size="9.5" fill="#431407">Pedra Furada, Caldeirão dos Rodrigues e João Pimenta</text>
+            <text x="758" y="263" font-size="10.2" font-weight="800" fill="#9a3412" data-svg-i18n="svg2.f4.title">ACHADO 4 · JORNADA COM IDERLAN (07/05)</text>
+            <text x="758" y="279" font-size="9.5" fill="#431407" data-svg-i18n="svg2.f4.sub">Pedra Furada, Caldeirão dos Rodrigues e João Pimenta</text>
           </g>
         </svg>
       </div>
 
       <div class="findings-grid">
         <div class="finding-card">
-          <div class="finding-date">03/05/2026 · Bom Jesus (PI)</div>
-          <h3>Galinhada da Claudiana</h3>
-          <p>O plano previa piquenique nos cânions, mas o GPS registrou parada gastronômica autêntica na comunidade Conceição (2 fotos em <code>-9.4856, -43.9680</code>).</p>
+          <div class="finding-date" data-i18n="f1.date">03/05/2026 · Bom Jesus (PI)</div>
+          <h3 data-i18n="f1.title">Galinhada da Claudiana</h3>
+          <p data-i18n-html="f1.desc">O plano previa piquenique nos cânions, mas o GPS registrou parada gastronômica autêntica na comunidade Conceição (2 fotos em <code>-9.4856, -43.9680</code>).</p>
         </div>
         <div class="finding-card f-blue">
-          <div class="finding-date">04/05/2026 · Alvorada do Gurguéia (PI)</div>
-          <h3>Poço Violeto</h3>
-          <p>Oásis de águas cristalinas descoberto na travessia rumo a Petrolina (3 fotos com GPS em <code>-8.5470, -43.9499</code>), ausente do cronograma inicial.</p>
+          <div class="finding-date" data-i18n="f2.date">04/05/2026 · Alvorada do Gurguéia (PI)</div>
+          <h3 data-i18n="f2.title">Poço Violeto</h3>
+          <p data-i18n-html="f2.desc">Oásis de águas cristalinas descoberto na travessia rumo a Petrolina (3 fotos com GPS em <code>-8.5470, -43.9499</code>), ausente do cronograma inicial.</p>
         </div>
         <div class="finding-card f-green">
-          <div class="finding-date">06/05/2026 · SRN &amp; Coronel José Dias</div>
-          <h3>Chegada Antecipada</h3>
-          <p>Recorde de registros: 125 fotos (123 GPS) em um único dia — Acesso ao João Pimenta (1), Museu do Homem Americano (73), Museu da Natureza (44) e Cerâmica Capivara (7).</p>
+          <div class="finding-date" data-i18n="f3.date">06/05/2026 · SRN &amp; Coronel José Dias</div>
+          <h3 data-i18n="f3.title">Chegada Antecipada</h3>
+          <p data-i18n="f3.desc">Recorde de registros: 125 fotos (123 GPS) em um único dia — Acesso ao João Pimenta (1), Museu do Homem Americano (73), Museu da Natureza (44) e Cerâmica Capivara (7).</p>
         </div>
         <div class="finding-card f-terra">
-          <div class="finding-date">07/05/2026 · PARNA Serra da Capivara</div>
-          <h3>Jornada com Iderlan</h3>
-          <p>29 fotos (26 GPS) cobrindo Boqueirão da Pedra Furada (11), Caldeirão dos Rodrigues (14), Sítio João Pimenta (2) e Baixão do Ouro (2) — com destaque ao Museu Zabelê.</p>
+          <div class="finding-date" data-i18n="f4.date">07/05/2026 · PARNA Serra da Capivara</div>
+          <h3 data-i18n="f4.title">Jornada com Iderlan</h3>
+          <p data-i18n="f4.desc">29 fotos (26 GPS) cobrindo Boqueirão da Pedra Furada (11), Caldeirão dos Rodrigues (14), Sítio João Pimenta (2) e Baixão do Ouro (2) — com destaque ao Museu Zabelê.</p>
         </div>
       </div>
 
       <!-- Mini Tabela de Rotas -->
-      <div class="table-wrap" aria-label="Comparativo Google Maps vs OSRM por trecho">
+      <div class="visual-tip-bar" style="margin-top:18px;margin-bottom:-10px;">
+        <button type="button" class="info-badge" data-visual-tip-trigger="routes-table" aria-label="Explicar tabela comparativa Google Maps vs OSRM" data-i18n-aria="tipAria.table">
+          <span class="info-icon" aria-hidden="true">ⓘ</span>
+          <span data-i18n="tip.btnTable">Sobre a tabela de rotas</span>
+        </button>
+      </div>
+      <div class="table-wrap" data-visual-tip="routes-table" aria-label="Comparativo Google Maps vs OSRM por trecho" data-i18n-aria="table.aria">
         <table>
           <thead>
             <tr>
-              <th>Trecho</th>
-              <th>Data</th>
-              <th>Rodovia / Via</th>
-              <th class="num">Google Maps (km)</th>
-              <th class="num">OSRM (km)</th>
-              <th class="num">Pts Polilinha</th>
+              <th data-i18n="th.leg">Trecho</th>
+              <th data-i18n="th.date">Data</th>
+              <th data-i18n="th.road">Rodovia / Via</th>
+              <th class="num" data-i18n="th.gmaps">Google Maps (km)</th>
+              <th class="num" data-i18n="th.osrm">OSRM (km)</th>
+              <th class="num" data-i18n="th.pts">Pts Polilinha</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Brasília (DF) → Barreiras (BA)</td>
-              <td>01/05/2026</td>
+              <td data-i18n="r1.leg">Brasília (DF) → Barreiras (BA)</td>
+              <td data-i18n="r1.date">01/05/2026</td>
               <td>BR-020</td>
               <td class="num">610</td>
-              <td class="num">609,3</td>
+              <td class="num" data-i18n="r1.osrm">609,3</td>
               <td class="num">177</td>
             </tr>
             <tr>
-              <td>Barreiras (BA) → Bom Jesus (PI)</td>
-              <td>02/05/2026</td>
+              <td data-i18n="r2.leg">Barreiras (BA) → Bom Jesus (PI)</td>
+              <td data-i18n="r2.date">02/05/2026</td>
               <td>BR-135</td>
               <td class="num">467</td>
-              <td class="num">467,9</td>
+              <td class="num" data-i18n="r2.osrm">467,9</td>
               <td class="num">172</td>
             </tr>
             <tr>
-              <td>Loop Cânions do Viana &amp; Galinhada (4x4)*</td>
-              <td>03/05/2026</td>
-              <td>Vicinais / BR-135</td>
+              <td data-i18n="r3.leg">Loop Cânions do Viana &amp; Galinhada (4x4)*</td>
+              <td data-i18n="r3.date">03/05/2026</td>
+              <td data-i18n="r3.road">Vicinais / BR-135</td>
               <td class="num">180*</td>
-              <td class="num">314,5</td>
+              <td class="num" data-i18n="r3.osrm">314,5</td>
               <td class="num">170</td>
             </tr>
             <tr>
-              <td>Bom Jesus → Poço Violeto → Petrolina (PE)</td>
-              <td>04/05/2026</td>
+              <td data-i18n="r4.leg">Bom Jesus → Poço Violeto → Petrolina (PE)</td>
+              <td data-i18n="r4.date">04/05/2026</td>
               <td>BR-135 / PI-140 / BR-324 / BR-235</td>
               <td class="num">616</td>
-              <td class="num">645,3</td>
+              <td class="num" data-i18n="r4.osrm">645,3</td>
               <td class="num">176</td>
             </tr>
             <tr>
-              <td>Petrolina (PE) → SRN → Coronel José Dias</td>
-              <td>06/05/2026</td>
+              <td data-i18n="r5.leg">Petrolina (PE) → SRN → Coronel José Dias</td>
+              <td data-i18n="r5.date">06/05/2026</td>
               <td>BR-235 / BR-324</td>
               <td class="num">305</td>
-              <td class="num">332,6</td>
+              <td class="num" data-i18n="r5.osrm">332,6</td>
               <td class="num">168</td>
             </tr>
             <tr>
-              <td>Circuito interno PARNA (com Iderlan)*</td>
-              <td>07/05/2026</td>
-              <td>Vias internas / PI-140</td>
+              <td data-i18n="r6.leg">Circuito interno PARNA (com Iderlan)*</td>
+              <td data-i18n="r6.date">07/05/2026</td>
+              <td data-i18n="r6.road">Vias internas / PI-140</td>
               <td class="num">95*</td>
-              <td class="num">92,2</td>
+              <td class="num" data-i18n="r6.osrm">92,2</td>
               <td class="num">177</td>
             </tr>
             <tr>
-              <td>São Raimundo Nonato → Barreiras (BA)</td>
-              <td>08–09/05/2026</td>
+              <td data-i18n="r7.leg">São Raimundo Nonato → Barreiras (BA)</td>
+              <td data-i18n="r7.date">08–09/05/2026</td>
               <td>BR-020</td>
               <td class="num">520</td>
-              <td class="num">537,3</td>
+              <td class="num" data-i18n="r7.osrm">537,3</td>
               <td class="num">175</td>
             </tr>
             <tr>
-              <td>Barreiras (BA) → Brasília (DF)</td>
-              <td>10/05/2026</td>
+              <td data-i18n="r8.leg">Barreiras (BA) → Brasília (DF)</td>
+              <td data-i18n="r8.date">10/05/2026</td>
               <td>BR-020</td>
               <td class="num">610</td>
-              <td class="num">608,0</td>
+              <td class="num" data-i18n="r8.osrm">608,0</td>
               <td class="num">181</td>
             </tr>
           </tbody>
           <tfoot>
             <tr>
-              <td colspan="3">Totais — *Excluídos loops locais da soma principal Google Maps</td>
-              <td class="num">3.128 km</td>
-              <td class="num">3.607,1 km</td>
-              <td class="num">1.396 pts</td>
+              <td colspan="3" data-i18n="tf.label">Totais — *Excluídos loops locais da soma principal Google Maps</td>
+              <td class="num" data-i18n="tf.gmaps">3.128 km</td>
+              <td class="num" data-i18n="tf.osrm">3.607,1 km</td>
+              <td class="num" data-i18n="tf.pts">1.396 pts</td>
             </tr>
           </tfoot>
         </table>
       </div>
 
-      <div class="callout-warn">
+      <div class="callout-warn" data-i18n-html="s3.callout">
         <strong>Nota de Transparência:</strong> Nos dias 01, 02, 05, 08, 09 e 10 de maio não há fotos dentro do arquivo <code>.zip</code> selecionado. Esses deslocamentos foram reconstruídos cruzando o planejamento, o relato autoral e as rotas oficiais rodoviárias, mantendo explícita no site a distinção entre <em>GPS comprovado</em> e <em>deslocamento estimado</em>.
       </div>
     </section>
@@ -1513,31 +1864,36 @@
     <!-- SEÇÃO 4 — PROMPT MODELO REUTILIZÁVEL -->
     <section class="section-card prompt-card" id="prompt-modelo">
       <div class="section-head">
-        <h2><span class="section-num">4</span>Prompt Modelo Reutilizável para Nova Expedição</h2>
-        <span class="section-tag">Copie, Preencha os Colchetes e Execute</span>
+        <h2><span class="section-num">4</span><span data-i18n="s4.title">Prompt Modelo Reutilizável para Nova Expedição</span></h2>
+        <span class="section-tag" data-i18n="s4.tag">Copie, Preencha os Colchetes e Execute</span>
       </div>
-      <p class="section-lead">
-        Abaixo está o prompt-modelo completo para replicar exatamente esta arquitetura multiagente em qualquer nova viagem, expedição de campo ou documentário digital — já com o contorno ao fim do Google Maps Timeline web, otimização EXIF em duas resoluções, proteção LGPD e publicação automática com infográfico.
+      <p class="section-lead" data-i18n="s4.lead">
+        Abaixo está o prompt-modelo completo — em Português ou Inglês conforme o idioma selecionado acima — para replicar exatamente esta arquitetura multiagente em qualquer nova viagem ou expedição de campo, já com contorno ao fim do Google Maps Timeline web, suporte bilíngue PT/EN, tooltips interativos, proteção LGPD e publicação automática.
       </p>
 
-      <div class="prompt-toolbar">
-        <div class="prompt-toolbar-title">
-          <span class="toolbar-dots" aria-hidden="true">
-            <i style="background:#ef4444"></i>
-            <i style="background:#f59e0b"></i>
-            <i style="background:#22c55e"></i>
-          </span>
-          <span>prompt-modelo-expedicao-multiagente.md</span>
+      <div class="prompt-wrapper" data-visual-tip="prompt-box">
+        <div class="prompt-toolbar">
+          <div class="prompt-toolbar-title">
+            <span class="toolbar-dots" aria-hidden="true">
+              <i style="background:#ef4444"></i>
+              <i style="background:#f59e0b"></i>
+              <i style="background:#22c55e"></i>
+            </span>
+            <span id="prompt-filename">prompt-modelo-expedicao-multiagente.md</span>
+          </div>
+          <div class="prompt-actions">
+            <button type="button" class="info-badge" data-visual-tip-trigger="prompt-box" aria-label="Explicar prompt modelo reutilizável" data-i18n-aria="tipAria.prompt" style="background:rgba(255,250,243,0.14);border-color:rgba(252,211,77,0.45);color:#fde68a;">
+              <span class="info-icon" aria-hidden="true">ⓘ</span>
+              <span data-i18n="tip.btnPrompt">Dica de uso</span>
+            </button>
+            <button type="button" class="btn btn-copy" id="btn-copy-prompt" data-i18n="s4.copyBtn">Copiar Prompt Modelo</button>
+            <button type="button" class="btn btn-download" id="btn-download-prompt" data-i18n="s4.downloadBtn">Baixar Prompt (.md)</button>
+          </div>
         </div>
-        <div class="prompt-actions">
-          <button type="button" class="btn btn-copy" id="btn-copy-prompt">Copiar Prompt Modelo</button>
-          <button type="button" class="btn btn-download" id="btn-download-prompt">Baixar Prompt (.md)</button>
-        </div>
-      </div>
 
-      <pre class="prompt-box"><code id="prompt-template"># Prompt Modelo — História Interativa Multiagente de Expedição
+        <pre class="prompt-box"><code id="prompt-template"># Prompt Modelo — História Interativa Multiagente de Expedição
 
-Você é um Arquiteto Orquestrador de Sistemas Multiagentes. Sua missão é transformar os registros brutos da minha viagem em uma **história digital interativa pública**, auditada e publicada no GitHub Pages, acompanhada de um **infográfico técnico autônomo** explicando como os agentes trabalharam e contendo este prompt-modelo reutilizável.
+Você é um Arquiteto Orquestrador de Sistemas Multiagentes. Sua missão é transformar os registros brutos da minha viagem em uma **história digital interativa pública e bilíngue (PT/EN)**, auditada e publicada no GitHub Pages, acompanhada de um **infográfico técnico autônomo** explicando como os agentes trabalharam e contendo este prompt-modelo reutilizável.
 
 ## 1. Dados de Entrada (substitua os colchetes)
 - **Nome da expedição:** [NOME_DA_EXPEDICAO]
@@ -1550,36 +1906,37 @@ Você é um Arquiteto Orquestrador de Sistemas Multiagentes. Sua missão é tran
 - **Nome do repositório público:** [NOME_REPO]
 
 ## 2. Arquitetura Multiagente Obrigatória (8 papéis, em paralelo quando possível)
-Divida o trabalho em papéis claros com contratos de dados definidos (`data/expedicao.js`, `data/routes.js`, `data/narrative.js`):
+Divida o trabalho em papéis claros com contratos de dados definidos (`data/expedicao.js`, `data/routes.js`, `data/narrative.js`, `data/attractions.js`, `data/i18n.js`):
 
 1. **Agente Coordenador (`coordinator`):** Planeja a estrutura de pastas, define o esquema JSON/JS (wrapper `window.*` para funcionar em `https://` e `file://`), orquestra os subagentes, gerencia o `.gitignore`, aplica cache-busting (`?v=`) e publica no GitHub Pages via `gh`.
 2. **Agente Navegador (`browser-maps`):** Verifica *Planos de viagem*, *Quero visitar* e lugares salvos na conta logada do Google Maps. **Atenção:** o Google Maps exibe *"A Linha do Tempo não está mais disponível em navegadores da Web"*; contorne isso combinando *Planos de viagem* + geocodificação exata dos pontos reais + distâncias/tempos rodoviários oficiais.
 3. **Engenheiro de Mídia &amp; Rotas (`media-routes`):** Cria scripts reproduzíveis (`scripts/process_photos.*` e `scripts/fetch_routes.*`) para extrair GPS/timestamps apenas para estruturação de dados, inferir sítios por proximidade temporal quando faltar GPS, otimizar fotos em duas resoluções (`web/` e `thumb/`), **remover o campo `device`**, **eliminar todas as tags EXIF binárias dos JPEGs publicados** e buscar polilinhas rodoviárias via OSRM.
 4. **Moderador Visual &amp; Adequação Etária (`visual-moderator`, 3 agentes em paralelo):** Inspeciona visualmente **100% das imagens** antes da publicação para garantir adequação para menores, nitidez técnica, orientação correta (ex.: vitrines giradas) e ausência de rostos identificáveis de terceiros ou dados sensíveis. Registra quantas fotos foram removidas e rotacionadas.
-5. **Curador Editorial (`editorial-curator`):** Transforma o relato autoral e os achados georreferenciados em capítulos envolventes, tabela comparativa *Planejado × Executado* e destaque especial para histórias humanas/culturais relevantes da viagem.
-6. **Cartógrafo Front-End (`frontend-cartographer`):** Desenvolve `index.html` com mapa interativo (rotas coloridas por fase/dia e marcadores dos sítios), Tour Guiado cronológico, galeria filtrável por data e local, Lightbox com metadados e layout responsivo (desktop e mobile).
-7. **Arquiteto de Infográfico (`infographic-architect`):** Constrói `infografico.html` **100% autônomo** (zero CDNs externas, CSS/SVG/JS inline, compatível com `file://`), explicando a arquitetura, a reconciliação de fontes, a moderação visual, a governança LGPD e incluindo este prompt-modelo copiável/baixável.
-8. **Auditor QA &amp; LGPD (`qa-auditor`):** Audita integridade referencial (IDs de fotos, sítios e capítulos), valida sintaxe dos scripts, verifica **0 tags EXIF binárias** nos JPEGs publicados, revisa conformidade LGPD (zero telefones/e-mails privados e zero `device`), confirma autonomia de `infografico.html` e executa verificação visual pós-deploy.
+5. **Curador Editorial &amp; Atrações (`editorial-curator`):** Transforma o relato autoral e os achados georreferenciados em capítulos envolventes, comparativo *Planejado × Executado*, seção de **História das Atrações Visitadas** e dicionários bilíngues (`PT` e `EN`), destacando histórias humanas/culturais relevantes sem PII.
+6. **Cartógrafo Front-End (`frontend-cartographer`):** Desenvolve `index.html` com mapa interativo (rotas coloridas por fase/dia e marcadores dos sítios), Tour Guiado cronológico, seção `#atracoes`, seletor bilíngue `PT | EN` sem cookies nem armazenamento local do navegador (`?lang=en`), tooltips interativos em cada visual, galeria filtrável, Lightbox e layout responsivo.
+7. **Arquiteto de Infográfico (`infographic-architect`):** Constrói `infografico.html` **100% autônomo** (zero CDNs externas, CSS/SVG/JS inline, compatível com `file://`), com Nota Metodológica centralizada, suporte bilíngue `PT | EN`, tooltips interativos, governança LGPD e este prompt-modelo copiável/baixável nos dois idiomas.
+8. **Auditor QA &amp; LGPD (`qa-auditor`):** Audita integridade referencial (IDs de fotos, sítios, capítulos e atrações), valida sintaxe dos scripts, verifica **0 tags EXIF binárias** nos JPEGs publicados, revisa conformidade LGPD (zero telefones/e-mails privados e zero `device`), confirma autonomia de `infografico.html`, testa alternância `PT | EN` e tooltips pós-deploy.
 
 ## 3. Boas Práticas Técnicas &amp; LGPD Obrigatórias
 - **Escopo exclusivamente fotográfico e otimizado:** Gere sempre `assets/photos/web/` (lado maior até `1280px`, qualidade ~78) para o Lightbox e `assets/photos/thumb/` (lado maior até `420px`, qualidade ~72) para a galeria e popups do mapa. Mantenha `.zip` originais fora do Git via `.gitignore`.
 - **Correção de orientação EXIF antes do redimensionamento:** Leia a tag EXIF Orientation (1–8) e aplique `RotateFlip` antes de gerar `web/` e `thumb/`, aplicando também rotações manuais detectadas na revisão visual.
 - **Strip EXIF binário e minimização LGPD (Lei nº 13.709/2018):** Regrave todos os JPEGs sem GPS, modelo de câmera, data ou autor embutidos nos binários. Nunca inclua `device`, números de telefone pessoal, e-mails privados, documentos ou placas identificáveis de terceiros. Inclua aviso LGPD e **Controlador / Canal do Titular (Art. 18)** no rodapé.
-- **Revisão visual obrigatória:** Toda nova foto adicionada ao acervo deve ser inspecionada visualmente para adequação etária, privacidade de terceiros, nitidez e orientação antes de ir ao ar.
-- **Reconciliação transparente:** Alinhe os waypoints OSRM às rodovias reais para bater a quilometragem oficial do Google Maps. Sinalize explicitamente o que é *GPS comprovado*, *sítio inferido* e *deslocamento estimado*.
+- **Experiência bilíngue e acessível sem rastreamento:** Implemente alternância `PT | EN` apenas em memória + parâmetro `?lang=en` (`history.replaceState`), sem cookies nem armazenamento local do navegador. Adicione tooltips acessíveis (hover, foco e toque) explicando cada visualização.
+- **Nota Metodológica centralizada:** Concentre o detalhamento técnico da reconstrução do trajeto (4 fontes verificáveis) no `infografico.html#reconciliacao` para manter a narrativa principal mais fluida.
 - **Codificação:** Salve todos os arquivos de código, dados e documentação em **UTF-8 sem BOM**.
 
 ## 4. Entregáveis Obrigatórios
 1. `index.html` — História interativa completa publicada em `https://[CONTA_GITHUB].github.io/[NOME_REPO]/`.
-2. `infografico.html` — Página **100% autônoma** (zero CDN externa, CSS/SVG/JS inline, compatível com `file://` e `https://`) explicando a arquitetura multiagente, a reconciliação de fontes, as decisões técnicas/LGPD e contendo este prompt-modelo com botões de *Copiar* e *Baixar (.md)*.
+2. `infografico.html` — Página **100% autônoma** (zero CDN externa, CSS/SVG/JS inline, bilíngue PT/EN, compatível com `file://` e `https://`) explicando a arquitetura multiagente, a reconciliação de fontes, a Nota Metodológica, as decisões técnicas/LGPD e contendo este prompt-modelo com botões de *Copiar* e *Baixar (.md)*.
 3. `README.md` — Documentação pública com badges, links, tabela Planejado × Executado, estrutura do repositório, instruções para regenerar mídia/rotas e nota LGPD.
 4. `AGENTS.md` — Guia operacional para futuros agentes de IA que precisem evoluir, auditar ou republicar o projeto.
-5. **Verificação visual pós-deploy:** Abra as URLs publicadas no navegador real e confirme carregamento do mapa, orientação das fotos, funcionamento dos filtros/Tour Guiado, Lightbox e botões do infográfico.
+5. **Verificação visual pós-deploy:** Abra as URLs publicadas no navegador real e confirme carregamento do mapa, orientação das fotos, funcionamento dos filtros/Tour Guiado, Lightbox, alternância PT/EN, tooltips e botões do infográfico.
 
 Comece listando os arquivos de entrada disponíveis, proponha o plano de execução paralela e aguarde apenas se houver falta crítica de dados; caso contrário, execute ponta a ponta até a publicação e verificação visual.</code></pre>
+      </div>
 
-      <div class="placeholder-chips" aria-label="Variáveis para personalizar no prompt">
-        <span class="label">Placeholders para editar:</span>
+      <div class="placeholder-chips" aria-label="Variáveis para personalizar no prompt" data-i18n-aria="s4.chipsAria">
+        <span class="label" data-i18n="s4.chipsLabel">Placeholders para editar:</span>
         <span class="chip">[NOME_DA_EXPEDICAO]</span>
         <span class="chip">[PERIODO]</span>
         <span class="chip">[ORIGEM_DESTINO]</span>
@@ -1595,46 +1952,52 @@ Comece listando os arquivos de entrada disponíveis, proponha o plano de execuç
     <!-- SEÇÃO 5 — DECISÕES TÉCNICAS, CORREÇÕES EM VOO & LGPD -->
     <section class="section-card" id="decisoes">
       <div class="section-head">
-        <h2><span class="section-num">5</span>Decisões Técnicas, Correções em Voo &amp; Governança LGPD</h2>
-        <span class="section-tag">Rigor de Engenharia &amp; Proteção de Dados</span>
+        <h2><span class="section-num">5</span><span data-i18n="s5.title">Decisões Técnicas, Correções em Voo &amp; Governança LGPD</span></h2>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span class="section-tag" data-i18n="s5.tag">Rigor de Engenharia &amp; Proteção de Dados</span>
+          <button type="button" class="info-badge" data-visual-tip-trigger="decisions-grid" aria-label="Explicar decisões técnicas e governança LGPD" data-i18n-aria="tipAria.decisions">
+            <span class="info-icon" aria-hidden="true">ⓘ</span>
+            <span data-i18n="tip.btnDecisions">Sobre a governança</span>
+          </button>
+        </div>
       </div>
 
-      <div class="decisions-grid">
+      <div class="decisions-grid" data-visual-tip="decisions-grid">
         <article class="decision-card d-terra">
-          <span class="agent-badge b-terra">Mídia &amp; Orientação</span>
-          <h3>Rotação EXIF + 12 Vitrines Ajustadas</h3>
-          <p>O script lê a tag EXIF <code>Orientation</code> e aplica <code>RotateFlip</code> antes de gerar <code>web/</code> e <code>thumb/</code>. Na revisão visual, 12 vitrines horizontais de museu receberam rotação adicional de 90° para leitura perfeita.</p>
-          <div class="decision-impact">Resultado: 161 fotos bem orientadas · 29,24 MiB totais</div>
+          <span class="agent-badge b-terra" data-i18n="d1.badge">Mídia &amp; Orientação</span>
+          <h3 data-i18n="d1.title">Rotação EXIF + 12 Vitrines Ajustadas</h3>
+          <p data-i18n-html="d1.desc">O script lê a tag EXIF <code>Orientation</code> e aplica <code>RotateFlip</code> antes de gerar <code>web/</code> e <code>thumb/</code>. Na revisão visual, 12 vitrines horizontais de museu receberam rotação adicional de 90° para leitura perfeita.</p>
+          <div class="decision-impact" data-i18n="d1.impact">Resultado: 161 fotos bem orientadas · 29,24 MiB totais</div>
         </article>
 
         <article class="decision-card d-purple">
-          <span class="agent-badge b-purple">Moderação Visual</span>
-          <h3>Adequação Etária &amp; Qualidade</h3>
-          <p>Três moderadores inspecionaram todas as 171 fotos originais e removeram 10 imagens: 5 cenas rupestres sexuais explícitas/sugestivas inadequadas para menores, 4 tremidas/escuras e 1 com rostos identificáveis de terceiros.</p>
-          <div class="decision-impact">Resultado: 100% revisado · 161 fotos publicadas</div>
+          <span class="agent-badge b-purple" data-i18n="d2.badge">Moderação Visual</span>
+          <h3 data-i18n="d2.title">Adequação Etária &amp; Qualidade</h3>
+          <p data-i18n="d2.desc">Três moderadores inspecionaram todas as 171 fotos originais e removeram 10 imagens: 5 cenas rupestres sexuais explícitas/sugestivas inadequadas para menores, 4 tremidas/escuras e 1 com rostos identificáveis de terceiros.</p>
+          <div class="decision-impact" data-i18n="d2.impact">Resultado: 100% revisado · 161 fotos publicadas</div>
         </article>
 
         <article class="decision-card d-blue">
-          <span class="agent-badge b-blue">Rotas &amp; Cartografia</span>
-          <h3>Alinhamento de Waypoints OSRM</h3>
-          <p>Ajustar waypoints intermediários evitou desvios de roteamento automático no OSRM e fez as polilinhas baterem com os trechos oficiais do Google Maps — por exemplo, Brasília → Barreiras em <strong>609,3 km</strong> vs. <strong>610 km</strong>.</p>
-          <div class="decision-impact">Resultado: 8 rotas, 1.396 pontos simplificados</div>
+          <span class="agent-badge b-blue" data-i18n="d3.badge">Rotas &amp; Cartografia</span>
+          <h3 data-i18n="d3.title">Alinhamento de Waypoints OSRM</h3>
+          <p data-i18n-html="d3.desc">Ajustar waypoints intermediários evitou desvios de roteamento automático no OSRM e fez as polilinhas baterem com os trechos oficiais do Google Maps — por exemplo, Brasília → Barreiras em <strong>609,3 km</strong> vs. <strong>610 km</strong>.</p>
+          <div class="decision-impact" data-i18n="d3.impact">Resultado: 8 rotas, 1.396 pontos simplificados</div>
         </article>
 
         <article class="decision-card d-green">
-          <span class="agent-badge b-green">Privacidade &amp; Performance</span>
-          <h3>Strip EXIF Binário &amp; Offline-First</h3>
-          <p>Todos os 322 JPEGs (<code>161 web + 161 thumb</code>) foram gravados sem GPS, modelo de câmera, data ou autor embutidos, e o campo <code>device</code> foi removido do JSON. Wrappers <code>.js</code> permitem abrir tudo via <code>file://</code>.</p>
-          <div class="decision-impact">Resultado: 0 tags EXIF sensíveis · ~186 KB/foto</div>
+          <span class="agent-badge b-green" data-i18n="d4.badge">Privacidade &amp; Bilíngue</span>
+          <h3 data-i18n="d4.title">Strip EXIF Binário, PT/EN &amp; Offline-First</h3>
+          <p data-i18n-html="d4.desc">Todos os 322 JPEGs (<code>161 web + 161 thumb</code>) saem sem GPS, câmera, data ou autor embutidos, e o campo <code>device</code> foi removido do JSON. Wrappers <code>.js</code> funcionam via <code>file://</code> e o idioma PT/EN usa apenas memória + <code>?lang=en</code>.</p>
+          <div class="decision-impact" data-i18n="d4.impact">Resultado: 0 tags EXIF sensíveis · ~186 KB/foto</div>
         </article>
       </div>
 
-      <div class="lgpd-box" role="note" aria-label="Governança de Privacidade e LGPD">
-        <h3>Governança de Privacidade &amp; Conformidade LGPD (Lei nº 13.709/2018)</h3>
-        <p style="margin:0;">
-          Em conformidade com os princípios de <strong>minimização, necessidade e transparência</strong> da LGPD, o repositório público adota cinco camadas de proteção: (1) <strong>omissão intencional de PII</strong> (nenhum telefone pessoal — inclusive o do guia local Iderlan — e nenhum e-mail pessoal no código, dados ou documentação); (2) <strong>remoção do campo <code>device</code></strong> dos arquivos JSON/JS; (3) <strong>0 tags EXIF sensíveis nos 322 JPEGs publicados</strong> (sem GPS, modelo de câmera, data ou autor embutidos nos binários); (4) <strong>moderação visual completa</strong> das 171 imagens originais, com remoção de foto contendo rostos identificáveis de terceiros e 5 cenas inadequadas para menores; e (5) <strong>transparência de terceiros</strong> — enquanto o <code>index.html</code> utiliza provedores externos de mapa/fontes (Leaflet/unpkg, Google Fonts e tiles de mapa), este infográfico é <strong>100% autônomo</strong> (zero CDNs, cookies, <code>localStorage</code> ou analytics).
+      <div class="lgpd-box" role="note" aria-label="Governança de Privacidade e LGPD" data-i18n-aria="lgpd.aria">
+        <h3 data-i18n="lgpd.title">Governança de Privacidade &amp; Conformidade LGPD (Lei nº 13.709/2018)</h3>
+        <p style="margin:0;" data-i18n-html="lgpd.p1">
+          Em conformidade com os princípios de <strong>minimização, necessidade e transparência</strong> da LGPD, o repositório público adota cinco camadas de proteção: (1) <strong>omissão intencional de PII</strong> (nenhum telefone pessoal — inclusive o do guia local Iderlan — e nenhum e-mail pessoal no código, dados ou documentação); (2) <strong>remoção do campo <code>device</code></strong> dos arquivos JSON/JS; (3) <strong>0 tags EXIF sensíveis nos 322 JPEGs publicados</strong> (sem GPS, modelo de câmera, data ou autor embutidos nos binários); (4) <strong>moderação visual completa</strong> das 171 imagens originais, com remoção de foto contendo rostos identificáveis de terceiros e 5 cenas inadequadas para menores; e (5) <strong>transparência de terceiros</strong> — enquanto o <code>index.html</code> utiliza provedores externos de mapa/fontes (Leaflet/unpkg, Google Fonts e tiles de mapa), este infográfico é <strong>100% autônomo</strong> (zero CDNs, cookies, armazenamento local do navegador ou analytics).
         </p>
-        <p style="margin:0;">
+        <p style="margin:0;" data-i18n-html="lgpd.p2">
           <strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — solicitações de esclarecimento, correção ou remoção de conteúdo podem ser registradas via <em>Issues</em> no repositório oficial: <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" style="color:#4c1d95;font-weight:700;">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.
         </p>
       </div>
@@ -1644,24 +2007,1070 @@ Comece listando os arquivos de entrada disponíveis, proponha o plano de execuç
   <footer>
     <div class="footer-inner">
       <div class="footer-links">
-        <a href="index.html">← História Interativa</a>
-        <a href="https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/" target="_blank" rel="noopener noreferrer">GitHub Pages ↗</a>
-        <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">Repositório GitHub ↗</a>
+        <a id="footer-back-link" href="index.html" data-i18n="footer.home">← História Interativa</a>
+        <a href="https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/" target="_blank" rel="noopener noreferrer" data-i18n="footer.pages">GitHub Pages ↗</a>
+        <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" data-i18n="footer.repo">Repositório GitHub ↗</a>
       </div>
-      <div>Expedição Serra da Capivara 2026 · 1 a 10 de maio de 2026 · Brasília → Piauí → Pernambuco → Piauí → Brasília</div>
-      <p class="footer-lgpd">
-        <strong>Aviso LGPD (Lei nº 13.709/2018):</strong> Esta página é 100% autônoma — não utiliza cookies, rastreadores, armazenamento local ou bibliotecas externas. Os 322 JPEGs publicados não possuem tags EXIF sensíveis, o campo <code>device</code> foi removido e dados pessoais privados (telefone e e-mail) foram omitidos. <strong>Controlador / Canal do Titular (Art. 18):</strong> Welles Matias de Abreu (<a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>).
+      <div data-i18n="footer.trip">Expedição Serra da Capivara 2026 · 1 a 10 de maio de 2026 · Brasília → Piauí → Pernambuco → Piauí → Brasília</div>
+      <p class="footer-lgpd" data-i18n-html="footer.lgpd">
+        <strong>Aviso LGPD (Lei nº 13.709/2018):</strong> Esta página é 100% autônoma — não utiliza cookies, rastreadores, armazenamento local do navegador ou bibliotecas externas. Os 322 JPEGs publicados não possuem tags EXIF sensíveis, o campo <code>device</code> foi removido e dados pessoais privados (telefone e e-mail) foram omitidos. <strong>Controlador / Canal do Titular (Art. 18):</strong> Welles Matias de Abreu (<a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>).
       </p>
     </div>
   </footer>
 
+  <!-- TOOLTIP FLUTUANTE INLINE (BILÍNGUE PT/EN) -->
+  <div id="visualTooltip" class="visual-tooltip" role="tooltip" aria-hidden="true"></div>
+
   <script>
     (function () {
+      var PROMPT_PT = [
+        '# Prompt Modelo — História Interativa Multiagente de Expedição',
+        '',
+        'Você é um Arquiteto Orquestrador de Sistemas Multiagentes. Sua missão é transformar os registros brutos da minha viagem em uma **história digital interativa pública e bilíngue (PT/EN)**, auditada e publicada no GitHub Pages, acompanhada de um **infográfico técnico autônomo** explicando como os agentes trabalharam e contendo este prompt-modelo reutilizável.',
+        '',
+        '## 1. Dados de Entrada (substitua os colchetes)',
+        '- **Nome da expedição:** [NOME_DA_EXPEDICAO]',
+        '- **Período:** [PERIODO]',
+        '- **Trajeto (origem → destinos → retorno):** [ORIGEM_DESTINO]',
+        '- **Pasta / ZIP de fotos:** [PASTA_FOTOS]',
+        '- **Roteiro planejado (print, planilha ou doc):** [ROTEIRO_PLANEJADO]',
+        '- **Relato autoral / notas de referência:** [RELATO_REFERENCIA]',
+        '- **Conta GitHub:** [CONTA_GITHUB]',
+        '- **Nome do repositório público:** [NOME_REPO]',
+        '',
+        '## 2. Arquitetura Multiagente Obrigatória (8 papéis, em paralelo quando possível)',
+        'Divida o trabalho em papéis claros com contratos de dados definidos (`data/expedicao.js`, `data/routes.js`, `data/narrative.js`, `data/attractions.js`, `data/i18n.js`):',
+        '',
+        '1. **Agente Coordenador (`coordinator`):** Planeja a estrutura de pastas, define o esquema JSON/JS (wrapper `window.*` para funcionar em `https://` e `file://`), orquestra os subagentes, gerencia o `.gitignore`, aplica cache-busting (`?v=`) e publica no GitHub Pages via `gh`.',
+        '2. **Agente Navegador (`browser-maps`):** Verifica *Planos de viagem*, *Quero visitar* e lugares salvos na conta logada do Google Maps. **Atenção:** o Google Maps exibe *"A Linha do Tempo não está mais disponível em navegadores da Web"*; contorne isso combinando *Planos de viagem* + geocodificação exata dos pontos reais + distâncias/tempos rodoviários oficiais.',
+        '3. **Engenheiro de Mídia & Rotas (`media-routes`):** Cria scripts reproduzíveis (`scripts/process_photos.*` e `scripts/fetch_routes.*`) para extrair GPS/timestamps apenas para estruturação de dados, inferir sítios por proximidade temporal quando faltar GPS, otimizar fotos em duas resoluções (`web/` e `thumb/`), **remover o campo `device`**, **eliminar todas as tags EXIF binárias dos JPEGs publicados** e buscar polilinhas rodoviárias via OSRM.',
+        '4. **Moderador Visual & Adequação Etária (`visual-moderator`, 3 agentes em paralelo):** Inspeciona visualmente **100% das imagens** antes da publicação para garantir adequação para menores, nitidez técnica, orientação correta (ex.: vitrines giradas) e ausência de rostos identificáveis de terceiros ou dados sensíveis. Registra quantas fotos foram removidas e rotacionadas.',
+        '5. **Curador Editorial & Atrações (`editorial-curator`):** Transforma o relato autoral e os achados georreferenciados em capítulos envolventes, comparativo *Planejado × Executado*, seção de **História das Atrações Visitadas** e dicionários bilíngues (`PT` e `EN`), destacando histórias humanas/culturais relevantes sem PII.',
+        '6. **Cartógrafo Front-End (`frontend-cartographer`):** Desenvolve `index.html` com mapa interativo (rotas coloridas por fase/dia e marcadores dos sítios), Tour Guiado cronológico, seção `#atracoes`, seletor bilíngue `PT | EN` sem cookies nem armazenamento local do navegador (`?lang=en`), tooltips interativos em cada visual, galeria filtrável, Lightbox e layout responsivo.',
+        '7. **Arquiteto de Infográfico (`infographic-architect`):** Constrói `infografico.html` **100% autônomo** (zero CDNs externas, CSS/SVG/JS inline, compatível com `file://`), com Nota Metodológica centralizada, suporte bilíngue `PT | EN`, tooltips interativos, governança LGPD e este prompt-modelo copiável/baixável nos dois idiomas.',
+        '8. **Auditor QA & LGPD (`qa-auditor`):** Audita integridade referencial (IDs de fotos, sítios, capítulos e atrações), valida sintaxe dos scripts, verifica **0 tags EXIF binárias** nos JPEGs publicados, revisa conformidade LGPD (zero telefones/e-mails privados e zero `device`), confirma autonomia de `infografico.html`, testa alternância `PT | EN` e tooltips pós-deploy.',
+        '',
+        '## 3. Boas Práticas Técnicas & LGPD Obrigatórias',
+        '- **Escopo exclusivamente fotográfico e otimizado:** Gere sempre `assets/photos/web/` (lado maior até `1280px`, qualidade ~78) para o Lightbox e `assets/photos/thumb/` (lado maior até `420px`, qualidade ~72) para a galeria e popups do mapa. Mantenha `.zip` originais fora do Git via `.gitignore`.',
+        '- **Correção de orientação EXIF antes do redimensionamento:** Leia a tag EXIF Orientation (1–8) e aplique `RotateFlip` antes de gerar `web/` e `thumb/`, aplicando também rotações manuais detectadas na revisão visual.',
+        '- **Strip EXIF binário e minimização LGPD (Lei nº 13.709/2018):** Regrave todos os JPEGs sem GPS, modelo de câmera, data ou autor embutidos nos binários. Nunca inclua `device`, números de telefone pessoal, e-mails privados, documentos ou placas identificáveis de terceiros. Inclua aviso LGPD e **Controlador / Canal do Titular (Art. 18)** no rodapé.',
+        '- **Experiência bilíngue e acessível sem rastreamento:** Implemente alternância `PT | EN` apenas em memória + parâmetro `?lang=en` (`history.replaceState`), sem cookies nem armazenamento local do navegador. Adicione tooltips acessíveis (hover, foco e toque) explicando cada visualização.',
+        '- **Nota Metodológica centralizada:** Concentre o detalhamento técnico da reconstrução do trajeto (4 fontes verificáveis) no `infografico.html#reconciliacao` para manter a narrativa principal mais fluida.',
+        '- **Codificação:** Salve todos os arquivos de código, dados e documentação em **UTF-8 sem BOM**.',
+        '',
+        '## 4. Entregáveis Obrigatórios',
+        '1. `index.html` — História interativa completa publicada em `https://[CONTA_GITHUB].github.io/[NOME_REPO]/`.',
+        '2. `infografico.html` — Página **100% autônoma** (zero CDN externa, CSS/SVG/JS inline, bilíngue PT/EN, compatível com `file://` e `https://`) explicando a arquitetura multiagente, a reconciliação de fontes, a Nota Metodológica, as decisões técnicas/LGPD e contendo este prompt-modelo com botões de *Copiar* e *Baixar (.md)*.',
+        '3. `README.md` — Documentação pública com badges, links, tabela Planejado × Executado, estrutura do repositório, instruções para regenerar mídia/rotas e nota LGPD.',
+        '4. `AGENTS.md` — Guia operacional para futuros agentes de IA que precisem evoluir, auditar ou republicar o projeto.',
+        '5. **Verificação visual pós-deploy:** Abra as URLs publicadas no navegador real e confirme carregamento do mapa, orientação das fotos, funcionamento dos filtros/Tour Guiado, Lightbox, alternância PT/EN, tooltips e botões do infográfico.',
+        '',
+        'Comece listando os arquivos de entrada disponíveis, proponha o plano de execução paralela e aguarde apenas se houver falta crítica de dados; caso contrário, execute ponta a ponta até a publicação e verificação visual.'
+      ].join('\n');
+
+      var PROMPT_EN = [
+        '# Reusable Prompt — Multi-Agent Interactive Expedition Story',
+        '',
+        'You are an Orchestrator Architect of Multi-Agent Systems. Your mission is to transform the raw records of my trip into a **public, bilingual (PT/EN) interactive digital story**, audited and published on GitHub Pages, paired with a **self-contained technical infographic** explaining how the agents worked and embedding this reusable prompt.',
+        '',
+        '## 1. Input Data (replace bracketed placeholders)',
+        '- **Expedition name:** [NOME_DA_EXPEDICAO]',
+        '- **Date range:** [PERIODO]',
+        '- **Route (origin → stops → return):** [ORIGEM_DESTINO]',
+        '- **Photo folder / ZIP archive:** [PASTA_FOTOS]',
+        '- **Planned itinerary (screenshot, spreadsheet, or doc):** [ROTEIRO_PLANEJADO]',
+        '- **Personal journal / reference notes:** [RELATO_REFERENCIA]',
+        '- **GitHub account:** [CONTA_GITHUB]',
+        '- **Public repository name:** [NOME_REPO]',
+        '',
+        '## 2. Mandatory Multi-Agent Architecture (8 roles, run in parallel where possible)',
+        'Split the work into clear roles with explicit data contracts (`data/expedicao.js`, `data/routes.js`, `data/narrative.js`, `data/attractions.js`, `data/i18n.js`):',
+        '',
+        '1. **Coordinator Agent (`coordinator`):** Plans folder structure, defines JSON/JS schemas (`window.*` wrappers for both `https://` and `file://`), orchestrates subagents, manages `.gitignore`, applies cache-busting (`?v=`), and deploys to GitHub Pages via `gh`.',
+        '2. **Browser Agent (`browser-maps`):** Checks *Travel plans*, *Want to go*, and saved places inside the logged-in Google Maps account. **Note:** Google Maps displays *"Timeline is no longer available on web browsers"*; work around it by combining *Travel plans* + exact geocoding of real stops + official road distances and durations.',
+        '3. **Media & Routes Engineer (`media-routes`):** Builds reproducible scripts (`scripts/process_photos.*` and `scripts/fetch_routes.*`) to extract GPS/timestamps solely for data structuring, infer stops by temporal proximity when GPS is missing, optimize photos in two resolutions (`web/` and `thumb/`), **remove the `device` field**, **strip all binary EXIF tags from published JPEGs**, and fetch road polylines via OSRM.',
+        '4. **Visual Moderator & Age-Appropriateness (`visual-moderator`, 3 parallel agents):** Visually inspects **100% of images** before publishing to ensure family-friendly suitability, technical sharpness, proper orientation (e.g., rotated museum displays), and absence of identifiable third-party faces or sensitive details. Logs removed and rotated counts.',
+        '5. **Editorial & Attractions Curator (`editorial-curator`):** Turns the author notes and georeferenced findings into engaging chapters, a *Planned vs. Actual* comparison table, a **Story of Visited Attractions** section, and bilingual (`PT` and `EN`) dictionaries, highlighting meaningful human/cultural stories without PII.',
+        '6. **Front-End Cartographer (`frontend-cartographer`):** Builds `index.html` with an interactive map (color-coded route legs and site markers), chronological Guided Tour, `#atracoes` section, cookie-free/storage-free `PT | EN` switcher (`?lang=en`), interactive tooltips on every visual, filterable gallery, Lightbox, and responsive layout.',
+        '7. **Infographic Architect (`infographic-architect`):** Builds `infografico.html` **100% self-contained** (zero external CDNs, inline CSS/SVG/JS, `file://`-compatible) with a centralized Methodological Note, full `PT | EN` bilingual switching, interactive tooltips, LGPD governance, and this copyable/downloadable prompt in both languages.',
+        '8. **QA & LGPD Auditor (`qa-auditor`):** Audits referential integrity (photo, site, chapter, and attraction IDs), validates script syntax, checks **0 binary EXIF tags** in published JPEGs, reviews LGPD compliance (zero private phones/emails and zero `device` fields), confirms `infografico.html` autonomy, and verifies `PT | EN` switching and tooltips post-deploy.',
+        '',
+        '## 3. Mandatory Technical & Privacy (LGPD) Best Practices',
+        '- **Photo-only, optimized scope:** Always output `assets/photos/web/` (max side `1280px`, quality ~78) for Lightbox and `assets/photos/thumb/` (max side `420px`, quality ~72) for gallery grids and map popups. Keep raw `.zip` archives out of Git via `.gitignore`.',
+        '- **EXIF orientation fix before resizing:** Read EXIF Orientation (1–8) and apply `RotateFlip` before generating `web/` and `thumb/`, then apply any manual rotations flagged by visual moderation.',
+        '- **Binary EXIF stripping & LGPD minimization (Law 13.709/2018):** Re-encode every JPEG without embedded GPS, camera model, date, or author tags. Never publish `device`, personal phone numbers, private emails, IDs, or identifiable third-party license plates. Include an LGPD notice and **Data Controller / Rights Channel (Art. 18)** in the footer.',
+        '- **Zero-tracking bilingual & accessible UX:** Keep `PT | EN` state purely in memory + `?lang=en` (`history.replaceState`), with zero cookies and zero browser local storage. Provide accessible tooltips (hover, focus, and tap) explaining each visual.',
+        '- **Centralized Methodological Note:** Consolidate the technical breakdown of the 4-source route reconstruction inside `infografico.html#reconciliacao` to keep the main story narrative clean and fluid.',
+        '- **Encoding:** Save all code, data, and documentation files in **UTF-8 without BOM**.',
+        '',
+        '## 4. Required Deliverables',
+        '1. `index.html` — Complete interactive story published at `https://[CONTA_GITHUB].github.io/[NOME_REPO]/`.',
+        '2. `infografico.html` — **100% self-contained** page (zero external CDNs, inline CSS/SVG/JS, bilingual PT/EN, `file://` and `https://` ready) documenting the multi-agent architecture, source reconciliation, Methodological Note, technical/LGPD decisions, and this prompt with *Copy* and *Download (.md)* buttons.',
+        '3. `README.md` — Public documentation with badges, live links, Planned vs. Actual table, repository tree, media/route regeneration steps, and LGPD notice.',
+        '4. `AGENTS.md` — Operational playbook for future AI agents maintaining, auditing, or republishing the project.',
+        '5. **Post-deploy visual check:** Open the live URLs in a real browser to verify map rendering, photo orientations, filters/Guided Tour, Lightbox, PT/EN toggle, tooltips, and infographic buttons.',
+        '',
+        'Start by listing available input files, propose the parallel execution plan, and pause only if critical data is missing; otherwise execute end-to-end through deployment and visual verification.'
+      ].join('\n');
+
+      var I18N = {
+        pt: {
+          htmlLang: 'pt-BR',
+          pageTitle: 'Infográfico Agêntico — Como a Expedição Serra da Capivara 2026 Foi Construída',
+          metaDesc: 'Arquitetura multiagente, reconciliação de fontes, decisões técnicas, governança LGPD, suporte bilíngue PT/EN, tooltips interativos e prompt-modelo reutilizável da Expedição Serra da Capivara 2026.',
+          indexHref: 'index.html',
+          promptFilename: 'prompt-modelo-expedicao-multiagente.md',
+          promptText: PROMPT_PT,
+          copyIdle: 'Copiar Prompt Modelo',
+          copyDone: '✓ Prompt copiado!',
+          copyToast: '✓ Prompt copiado para a área de transferência.',
+          copyFail: 'Selecione o texto manualmente para copiar.',
+          downloadToast: '✓ Download iniciado: prompt-modelo-expedicao-multiagente.md',
+          text: {
+            'hero.eyebrow': 'Arquitetura Agêntica · Engenharia de Viagem Digital',
+            'hero.title': 'Como a Expedição Serra da Capivara 2026 Foi Construída',
+            'hero.backBtn': '← Voltar à História Interativa',
+            'hero.githubBtn': 'Repositório GitHub ↗',
+
+            'kpi1.label': 'Acervo Otimizado',
+            'kpi1.value': '29,24 MiB',
+            'kpi1.sub': 'Web 26,40 MiB (1280px) + Thumb 2,83 MiB (420px) · ~186 KB/foto em média',
+            'kpi2.label': 'Fotografias & GPS',
+            'kpi2.value': '161 Fotos / 156 GPS',
+            'kpi2.sub': '5 com sítio inferido por horário · 0 tags EXIF sensíveis nos 322 JPEGs',
+            'kpi3.label': 'Revisão Visual & LGPD',
+            'kpi3.value': '100% Revisado',
+            'kpi3.sub': '10 removidas · 12 rotacionadas (adequação etária e LGPD)',
+            'kpi4.label': 'Sítios Geocodificados',
+            'kpi4.value': '11 Sítios',
+            'kpi4.sub': '10 dias · 4 estados (DF · BA · PI · PE) · 10 atrações bilíngues',
+            'kpi5.label': 'Extensão Rodoviária',
+            'kpi5.value': '3.128 km',
+            'kpi5.sub': 'Rotas principais Google Maps · 3.607,1 km com loops OSRM',
+            'kpi6.label': 'Orquestração IA',
+            'kpi6.value': '8 Papéis Agênticos',
+            'kpi6.sub': 'Inclui 3 moderadores, PT/EN, atrações e tooltips',
+
+            'tip.hintKpis': 'Passe o mouse ou toque para entender os KPIs',
+            'tip.btnLabel': 'Como ler este diagrama',
+            'tip.btnCards': 'Sobre os 8 papéis',
+            'tip.btnTimeline': 'Sobre as etapas',
+            'tip.btnRec': 'Como funciona a triangulação',
+            'tip.btnTable': 'Sobre a tabela de rotas',
+            'tip.btnPrompt': 'Dica de uso',
+            'tip.btnDecisions': 'Sobre a governança',
+
+            'nav.label': 'Ir para:',
+            'nav.home': '← História Interativa',
+            'nav.s1': '1. Arquitetura',
+            'nav.s2': '2. Processo (6 Etapas)',
+            'nav.s3': '3. Reconciliação',
+            'nav.s4': '4. Prompt Modelo',
+            'nav.s5': '5. Decisões & LGPD',
+
+            's1.title': 'Arquitetura Multiagente',
+            's1.tag': 'Coordenação Paralela · Separação Clara de Papéis',
+            'agents.groupLabel': 'Detalhamento dos 8 Papéis Agênticos',
+
+            'a1.badge': 'Papel 1 · Orquestração',
+            'a1.title': 'Agente Coordenador',
+            'a1.desc': 'Planejou a arquitetura ponta a ponta, definiu contratos JSON/JS (incluindo atrações e i18n PT/EN), disparou os subagentes em paralelo, integrou entregas e executou a publicação no GitHub Pages com cache-busting.',
+            'a2.badge': 'Papel 2 · Navegação Web',
+            'a2.title': 'Agente Navegador (Google Maps)',
+            'a3.badge': 'Papel 3 · Engenharia de Dados',
+            'a3.title': 'Engenheiro de Mídia & Rotas',
+            'a4.badge': 'Papel 4 · Moderação (×3)',
+            'a4.title': 'Moderador Visual & Adequação Etária',
+            'a4.desc': 'Três agentes moderadores inspecionaram visualmente as 171 fotos originais em paralelo para verificar adequação para menores, nitidez técnica, orientação de vitrines e exposição de terceiros.',
+            'a5.badge': 'Papel 5 · Narrativa Bilíngue',
+            'a5.title': 'Curador Editorial & Atrações',
+            'a5.desc': 'Transformou o relato autoral e os achados em 9 capítulos, comparativo Planejado × Executado, 10 histórias das atrações visitadas e dicionário bilíngue (PT/EN) — com destaque humano para Iderlan e o Museu Zabelê.',
+            'a6.badge': 'Papel 6 · Visualização',
+            'a6.title': 'Cartógrafo Front-End',
+            'a7.badge': 'Papel 7 · Documentação Visual',
+            'a7.title': 'Arquiteto de Infográfico',
+            'a7.desc': 'Construiu esta página técnica e didática 100% autônoma — sem CDNs externas, cookies ou analytics — com suporte bilíngue PT/EN inline, tooltips explicativos, Nota Metodológica centralizada e prompt-modelo copiável nos dois idiomas.',
+            'a8.badge': 'Papel 8 · Qualidade & LGPD',
+            'a8.title': 'Auditor QA & LGPD',
+            'a8.desc': 'Auditou integridade entre IDs de fotos, sítios, capítulos e atrações; validou ausência de tags EXIF sensíveis nos 322 JPEGs, ausência de PII e CDNs no infográfico, funcionamento PT/EN e tooltips no navegador.',
+
+            's2.title': 'Linha do Tempo do Processo de Criação',
+            's2.tag': 'Do Arquivo Bruto ao Deploy Verificado',
+            't1.phase': 'Descoberta',
+            't1.title': 'Inventário & Diagnóstico do Timeline',
+            't1.out': '→ Estratégia multi-fonte definida',
+            't2.phase': 'Extração Paralela',
+            't2.title': 'Coordenadas, Rotação & OSRM',
+            't2.out': '→ 322 JPEGs limpos + data/*.js',
+            't3.phase': 'Moderação Visual',
+            't3.title': 'Revisão por 3 Moderadores em Paralelo',
+            't3.desc': 'Inspeção imagem a imagem das 171 fotos para adequação etária, nitidez técnica, orientação e LGPD: 10 imagens foram removidas (5 cenas impróprias, 4 tremidas/escuras e 1 com terceiros) e 12 vitrines rotacionadas em 90°.',
+            't3.out': '→ 161 fotos publicáveis (29,24 MiB)',
+            't4.phase': 'Reconciliação & Construção',
+            't4.title': 'Narrativa Bilíngue, Atrações & Mapa',
+            't4.out': '→ index.html + narrative/attractions/i18n.js',
+            't5.phase': 'Auditoria',
+            't5.title': 'QA Técnico & Governança LGPD',
+            't5.out': '→ Zero erros, zero EXIF e zero PII',
+            't6.phase': 'Publicação',
+            't6.title': 'Infográfico Bilíngue, Docs & Deploy',
+            't6.out': '→ Online via HTTPS + file://',
+
+            's3.title': 'Reconciliação Inteligente de Fontes',
+            's3.tag': 'Solução para o Fim da Linha do Tempo Web no Google Maps',
+            'method.title': '📌 Nota Metodológica — Reconstrução do Trajeto sem Timeline Web',
+            'method.pill': 'Detalhe Técnico Centralizado',
+            'f1.date': '03/05/2026 · Bom Jesus (PI)',
+            'f1.title': 'Galinhada da Claudiana',
+            'f2.date': '04/05/2026 · Alvorada do Gurguéia (PI)',
+            'f2.title': 'Poço Violeto',
+            'f3.date': '06/05/2026 · SRN & Coronel José Dias',
+            'f3.title': 'Chegada Antecipada',
+            'f3.desc': 'Recorde de registros: 125 fotos (123 GPS) em um único dia — Acesso ao João Pimenta (1), Museu do Homem Americano (73), Museu da Natureza (44) e Cerâmica Capivara (7).',
+            'f4.date': '07/05/2026 · PARNA Serra da Capivara',
+            'f4.title': 'Jornada com Iderlan',
+            'f4.desc': '29 fotos (26 GPS) cobrindo Boqueirão da Pedra Furada (11), Caldeirão dos Rodrigues (14), Sítio João Pimenta (2) e Baixão do Ouro (2) — com destaque ao Museu Zabelê.',
+
+            'th.leg': 'Trecho',
+            'th.date': 'Data',
+            'th.road': 'Rodovia / Via',
+            'th.gmaps': 'Google Maps (km)',
+            'th.osrm': 'OSRM (km)',
+            'th.pts': 'Pts Polilinha',
+            'r1.leg': 'Brasília (DF) → Barreiras (BA)',
+            'r1.date': '01/05/2026',
+            'r1.osrm': '609,3',
+            'r2.leg': 'Barreiras (BA) → Bom Jesus (PI)',
+            'r2.date': '02/05/2026',
+            'r2.osrm': '467,9',
+            'r3.leg': 'Loop Cânions do Viana & Galinhada (4x4)*',
+            'r3.date': '03/05/2026',
+            'r3.road': 'Vicinais / BR-135',
+            'r3.osrm': '314,5',
+            'r4.leg': 'Bom Jesus → Poço Violeto → Petrolina (PE)',
+            'r4.date': '04/05/2026',
+            'r4.osrm': '645,3',
+            'r5.leg': 'Petrolina (PE) → SRN → Coronel José Dias',
+            'r5.date': '06/05/2026',
+            'r5.osrm': '332,6',
+            'r6.leg': 'Circuito interno PARNA (com Iderlan)*',
+            'r6.date': '07/05/2026',
+            'r6.road': 'Vias internas / PI-140',
+            'r6.osrm': '92,2',
+            'r7.leg': 'São Raimundo Nonato → Barreiras (BA)',
+            'r7.date': '08–09/05/2026',
+            'r7.osrm': '537,3',
+            'r8.leg': 'Barreiras (BA) → Brasília (DF)',
+            'r8.date': '10/05/2026',
+            'r8.osrm': '608,0',
+            'tf.label': 'Totais — *Excluídos loops locais da soma principal Google Maps',
+            'tf.gmaps': '3.128 km',
+            'tf.osrm': '3.607,1 km',
+            'tf.pts': '1.396 pts',
+
+            's4.title': 'Prompt Modelo Reutilizável para Nova Expedição',
+            's4.tag': 'Copie, Preencha os Colchetes e Execute',
+            's4.lead': 'Abaixo está o prompt-modelo completo — em Português ou Inglês conforme o idioma selecionado acima — para replicar exatamente esta arquitetura multiagente em qualquer nova viagem ou expedição de campo, já com contorno ao fim do Google Maps Timeline web, suporte bilíngue PT/EN, tooltips interativos, proteção LGPD e publicação automática.',
+            's4.copyBtn': 'Copiar Prompt Modelo',
+            's4.downloadBtn': 'Baixar Prompt (.md)',
+            's4.chipsLabel': 'Placeholders para editar:',
+
+            's5.title': 'Decisões Técnicas, Correções em Voo & Governança LGPD',
+            's5.tag': 'Rigor de Engenharia & Proteção de Dados',
+            'd1.badge': 'Mídia & Orientação',
+            'd1.title': 'Rotação EXIF + 12 Vitrines Ajustadas',
+            'd1.impact': 'Resultado: 161 fotos bem orientadas · 29,24 MiB totais',
+            'd2.badge': 'Moderação Visual',
+            'd2.title': 'Adequação Etária & Qualidade',
+            'd2.desc': 'Três moderadores inspecionaram todas as 171 fotos originais e removeram 10 imagens: 5 cenas rupestres sexuais explícitas/sugestivas inadequadas para menores, 4 tremidas/escuras e 1 com rostos identificáveis de terceiros.',
+            'd2.impact': 'Resultado: 100% revisado · 161 fotos publicadas',
+            'd3.badge': 'Rotas & Cartografia',
+            'd3.title': 'Alinhamento de Waypoints OSRM',
+            'd3.impact': 'Resultado: 8 rotas, 1.396 pontos simplificados',
+            'd4.badge': 'Privacidade & Bilíngue',
+            'd4.title': 'Strip EXIF Binário, PT/EN & Offline-First',
+            'd4.impact': 'Resultado: 0 tags EXIF sensíveis · ~186 KB/foto',
+            'lgpd.title': 'Governança de Privacidade & Conformidade LGPD (Lei nº 13.709/2018)',
+
+            'footer.home': '← História Interativa',
+            'footer.pages': 'GitHub Pages ↗',
+            'footer.repo': 'Repositório GitHub ↗',
+            'footer.trip': 'Expedição Serra da Capivara 2026 · 1 a 10 de maio de 2026 · Brasília → Piauí → Pernambuco → Piauí → Brasília'
+          },
+          html: {
+            'hero.subtitle': 'De um arquivo <strong>.zip fotográfico</strong>, um print de roteiro, um relato autoral e dados do Google Maps até uma história interativa bilíngue (PT/EN) publicada na web: veja como <strong>8 papéis agênticos</strong> colaboraram em paralelo — incluindo <strong>3 moderadores visuais</strong> — para extrair coordenadas geográficas, reconciliar fontes, moderar o acervo para adequação etária e LGPD, eliminar metadados EXIF binários e entregar atrações bilíngues e tooltips interativos.',
+            's1.lead': 'Em vez de pedir tudo em um único prompt monolítico, o trabalho foi fatiado em <strong>8 papéis especializados</strong> com contratos de dados claros (<code>expedicao.js</code>, <code>routes.js</code>, <code>narrative.js</code>, <code>attractions.js</code> e <code>i18n.js</code>). Isso permitiu extração em PowerShell, navegação autenticada no Google Maps, revisão visual paralela por <strong>3 moderadores</strong>, curadoria editorial bilíngue (PT/EN), cartografia front-end com tooltips e infográfico autônomo convergindo para uma auditoria QA/LGPD antes da publicação.',
+            'a1.m1': '<strong>Ferramentas:</strong> Shell/PowerShell, Git CLI, GitHub CLI (<code>gh</code>), gestão de subagentes',
+            'a1.m2': '<strong>Entregas:</strong> Estrutura do repo, <code>.gitignore</code>, integração final, deploy HTTPS',
+            'a1.m3': '<strong>Decisão-chave:</strong> Wrappers <code>window.*</code> em JS para funcionar online e offline via <code>file://</code>',
+            'a2.desc': 'Acessou a conta logada do Google Maps, identificou a restrição web da Linha do Tempo, inspecionou <em>Planos de viagem</em> e <em>Quero visitar</em>, validou os 11 sítios e extraiu distâncias oficiais.',
+            'a2.m1': '<strong>Ferramentas:</strong> Navegador automatizado autenticado no Google Maps',
+            'a2.m2': '<strong>Entregas:</strong> Coordenadas exatas dos 11 pontos, km/duração oficiais (3.128 km)',
+            'a2.m3': '<strong>Decisão-chave:</strong> Contornar o bloqueio da Timeline web com <em>Planos de viagem</em> + GPS das fotos',
+            'a3.desc': 'Processou o arquivo <code>.zip</code> fotográfico em PowerShell puro usando <code>System.Drawing</code>, removeu o campo <code>device</code> e todas as tags EXIF binárias dos 322 JPEGs publicados, e obteve polilinhas OSRM.',
+            'a3.m1': '<strong>Ferramentas:</strong> PowerShell, <code>System.IO.Compression</code>, <code>System.Drawing</code>, OSRM',
+            'a3.m2': '<strong>Entregas:</strong> <code>process_photos.ps1</code>, <code>fetch_routes.ps1</code>, <code>expedicao.js</code>, <code>routes.js</code>',
+            'a3.m3': '<strong>Decisão-chave:</strong> Rotação EXIF antes do resize + regravação limpa (0 tags EXIF binárias)',
+            'a4.m1': '<strong>Ferramentas:</strong> Inspeção visual direta imagem a imagem em 3 lotes paralelos',
+            'a4.m2': '<strong>Entregas:</strong> 10 remoções (5 cenas impróprias, 4 tremidas/escuras, 1 com terceiros) + 12 rotações 90°',
+            'a4.m3': '<strong>Decisão-chave:</strong> Acervo final reduzido a 161 fotos seguras, nítidas e bem orientadas',
+            'a5.m1': '<strong>Ferramentas:</strong> Análise de texto, síntese factual e redação bilíngue (PT/EN)',
+            'a5.m2': '<strong>Entregas:</strong> <code>narrative.js</code>, <code>attractions.js</code> (10 atrações) e <code>i18n.js</code>',
+            'a5.m3': '<strong>Decisão-chave:</strong> Destaque humano para o guia Iderlan e o Museu Zabelê, sem telefone pessoal',
+            'a6.desc': 'Programou a história interativa: mapa com rotas coloridas, Tour Guiado dia a dia, nova seção <strong>História das Atrações Visitadas</strong> (<code>#atracoes</code>), seletor PT/EN sem cookies, tooltips em cada visual, galeria das 161 fotos e Lightbox.',
+            'a6.m1': '<strong>Ferramentas:</strong> HTML5, CSS3, JavaScript vanilla, Leaflet.js',
+            'a6.m2': '<strong>Entregas:</strong> <code>index.html</code>, mapa, Tour Guiado, <code>#atracoes</code>, galeria e Lightbox',
+            'a6.m3': '<strong>Decisão-chave:</strong> Estado PT/EN em memória + <code>?lang=en</code> e miniaturas <code>thumb/</code> na grade',
+            'a7.m1': '<strong>Ferramentas:</strong> HTML5, CSS3, SVG vetorial inline e JS vanilla',
+            'a7.m2': '<strong>Entregas:</strong> <code>infografico.html</code> (PT/EN), <code>README.md</code> e <code>AGENTS.md</code> alinhados',
+            'a7.m3': '<strong>Decisão-chave:</strong> Zero dependências externas para funcionar online e offline (<code>file://</code>)',
+            'a8.m1': '<strong>Ferramentas:</strong> Validação de scripts, varredura anti-PII/EXIF, navegador real',
+            'a8.m2': '<strong>Entregas:</strong> Relatório de correções, conformidade LGPD, smoke test HTTPS',
+            'a8.m3': '<strong>Decisão-chave:</strong> Bloquear qualquer vazamento de metadados ou PII antes do <code>git push</code>',
+            't1.desc': 'Inspeção do <code>.zip</code> com 171 fotos originais, leitura do print do roteiro planejado e do relato autoral. Ao acessar o Google Maps, detectou-se o aviso de que a Linha do Tempo agora é exclusiva do celular.',
+            't2.desc': 'Extração das coordenadas geográficas e orientação original das fotos, geração de versões <code>web/</code> e <code>thumb/</code> sem metadados EXIF binários, geocodificação dos 11 sítios e download das 8 polilinhas no OSRM.',
+            't4.desc': 'Cruzamento de datas/horas reais com o roteiro, criando 9 capítulos, <strong>10 atrações bilíngues</strong> (<code>#atracoes</code>), seletor PT/EN sem cookies, tooltips em cada visual e destaque a Iderlan &amp; Museu Zabelê.',
+            't5.desc': 'Checagem cruzada de referências entre arquivos, remoção do campo <code>device</code>, confirmação de 0 tags EXIF sensíveis nos 322 JPEGs, ajuste de waypoints OSRM e omissão de telefone e e-mail pessoais.',
+            't6.desc': 'Centralização da Nota Metodológica neste infográfico autônomo PT/EN (com tooltips e prompt-modelo nos dois idiomas), alinhamento de <code>README.md</code> e <code>AGENTS.md</code>, deploy HTTPS e teste visual.',
+            's3.lead': 'Durante a etapa de navegador, o Google Maps exibiu a limitação <strong><em>"A Linha do Tempo não está mais disponível em navegadores da Web"</em></strong> (recurso restrito ao aplicativo móvel). Em vez de interromper o projeto, os agentes triangularam <strong>4 fontes verificáveis</strong> para reconstruir o trajeto real com precisão cirúrgica.',
+            'method.p1': 'Ao inspecionar a conta logada no navegador, o Google Maps Web exibiu a mensagem: <strong><em>"A Linha do Tempo não está mais disponível em navegadores da Web"</em></strong> (o histórico de deslocamentos passou a ficar restrito ao aplicativo móvel). Por isso, o trajeto real foi reconstruído de forma auditável a partir de <strong>4 fontes verificáveis</strong>:',
+            'method.li1': '<strong>Lista <code>Planos de viagem</code> / locais salvos</strong> na conta do Google Maps (confrontada com o roteiro planejado em <code>Planejamento.docx</code> e <code>Roteiro.xlsx</code>);',
+            'method.li2': '<strong>Geocodificação dos 11 clusters GPS</strong> formados por <strong>156 fotos com coordenadas originais</strong> somadas a <strong>5 fotos inferidas</strong> por proximidade temporal;',
+            'method.li3': '<strong>Timestamps exatos das 161 fotos publicadas</strong> (lidos antes da limpeza binária de EXIF), permitindo ordenar paradas e detectar a chegada antecipada em 06/05;',
+            'method.li4': '<strong>Distâncias rodoviárias oficiais do Google Maps (3.128 km principais)</strong> combinadas às polilinhas detalhadas da API <strong>OSRM (3.607,1 km com loops locais)</strong>.',
+            'method.foot': 'Nota editorial: este detalhamento técnico foi concentrado aqui no infográfico para manter a leitura da página principal da expedição (<code>index.html</code>) mais fluida e convidativa.',
+            'f1.desc': 'O plano previa piquenique nos cânions, mas o GPS registrou parada gastronômica autêntica na comunidade Conceição (2 fotos em <code>-9.4856, -43.9680</code>).',
+            'f2.desc': 'Oásis de águas cristalinas descoberto na travessia rumo a Petrolina (3 fotos com GPS em <code>-8.5470, -43.9499</code>), ausente do cronograma inicial.',
+            's3.callout': '<strong>Nota de Transparência:</strong> Nos dias 01, 02, 05, 08, 09 e 10 de maio não há fotos dentro do arquivo <code>.zip</code> selecionado. Esses deslocamentos foram reconstruídos cruzando o planejamento, o relato autoral e as rotas oficiais rodoviárias, mantendo explícita no site a distinção entre <em>GPS comprovado</em> e <em>deslocamento estimado</em>.',
+            'd1.desc': 'O script lê a tag EXIF <code>Orientation</code> e aplica <code>RotateFlip</code> antes de gerar <code>web/</code> e <code>thumb/</code>. Na revisão visual, 12 vitrines horizontais de museu receberam rotação adicional de 90° para leitura perfeita.',
+            'd3.desc': 'Ajustar waypoints intermediários evitou desvios de roteamento automático no OSRM e fez as polilinhas baterem com os trechos oficiais do Google Maps — por exemplo, Brasília → Barreiras em <strong>609,3 km</strong> vs. <strong>610 km</strong>.',
+            'd4.desc': 'Todos os 322 JPEGs (<code>161 web + 161 thumb</code>) saem sem GPS, câmera, data ou autor embutidos, e o campo <code>device</code> foi removido do JSON. Wrappers <code>.js</code> funcionam via <code>file://</code> e o idioma PT/EN usa apenas memória + <code>?lang=en</code>.',
+            'lgpd.p1': 'Em conformidade com os princípios de <strong>minimização, necessidade e transparência</strong> da LGPD, o repositório público adota cinco camadas de proteção: (1) <strong>omissão intencional de PII</strong> (nenhum telefone pessoal — inclusive o do guia local Iderlan — e nenhum e-mail pessoal no código, dados ou documentação); (2) <strong>remoção do campo <code>device</code></strong> dos arquivos JSON/JS; (3) <strong>0 tags EXIF sensíveis nos 322 JPEGs publicados</strong> (sem GPS, modelo de câmera, data ou autor embutidos nos binários); (4) <strong>moderação visual completa</strong> das 171 imagens originais, com remoção de foto contendo rostos identificáveis de terceiros e 5 cenas inadequadas para menores; e (5) <strong>transparência de terceiros</strong> — enquanto o <code>index.html</code> utiliza provedores externos de mapa/fontes (Leaflet/unpkg, Google Fonts e tiles de mapa), este infográfico é <strong>100% autônomo</strong> (zero CDNs, cookies, armazenamento local do navegador ou analytics).',
+            'lgpd.p2': '<strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — solicitações de esclarecimento, correção ou remoção de conteúdo podem ser registradas via <em>Issues</em> no repositório oficial: <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" style="color:#4c1d95;font-weight:700;">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.',
+            'footer.lgpd': '<strong>Aviso LGPD (Lei nº 13.709/2018):</strong> Esta página é 100% autônoma — não utiliza cookies, rastreadores, armazenamento local do navegador ou bibliotecas externas. Os 322 JPEGs publicados não possuem tags EXIF sensíveis, o campo <code>device</code> foi removido e dados pessoais privados (telefone e e-mail) foram omitidos. <strong>Controlador / Canal do Titular (Art. 18):</strong> Welles Matias de Abreu (<a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>).'
+          },
+          aria: {
+            'lang.groupAria': 'Selecionar idioma',
+            'kpis.aria': 'Métricas reais do projeto',
+            'nav.aria': 'Navegação por seções',
+            'svg1.aria': 'Diagrama SVG da arquitetura multiagente com 8 papéis em fluxo paralelo',
+            'svg2.aria': 'Diagrama SVG mostrando 4 fontes convergindo para a reconciliação real da expedição',
+            'method.aria': 'Nota Metodológica sobre a Reconstrução do Trajeto',
+            'table.aria': 'Comparativo Google Maps vs OSRM por trecho',
+            's4.chipsAria': 'Variáveis para personalizar no prompt',
+            'lgpd.aria': 'Governança de Privacidade e LGPD',
+            'tipAria.kpis': 'Explicar faixa de KPIs',
+            'tipAria.arch': 'Explicar diagrama de arquitetura multiagente',
+            'tipAria.cards': 'Explicar cards dos 8 papéis agênticos',
+            'tipAria.timeline': 'Explicar linha do tempo de 6 etapas',
+            'tipAria.rec': 'Explicar diagrama de reconciliação de fontes',
+            'tipAria.table': 'Explicar tabela comparativa Google Maps vs OSRM',
+            'tipAria.prompt': 'Explicar prompt modelo reutilizável',
+            'tipAria.decisions': 'Explicar decisões técnicas e governança LGPD'
+          },
+          svg: {
+            'svg1.lane': 'EXECUÇÃO PARALELA ESPECIALIZADA (6 FRENTES)',
+            'svg1.in.title': 'ENTRADA DO USUÁRIO',
+            'svg1.in.zip': 'Arquivo .zip',
+            'svg1.in.zipSub': '171 fotos originais',
+            'svg1.in.plan': 'Print do Roteiro',
+            'svg1.in.planSub': 'Planejamento + Excel',
+            'svg1.in.notes': 'Relato + Google Maps',
+            'svg1.in.notesSub': 'Notas autorais & conta',
+            'svg1.n1.title': '1. COORDENADOR',
+            'svg1.n1.sub': 'Orquestração & Pipeline',
+            'svg1.n1.b1': '• Define contratos JSON/JS',
+            'svg1.n1.b2': '• Dispara 8 papéis agênticos',
+            'svg1.n1.b3': '• Integra entregas & Git',
+            'svg1.n1.foot': 'GitHub Pages + Cache-Busting',
+            'svg1.n2.title': '2. NAVEGADOR GOOGLE MAPS (browser-maps)',
+            'svg1.n2.sub': 'Planos de viagem · geocodifica 11 sítios · 3.128 km oficiais',
+            'svg1.n3.title': '3. ENGENHEIRO DE MÍDIA & ROTAS (media-routes)',
+            'svg1.n3.sub': '161 fotos (29,24 MiB) · strip EXIF binário · sem device · OSRM',
+            'svg1.n4.title': '4. MODERADOR VISUAL & ADEQUAÇÃO (×3 agentes)',
+            'svg1.n4.sub': 'Revisa 171 fotos · remove 10 · rotaciona 12 vitrines (90°)',
+            'svg1.n5.title': '5. CURADOR EDITORIAL & ATRAÇÕES (editorial-curator)',
+            'svg1.n5.sub': '9 capítulos · 10 atrações PT/EN · Iderlan & Museu Zabelê',
+            'svg1.n6.title': '6. CARTÓGRAFO FRONT-END (frontend-cartographer)',
+            'svg1.n6.sub': 'Leaflet · PT/EN · #atracoes · tooltips · 161 fotos',
+            'svg1.n7.title': '7. ARQUITETO DE INFOGRÁFICO (infographic-architect)',
+            'svg1.n7.sub': 'Autônomo · zero CDN · PT/EN · tooltips · prompt copiável',
+            'svg1.n8.title': '8. AUDITOR QA & LGPD',
+            'svg1.n8.sub': 'qa-auditor + Coordenador',
+            'svg1.n8.b1': '• Integridade referencial',
+            'svg1.n8.b2': '• 0 EXIF nos 322 JPEGs',
+            'svg1.n8.b3': '• 0 PII / 0 CDNs (infogr.)',
+            'svg1.n8.b4': '• Teste PT/EN & tooltips',
+            'svg1.n8.foot': '✓ Aprovado p/ Publicação',
+            'svg1.out.live': 'NO AR',
+            'svg1.out.info': 'infografico',
+            'svg1.out.docs': 'docs .md',
+
+            'svg2.alert': '⚠ OBSTÁCULO REAL: "A Linha do Tempo não está mais disponível em navegadores da Web" → SOLUÇÃO: Triangulação de 4 Fontes',
+            'svg2.srcA.title': 'FONTE A · PLANOS DE VIAGEM / ROTEIRO',
+            'svg2.srcA.sub': 'Locais salvos + Planejamento.docx + Roteiro.xlsx',
+            'svg2.srcB.title': 'FONTE B · 11 CLUSTERS GPS GEOCODIFICADOS',
+            'svg2.srcB.sub': '156 fotos GPS original + 5 inferidas validadas no Maps',
+            'svg2.srcC.title': 'FONTE C · TIMESTAMPS DAS 161 FOTOS',
+            'svg2.srcC.sub': 'Sequência horária exata (0 EXIF nos JPEGs publicados)',
+            'svg2.srcD.title': 'FONTE D · GOOGLE MAPS + OSRM',
+            'svg2.srcD.sub': '3.128 km oficiais + 3.607,1 km (polilinhas OSRM)',
+            'svg2.eng.title': 'MOTOR DE RECONCILIAÇÃO',
+            'svg2.eng.sub': 'Haversine + Janela Temporal',
+            'svg2.eng.b1': '• Vincula foto → sítio mais próximo',
+            'svg2.eng.b2': '• Infere as 5 fotos sem GPS',
+            'svg2.eng.b3': '• Contrasta datas reais vs. plano',
+            'svg2.eng.foot': '100% auditável e reproduzível',
+            'svg2.f1.title': 'ACHADO 1 · GALINHADA DA CLAUDIANA',
+            'svg2.f1.sub': '03/05 · Bom Jesus (Conceição) — fora do piquenique',
+            'svg2.f2.title': 'ACHADO 2 · POÇO VIOLETO',
+            'svg2.f2.sub': '04/05 · Alvorada do Gurguéia — desvio rumo a PE',
+            'svg2.f3.title': 'ACHADO 3 · CHEGADA ANTECIPADA (06/05)',
+            'svg2.f3.sub': '125 fotos em 1 dia: Museus + Cerâmica + João Pimenta',
+            'svg2.f4.title': 'ACHADO 4 · JORNADA COM IDERLAN (07/05)',
+            'svg2.f4.sub': 'Pedra Furada, Caldeirão dos Rodrigues e João Pimenta'
+          },
+          tips: {
+            'infog-kpis': {
+              title: 'Faixa de 6 KPIs Reais',
+              body: 'Resume os indicadores auditados da expedição: 29,24 MiB otimizados, 161 fotos (156 GPS original + 5 inferidas), 100% de moderação visual (10 removidas · 12 rotacionadas), 11 sítios, 3.128 km principais (3.607,1 km OSRM) e 8 papéis agênticos.'
+            },
+            'svg-architecture': {
+              title: 'Diagrama da Arquitetura Multiagente',
+              body: 'Leia da esquerda para a direita: entradas brutas → Coordenador → 6 frentes especializadas em paralelo (incluindo 3 moderadores visuais) → Auditor QA & LGPD → publicação no GitHub Pages.'
+            },
+            'agent-cards': {
+              title: 'Cards dos 8 Papéis Agênticos',
+              body: 'Detalha ferramentas, entregas e decisões-chave de cada papel — agora incluindo redação bilíngue PT/EN, 10 histórias das atrações visitadas (#atracoes) e tooltips interativos.'
+            },
+            'process-timeline': {
+              title: 'Linha do Tempo (6 Etapas)',
+              body: 'Mostra a evolução sequencial do projeto, da descoberta da limitação do Timeline web até o strip EXIF binário, moderação em paralelo, camada bilíngue e validação visual pós-deploy.'
+            },
+            'svg-reconciliation': {
+              title: 'Diagrama de Reconciliação de Fontes',
+              body: 'Explica como 4 fontes independentes (Planos de viagem, 11 clusters GPS, timestamps das 161 fotos e Google Maps + OSRM) convergem via cálculo Haversine para revelar os 4 achados reais da viagem.'
+            },
+            'routes-table': {
+              title: 'Tabela Google Maps × OSRM',
+              body: 'Compara a distância rodoviária oficial do Google Maps (3.128 km nos trechos principais) com as polilinhas OSRM (3.607,1 km incluindo loops locais) e a quantidade de vértices simplificados (1.396 pts).'
+            },
+            'prompt-box': {
+              title: 'Prompt Modelo Reutilizável',
+              body: 'Entregue no idioma ativo (PT ou EN). Substitua os colchetes [EXEMPLO], clique em Copiar ou Baixar (.md) e use o texto para replicar esta arquitetura multiagente em uma nova expedição.'
+            },
+            'decisions-grid': {
+              title: 'Decisões Técnicas & Governança LGPD',
+              body: 'Registra as escolhas de engenharia que sustentam segurança, fidelidade e privacidade: rotação EXIF + 12 vitrines, moderação etária, alinhamento OSRM, strip EXIF nos 322 JPEGs e zero rastreamento.'
+            }
+          }
+        },
+        en: {
+          htmlLang: 'en',
+          pageTitle: 'Agentic Infographic — How the Serra da Capivara 2026 Expedition Was Built',
+          metaDesc: 'Multi-agent architecture, source reconciliation, technical decisions, LGPD privacy governance, bilingual PT/EN support, interactive tooltips, and reusable prompt for the Serra da Capivara 2026 Expedition.',
+          indexHref: 'index.html?lang=en',
+          promptFilename: 'reusable-prompt-multiagent-expedition.md',
+          promptText: PROMPT_EN,
+          copyIdle: 'Copy Reusable Prompt',
+          copyDone: '✓ Prompt copied!',
+          copyToast: '✓ Prompt copied to clipboard.',
+          copyFail: 'Please select the text manually to copy.',
+          downloadToast: '✓ Download started: reusable-prompt-multiagent-expedition.md',
+          text: {
+            'hero.eyebrow': 'Agentic Architecture · Digital Travel Engineering',
+            'hero.title': 'How the Serra da Capivara 2026 Expedition Was Built',
+            'hero.backBtn': '← Back to Interactive Story',
+            'hero.githubBtn': 'GitHub Repository ↗',
+
+            'kpi1.label': 'Optimized Archive',
+            'kpi1.value': '29.24 MiB',
+            'kpi1.sub': 'Web 26.40 MiB (1280px) + Thumb 2.83 MiB (420px) · ~186 KB/photo avg',
+            'kpi2.label': 'Photos & GPS',
+            'kpi2.value': '161 Photos / 156 GPS',
+            'kpi2.sub': '5 inferred by timestamp · 0 sensitive EXIF tags across 322 JPEGs',
+            'kpi3.label': 'Visual Review & LGPD',
+            'kpi3.value': '100% Reviewed',
+            'kpi3.sub': '10 removed · 12 rotated (age-appropriateness & privacy)',
+            'kpi4.label': 'Geocoded Sites',
+            'kpi4.value': '11 Sites',
+            'kpi4.sub': '10 days · 4 states (DF · BA · PI · PE) · 10 bilingual attractions',
+            'kpi5.label': 'Road Distance',
+            'kpi5.value': '3,128 km',
+            'kpi5.sub': 'Main Google Maps legs · 3,607.1 km with OSRM local loops',
+            'kpi6.label': 'AI Orchestration',
+            'kpi6.value': '8 Agentic Roles',
+            'kpi6.sub': 'Includes 3 moderators, PT/EN, attractions & tooltips',
+
+            'tip.hintKpis': 'Hover or tap to explain the KPIs',
+            'tip.btnLabel': 'How to read this diagram',
+            'tip.btnCards': 'About the 8 roles',
+            'tip.btnTimeline': 'About these stages',
+            'tip.btnRec': 'How triangulation works',
+            'tip.btnTable': 'About the route table',
+            'tip.btnPrompt': 'Usage tip',
+            'tip.btnDecisions': 'About governance',
+
+            'nav.label': 'Jump to:',
+            'nav.home': '← Interactive Story',
+            'nav.s1': '1. Architecture',
+            'nav.s2': '2. Process (6 Steps)',
+            'nav.s3': '3. Reconciliation',
+            'nav.s4': '4. Reusable Prompt',
+            'nav.s5': '5. Decisions & LGPD',
+
+            's1.title': 'Multi-Agent Architecture',
+            's1.tag': 'Parallel Coordination · Clear Role Separation',
+            'agents.groupLabel': 'Breakdown of the 8 Agentic Roles',
+
+            'a1.badge': 'Role 1 · Orchestration',
+            'a1.title': 'Coordinator Agent',
+            'a1.desc': 'Planned the end-to-end architecture, defined JSON/JS data contracts (including attractions and PT/EN i18n), dispatched parallel subagents, integrated outputs, and deployed to GitHub Pages with cache-busting.',
+            'a2.badge': 'Role 2 · Web Browsing',
+            'a2.title': 'Browser Agent (Google Maps)',
+            'a3.badge': 'Role 3 · Data Engineering',
+            'a3.title': 'Media & Routes Engineer',
+            'a4.badge': 'Role 4 · Moderation (×3)',
+            'a4.title': 'Visual Moderator & Age Review',
+            'a4.desc': 'Three moderator agents visually inspected all 171 original photos in parallel for age-appropriateness, technical sharpness, display orientation, and third-party privacy.',
+            'a5.badge': 'Role 5 · Bilingual Narrative',
+            'a5.title': 'Editorial & Attractions Curator',
+            'a5.desc': 'Crafted 9 chapters, Planned vs. Actual comparison, 10 visited-attraction stories, and full PT/EN dictionaries — highlighting human memory around guide Iderlan and the Zabelê Museum.',
+            'a6.badge': 'Role 6 · Visualization',
+            'a6.title': 'Front-End Cartographer',
+            'a7.badge': 'Role 7 · Visual Docs',
+            'a7.title': 'Infographic Architect',
+            'a7.desc': 'Built this 100% self-contained technical explainer — zero external CDNs, cookies, or analytics — with inline PT/EN switching, interactive tooltips, centralized Methodological Note, and bilingual reusable prompt.',
+            'a8.badge': 'Role 8 · Quality & LGPD',
+            'a8.title': 'QA & LGPD Auditor',
+            'a8.desc': 'Audited referential integrity across photo, site, chapter, and attraction IDs; confirmed 0 sensitive EXIF tags across 322 JPEGs, zero PII and zero CDNs here, and verified PT/EN switching and tooltips.',
+
+            's2.title': 'Creation Process Timeline',
+            's2.tag': 'From Raw Archive to Verified Deploy',
+            't1.phase': 'Discovery',
+            't1.title': 'Inventory & Timeline Diagnosis',
+            't1.out': '→ Multi-source strategy defined',
+            't2.phase': 'Parallel Extraction',
+            't2.title': 'Coordinates, Rotation & OSRM',
+            't2.out': '→ 322 clean JPEGs + data/*.js',
+            't3.phase': 'Visual Moderation',
+            't3.title': 'Review by 3 Parallel Moderators',
+            't3.desc': 'Image-by-image check of all 171 photos for age suitability, sharpness, orientation, and LGPD: 10 removed (5 unsuitable rock-art scenes, 4 blurry/dark, 1 with identifiable bystanders) and 12 display cases rotated 90°.',
+            't3.out': '→ 161 publishable photos (29.24 MiB)',
+            't4.phase': 'Reconciliation & Build',
+            't4.title': 'Bilingual Story, Attractions & Map',
+            't4.out': '→ index.html + narrative/attractions/i18n.js',
+            't5.phase': 'Auditing',
+            't5.title': 'Technical QA & LGPD Governance',
+            't5.out': '→ Zero errors, zero EXIF, zero PII',
+            't6.phase': 'Release',
+            't6.title': 'Bilingual Infographic, Docs & Deploy',
+            't6.out': '→ Live via HTTPS + file://',
+
+            's3.title': 'Smart Source Reconciliation',
+            's3.tag': 'Workaround for Retired Google Maps Web Timeline',
+            'method.title': '📌 Methodological Note — Route Reconstruction Without Web Timeline',
+            'method.pill': 'Centralized Technical Detail',
+            'f1.date': 'May 3, 2026 · Bom Jesus (PI)',
+            'f1.title': 'Galinhada da Claudiana',
+            'f2.date': 'May 4, 2026 · Alvorada do Gurguéia (PI)',
+            'f2.title': 'Poço Violeto',
+            'f3.date': 'May 6, 2026 · SRN & Coronel José Dias',
+            'f3.title': 'Early Arrival',
+            'f3.desc': 'Peak capture day: 125 photos (123 GPS) in a single day — João Pimenta access (1), Museum of the American Man (73), Museum of Nature (44), and Capivara Ceramics (7).',
+            'f4.date': 'May 7, 2026 · Serra da Capivara NP',
+            'f4.title': 'Journey with Iderlan',
+            'f4.desc': '29 photos (26 GPS) across Boqueirão da Pedra Furada (11), Caldeirão dos Rodrigues (14), Sítio João Pimenta (2), and Baixão do Ouro (2) — spotlighting the Zabelê Museum.',
+
+            'th.leg': 'Leg',
+            'th.date': 'Date',
+            'th.road': 'Highway / Road',
+            'th.gmaps': 'Google Maps (km)',
+            'th.osrm': 'OSRM (km)',
+            'th.pts': 'Polyline Pts',
+            'r1.leg': 'Brasília (DF) → Barreiras (BA)',
+            'r1.date': '2026-05-01',
+            'r1.osrm': '609.3',
+            'r2.leg': 'Barreiras (BA) → Bom Jesus (PI)',
+            'r2.date': '2026-05-02',
+            'r2.osrm': '467.9',
+            'r3.leg': 'Cânions do Viana & Galinhada Loop (4x4)*',
+            'r3.date': '2026-05-03',
+            'r3.road': 'Local roads / BR-135',
+            'r3.osrm': '314.5',
+            'r4.leg': 'Bom Jesus → Poço Violeto → Petrolina (PE)',
+            'r4.date': '2026-05-04',
+            'r4.osrm': '645.3',
+            'r5.leg': 'Petrolina (PE) → SRN → Coronel José Dias',
+            'r5.date': '2026-05-06',
+            'r5.osrm': '332.6',
+            'r6.leg': 'Internal National Park loop (with Iderlan)*',
+            'r6.date': '2026-05-07',
+            'r6.road': 'Park roads / PI-140',
+            'r6.osrm': '92.2',
+            'r7.leg': 'São Raimundo Nonato → Barreiras (BA)',
+            'r7.date': '2026-05-08–09',
+            'r7.osrm': '537.3',
+            'r8.leg': 'Barreiras (BA) → Brasília (DF)',
+            'r8.date': '2026-05-10',
+            'r8.osrm': '608.0',
+            'tf.label': 'Totals — *Local loops excluded from main Google Maps sum',
+            'tf.gmaps': '3,128 km',
+            'tf.osrm': '3,607.1 km',
+            'tf.pts': '1,396 pts',
+
+            's4.title': 'Reusable Prompt for a New Expedition',
+            's4.tag': 'Copy, Fill the Brackets & Run',
+            's4.lead': 'Below is the complete reusable prompt — delivered in Portuguese or English matching your active language toggle — to replicate this multi-agent architecture on any future road trip or field expedition, with the Web Timeline workaround, bilingual PT/EN UX, tooltips, LGPD governance, and automated deployment.',
+            's4.copyBtn': 'Copy Reusable Prompt',
+            's4.downloadBtn': 'Download Prompt (.md)',
+            's4.chipsLabel': 'Placeholders to customize:',
+
+            's5.title': 'Technical Decisions, Mid-Flight Fixes & LGPD Governance',
+            's5.tag': 'Engineering Rigor & Data Protection',
+            'd1.badge': 'Media & Orientation',
+            'd1.title': 'EXIF Rotation + 12 Display Cases Fixed',
+            'd1.impact': 'Result: 161 properly oriented photos · 29.24 MiB total',
+            'd2.badge': 'Visual Moderation',
+            'd2.title': 'Age-Appropriateness & Quality',
+            'd2.desc': 'Three moderators inspected all 171 original photos and removed 10: 5 explicit/suggestive rock-art scenes unsuitable for minors, 4 blurry/dark frames, and 1 containing identifiable bystanders.',
+            'd2.impact': 'Result: 100% reviewed · 161 published photos',
+            'd3.badge': 'Routes & Cartography',
+            'd3.title': 'OSRM Waypoint Alignment',
+            'd3.impact': 'Result: 8 routes, 1,396 simplified vertices',
+            'd4.badge': 'Privacy & Bilingual',
+            'd4.title': 'Binary EXIF Strip, PT/EN & Offline-First',
+            'd4.impact': 'Result: 0 sensitive EXIF tags · ~186 KB/photo',
+            'lgpd.title': 'Privacy Governance & LGPD Compliance (Brazilian Law 13.709/2018)',
+
+            'footer.home': '← Interactive Story',
+            'footer.pages': 'GitHub Pages ↗',
+            'footer.repo': 'GitHub Repository ↗',
+            'footer.trip': 'Serra da Capivara Expedition 2026 · May 1–10, 2026 · Brasília → Piauí → Pernambuco → Piauí → Brasília'
+          },
+          html: {
+            'hero.subtitle': 'From a <strong>photo .zip archive</strong>, an itinerary screenshot, personal trip notes, and Google Maps data to a live bilingual (PT/EN) interactive story: see how <strong>8 agentic roles</strong> worked in parallel — including <strong>3 visual moderators</strong> — to extract GPS coordinates, reconcile sources, moderate for age-appropriateness and LGPD, strip binary EXIF tags, and deliver bilingual attractions and interactive tooltips.',
+            's1.lead': 'Instead of one monolithic prompt, the work was split into <strong>8 specialized roles</strong> with clear data contracts (<code>expedicao.js</code>, <code>routes.js</code>, <code>narrative.js</code>, <code>attractions.js</code>, and <code>i18n.js</code>). That enabled parallel PowerShell extraction, authenticated Google Maps checks, <strong>3-agent visual moderation</strong>, bilingual (PT/EN) curation, interactive cartography with tooltips, and this self-contained infographic — all converging into QA/LGPD auditing before release.',
+            'a1.m1': '<strong>Tools:</strong> Shell/PowerShell, Git CLI, GitHub CLI (<code>gh</code>), subagent orchestration',
+            'a1.m2': '<strong>Deliverables:</strong> Repo structure, <code>.gitignore</code>, final integration, HTTPS deploy',
+            'a1.m3': '<strong>Key decision:</strong> <code>window.*</code> JS wrappers for seamless online &amp; <code>file://</code> use',
+            'a2.desc': 'Accessed the logged-in Google Maps account, detected the Web Timeline limitation, inspected <em>Travel plans</em> and <em>Want to go</em> lists, validated all 11 stops, and extracted official distances.',
+            'a2.m1': '<strong>Tools:</strong> Automated browser authenticated in Google Maps',
+            'a2.m2': '<strong>Deliverables:</strong> Exact coordinates for 11 sites, official km/duration (3,128 km)',
+            'a2.m3': '<strong>Key decision:</strong> Bypass Web Timeline shutdown via <em>Travel plans</em> + photo GPS',
+            'a3.desc': 'Processed the raw photo <code>.zip</code> in pure PowerShell using <code>System.Drawing</code>, removed the <code>device</code> field and all binary EXIF tags from the 322 published JPEGs, and fetched OSRM polylines.',
+            'a3.m1': '<strong>Tools:</strong> PowerShell, <code>System.IO.Compression</code>, <code>System.Drawing</code>, OSRM',
+            'a3.m2': '<strong>Deliverables:</strong> <code>process_photos.ps1</code>, <code>fetch_routes.ps1</code>, <code>expedicao.js</code>, <code>routes.js</code>',
+            'a3.m3': '<strong>Key decision:</strong> EXIF rotation before resizing + clean re-encode (0 binary EXIF tags)',
+            'a4.m1': '<strong>Tools:</strong> Direct image-by-image inspection in 3 parallel batches',
+            'a4.m2': '<strong>Deliverables:</strong> 10 removals (5 unsuitable scenes, 4 blurry/dark, 1 bystander) + 12 90° rotations',
+            'a4.m3': '<strong>Key decision:</strong> Final archive curated to 161 safe, sharp, properly oriented photos',
+            'a5.m1': '<strong>Tools:</strong> Text analysis, factual synthesis &amp; bilingual writing (PT/EN)',
+            'a5.m2': '<strong>Deliverables:</strong> <code>narrative.js</code>, <code>attractions.js</code> (10 attractions) &amp; <code>i18n.js</code>',
+            'a5.m3': '<strong>Key decision:</strong> Human spotlight on guide Iderlan &amp; Zabelê Museum, no personal phone',
+            'a6.desc': 'Built the interactive story: color-coded route map, day-by-day Guided Tour, new <strong>Story of Visited Attractions</strong> (<code>#atracoes</code>), cookie-free PT/EN toggle, tooltips on every visual, 161-photo gallery, and Lightbox.',
+            'a6.m1': '<strong>Tools:</strong> HTML5, CSS3, vanilla JavaScript, Leaflet.js',
+            'a6.m2': '<strong>Deliverables:</strong> <code>index.html</code>, map, Guided Tour, <code>#atracoes</code>, gallery &amp; Lightbox',
+            'a6.m3': '<strong>Key decision:</strong> In-memory PT/EN state + <code>?lang=en</code> and <code>thumb/</code> grid loading',
+            'a7.m1': '<strong>Tools:</strong> HTML5, CSS3, inline vector SVG &amp; vanilla JS',
+            'a7.m2': '<strong>Deliverables:</strong> <code>infografico.html</code> (PT/EN), <code>README.md</code> &amp; <code>AGENTS.md</code> aligned',
+            'a7.m3': '<strong>Key decision:</strong> Zero external dependencies for full online &amp; offline (<code>file://</code>) use',
+            'a8.m1': '<strong>Tools:</strong> Script checks, anti-PII/EXIF scans, live browser testing',
+            'a8.m2': '<strong>Deliverables:</strong> Fix log, LGPD compliance report, HTTPS smoke test',
+            'a8.m3': '<strong>Key decision:</strong> Block any metadata or PII leak before <code>git push</code>',
+            't1.desc': 'Inspected the <code>.zip</code> archive with 171 raw photos, planned itinerary screenshot, and author notes. Google Maps confirmed Timeline is now restricted to the mobile app.',
+            't2.desc': 'Extracted coordinates and original orientations, generated binary-EXIF-free <code>web/</code> and <code>thumb/</code> sets, geocoded 11 stops, and fetched 8 OSRM road polylines.',
+            't4.desc': 'Cross-referenced real dates/times against the plan, delivering 9 chapters, <strong>10 bilingual attractions</strong> (<code>#atracoes</code>), cookie-free PT/EN switching, visual tooltips, and Iderlan &amp; Zabelê highlights.',
+            't5.desc': 'Cross-checked cross-file IDs, stripped the <code>device</code> field, verified 0 sensitive EXIF tags across 322 JPEGs, tuned OSRM waypoints, and omitted personal phone and email.',
+            't6.desc': 'Centralized the Methodological Note inside this self-contained PT/EN infographic (with tooltips and dual-language prompt), updated <code>README.md</code> &amp; <code>AGENTS.md</code>, deployed, and ran visual checks.',
+            's3.lead': 'During browser inspection, Google Maps displayed the restriction <strong><em>"Timeline is no longer available on web browsers"</em></strong> (restricted to the mobile app). Rather than blocking the project, the agents triangulated <strong>4 verifiable sources</strong> to reconstruct the real route accurately.',
+            'method.p1': 'When checking the logged-in account on desktop, Google Maps Web displayed: <strong><em>"Timeline is no longer available on web browsers"</em></strong> (location history moved to the mobile app). The actual journey was therefore reconstructed transparently from <strong>4 verifiable sources</strong>:',
+            'method.li1': '<strong><code>Planos de viagem</code> (Travel plans) / saved places</strong> in Google Maps (cross-checked with <code>Planejamento.docx</code> and <code>Roteiro.xlsx</code>);',
+            'method.li2': '<strong>Geocoding of the 11 GPS clusters</strong> built from <strong>156 photos with original coordinates</strong> plus <strong>5 temporally inferred photos</strong>;',
+            'method.li3': '<strong>Exact timestamps of all 161 published photos</strong> (read prior to binary EXIF stripping), ordering stops and uncovering the May 6 early arrival;',
+            'method.li4': '<strong>Official Google Maps road distances (3,128 km main legs)</strong> paired with detailed <strong>OSRM polylines (3,607.1 km with local loops)</strong>.',
+            'method.foot': 'Editorial note: this technical breakdown is consolidated here in the infographic to keep the main expedition story (<code>index.html</code>) cleaner and easier to read.',
+            'f1.desc': 'The plan called for a canyon picnic, but GPS captured an authentic lunch stop in the Conceição community (2 photos at <code>-9.4856, -43.9680</code>).',
+            'f2.desc': 'Crystal-clear spring oasis discovered on the drive toward Petrolina (3 GPS photos at <code>-8.5470, -43.9499</code>), absent from the original schedule.',
+            's3.callout': '<strong>Transparency Note:</strong> On May 1, 2, 5, 8, 9, and 10 there are no photos inside the selected <code>.zip</code> archive. Those transit legs were reconstructed from planning docs, author notes, and official road routes, keeping the distinction between <em>verified GPS</em> and <em>estimated transit</em> explicit.',
+            'd1.desc': 'The script reads EXIF <code>Orientation</code> and applies <code>RotateFlip</code> before creating <code>web/</code> and <code>thumb/</code>. Visual review added 90° rotations to 12 horizontal museum display cases.',
+            'd3.desc': 'Tuning intermediate waypoints prevented OSRM detours and matched official Google Maps distances — e.g., Brasília → Barreiras at <strong>609.3 km</strong> vs. <strong>610 km</strong>.',
+            'd4.desc': 'All 322 JPEGs (<code>161 web + 161 thumb</code>) carry zero embedded GPS, camera, date, or author tags, and <code>device</code> was dropped from JSON. JS wrappers support <code>file://</code> and PT/EN lives solely in memory + <code>?lang=en</code>.',
+            'lgpd.p1': 'Aligned with LGPD principles of <strong>data minimization, necessity, and transparency</strong>, the public repository applies five protection layers: (1) <strong>intentional omission of PII</strong> (no personal phone — including local guide Iderlan — and no personal email in code, data, or docs); (2) <strong>removal of the <code>device</code> field</strong> from JSON/JS files; (3) <strong>0 sensitive EXIF tags across all 322 published JPEGs</strong> (no embedded GPS, camera model, date, or author); (4) <strong>full visual moderation</strong> of all 171 raw photos, removing 1 bystander photo and 5 unsuitable scenes; and (5) <strong>third-party transparency</strong> — while <code>index.html</code> uses external map/font providers (Leaflet/unpkg, Google Fonts, and map tiles), this infographic is <strong>100% self-contained</strong> (zero CDNs, cookies, browser local storage, or analytics).',
+            'lgpd.p2': '<strong>Data Controller / Rights Channel (Art. 18, LGPD):</strong> Welles Matias de Abreu — requests for confirmation, correction, or removal can be opened via <em>Issues</em> on the official repository: <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" style="color:#4c1d95;font-weight:700;">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.',
+            'footer.lgpd': '<strong>LGPD Notice (Law 13.709/2018):</strong> This page is 100% self-contained — zero cookies, trackers, browser local storage, or external libraries. All 322 published JPEGs carry zero sensitive EXIF tags, the <code>device</code> field was removed, and private personal details (phone and email) were omitted. <strong>Controller / Rights Channel (Art. 18):</strong> Welles Matias de Abreu (<a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>).'
+          },
+          aria: {
+            'lang.groupAria': 'Select language',
+            'kpis.aria': 'Verified project metrics',
+            'nav.aria': 'Section navigation',
+            'svg1.aria': 'SVG diagram of the 8-role parallel multi-agent architecture',
+            'svg2.aria': 'SVG diagram showing 4 sources converging into route reconciliation',
+            'method.aria': 'Methodological Note on Route Reconstruction',
+            'table.aria': 'Google Maps vs OSRM comparison by leg',
+            's4.chipsAria': 'Editable prompt placeholders',
+            'lgpd.aria': 'Privacy Governance and LGPD',
+            'tipAria.kpis': 'Explain KPI strip',
+            'tipAria.arch': 'Explain multi-agent architecture diagram',
+            'tipAria.cards': 'Explain the 8 agentic role cards',
+            'tipAria.timeline': 'Explain 6-stage timeline',
+            'tipAria.rec': 'Explain source reconciliation diagram',
+            'tipAria.table': 'Explain Google Maps vs OSRM table',
+            'tipAria.prompt': 'Explain reusable prompt template',
+            'tipAria.decisions': 'Explain technical decisions and LGPD governance'
+          },
+          svg: {
+            'svg1.lane': 'SPECIALIZED PARALLEL EXECUTION (6 TRACKS)',
+            'svg1.in.title': 'USER INPUTS',
+            'svg1.in.zip': '.zip Archive',
+            'svg1.in.zipSub': '171 original photos',
+            'svg1.in.plan': 'Itinerary Shot',
+            'svg1.in.planSub': 'Plan + Spreadsheet',
+            'svg1.in.notes': 'Notes + Google Maps',
+            'svg1.in.notesSub': 'Journal & account',
+            'svg1.n1.title': '1. COORDINATOR',
+            'svg1.n1.sub': 'Orchestration & Pipeline',
+            'svg1.n1.b1': '• Defines JSON/JS contracts',
+            'svg1.n1.b2': '• Runs 8 agentic roles',
+            'svg1.n1.b3': '• Integrates & pushes Git',
+            'svg1.n1.foot': 'GitHub Pages + Cache-Busting',
+            'svg1.n2.title': '2. GOOGLE MAPS BROWSER (browser-maps)',
+            'svg1.n2.sub': 'Travel plans · geocodes 11 sites · 3,128 km official',
+            'svg1.n3.title': '3. MEDIA & ROUTES ENGINEER (media-routes)',
+            'svg1.n3.sub': '161 photos (29.24 MiB) · EXIF strip · no device · OSRM',
+            'svg1.n4.title': '4. VISUAL MODERATOR & AGE REVIEW (×3)',
+            'svg1.n4.sub': 'Checks 171 photos · removes 10 · rotates 12 cases (90°)',
+            'svg1.n5.title': '5. EDITORIAL & ATTRACTIONS (editorial-curator)',
+            'svg1.n5.sub': '9 chapters · 10 PT/EN attractions · Iderlan & Zabelê',
+            'svg1.n6.title': '6. FRONT-END CARTOGRAPHER (frontend-cartographer)',
+            'svg1.n6.sub': 'Leaflet · PT/EN · #atracoes · tooltips · 161 photos',
+            'svg1.n7.title': '7. INFOGRAPHIC ARCHITECT (infographic-architect)',
+            'svg1.n7.sub': 'Self-contained · 0 CDN · PT/EN · tooltips · prompt',
+            'svg1.n8.title': '8. QA & LGPD AUDITOR',
+            'svg1.n8.sub': 'qa-auditor + Coordinator',
+            'svg1.n8.b1': '• Referential integrity',
+            'svg1.n8.b2': '• 0 EXIF in 322 JPEGs',
+            'svg1.n8.b3': '• 0 PII / 0 CDNs (infog.)',
+            'svg1.n8.b4': '• PT/EN & tooltip check',
+            'svg1.n8.foot': '✓ Cleared for Release',
+            'svg1.out.live': 'LIVE',
+            'svg1.out.info': 'infographic',
+            'svg1.out.docs': 'docs .md',
+
+            'svg2.alert': '⚠ REAL BLOCKER: "Timeline is no longer available on web browsers" → FIX: 4-Source Triangulation',
+            'svg2.srcA.title': 'SOURCE A · TRAVEL PLANS / ITINERARY',
+            'svg2.srcA.sub': 'Saved places + Planejamento.docx + Roteiro.xlsx',
+            'svg2.srcB.title': 'SOURCE B · 11 GEOCODED GPS CLUSTERS',
+            'svg2.srcB.sub': '156 original GPS photos + 5 inferred via Maps',
+            'svg2.srcC.title': 'SOURCE C · 161 PHOTO TIMESTAMPS',
+            'svg2.srcC.sub': 'Exact time order (0 EXIF in published JPEGs)',
+            'svg2.srcD.title': 'SOURCE D · GOOGLE MAPS + OSRM',
+            'svg2.srcD.sub': '3,128 km official + 3,607.1 km (OSRM polylines)',
+            'svg2.eng.title': 'RECONCILIATION ENGINE',
+            'svg2.eng.sub': 'Haversine + Time Window',
+            'svg2.eng.b1': '• Maps photo → nearest site',
+            'svg2.eng.b2': '• Infers the 5 GPS-less photos',
+            'svg2.eng.b3': '• Compares actual vs. plan',
+            'svg2.eng.foot': '100% auditable & reproducible',
+            'svg2.f1.title': 'FINDING 1 · GALINHADA DA CLAUDIANA',
+            'svg2.f1.sub': 'May 3 · Bom Jesus (Conceição) — beyond picnic plan',
+            'svg2.f2.title': 'FINDING 2 · POÇO VIOLETO',
+            'svg2.f2.sub': 'May 4 · Alvorada do Gurguéia — detour toward PE',
+            'svg2.f3.title': 'FINDING 3 · EARLY ARRIVAL (MAY 6)',
+            'svg2.f3.sub': '125 photos in 1 day: Museums + Ceramics + João Pimenta',
+            'svg2.f4.title': 'FINDING 4 · JOURNEY WITH IDERLAN (MAY 7)',
+            'svg2.f4.sub': 'Pedra Furada, Caldeirão dos Rodrigues & João Pimenta'
+          },
+          tips: {
+            'infog-kpis': {
+              title: '6 Real KPI Strip',
+              body: 'Summarizes audited expedition figures: 29.24 MiB optimized, 161 photos (156 original GPS + 5 inferred), 100% visually moderated (10 removed · 12 rotated), 11 sites, 3,128 km main legs (3,607.1 km OSRM), and 8 agentic roles.'
+            },
+            'svg-architecture': {
+              title: 'Multi-Agent Architecture Diagram',
+              body: 'Read left to right: raw inputs → Coordinator → 6 parallel specialized tracks (including 3 visual moderators) → QA & LGPD Auditor → GitHub Pages release.'
+            },
+            'agent-cards': {
+              title: '8 Agentic Role Cards',
+              body: 'Details tools, deliverables, and key decisions for every role — now including PT/EN localization, 10 visited-attraction stories (#atracoes), and interactive tooltips.'
+            },
+            'process-timeline': {
+              title: '6-Stage Process Timeline',
+              body: 'Shows step-by-step execution from spotting the Web Timeline shutdown through binary EXIF stripping, parallel moderation, bilingual UI, and post-deploy verification.'
+            },
+            'svg-reconciliation': {
+              title: 'Source Reconciliation Diagram',
+              body: 'Illustrates how 4 independent sources (Travel plans, 11 GPS clusters, 161 photo timestamps, and Google Maps + OSRM) converge via Haversine matching to uncover 4 real findings.'
+            },
+            'routes-table': {
+              title: 'Google Maps × OSRM Table',
+              body: 'Compares official Google Maps road distances (3,128 km main legs) against OSRM polylines (3,607.1 km including local loops) and simplified vertex counts (1,396 pts).'
+            },
+            'prompt-box': {
+              title: 'Reusable Prompt Template',
+              body: 'Served in your active language (PT or EN). Replace bracketed placeholders, click Copy or Download (.md), and run it to replicate this multi-agent architecture for a new trip.'
+            },
+            'decisions-grid': {
+              title: 'Technical Decisions & LGPD Governance',
+              body: 'Documents the engineering controls behind reliability and privacy: EXIF rotation + 12 display cases, age review, OSRM alignment, binary EXIF stripping across 322 JPEGs, and zero tracking.'
+            }
+          }
+        }
+      };
+
+      var currentLang = 'pt';
+
       var btnCopy = document.getElementById('btn-copy-prompt');
       var btnDownload = document.getElementById('btn-download-prompt');
       var promptEl = document.getElementById('prompt-template');
+      var promptFilenameEl = document.getElementById('prompt-filename');
       var feedback = document.getElementById('copy-feedback');
+      var metaDescEl = document.querySelector('meta[name="description"]');
+      var tooltipEl = document.getElementById('visualTooltip');
+      var activeTipKey = null;
 
+      function applyLanguage(lang, updateUrl) {
+        currentLang = (lang === 'en') ? 'en' : 'pt';
+        var dict = I18N[currentLang];
+
+        document.documentElement.setAttribute('lang', dict.htmlLang);
+        document.title = dict.pageTitle;
+        if (metaDescEl) metaDescEl.setAttribute('content', dict.metaDesc);
+
+        var textNodes = document.querySelectorAll('[data-i18n]');
+        for (var i = 0; i < textNodes.length; i++) {
+          var key = textNodes[i].getAttribute('data-i18n');
+          if (Object.prototype.hasOwnProperty.call(dict.text, key)) {
+            textNodes[i].textContent = dict.text[key];
+          }
+        }
+
+        var htmlNodes = document.querySelectorAll('[data-i18n-html]');
+        for (var j = 0; j < htmlNodes.length; j++) {
+          var hKey = htmlNodes[j].getAttribute('data-i18n-html');
+          if (Object.prototype.hasOwnProperty.call(dict.html, hKey)) {
+            htmlNodes[j].innerHTML = dict.html[hKey];
+          }
+        }
+
+        var ariaNodes = document.querySelectorAll('[data-i18n-aria]');
+        for (var k = 0; k < ariaNodes.length; k++) {
+          var aKey = ariaNodes[k].getAttribute('data-i18n-aria');
+          if (Object.prototype.hasOwnProperty.call(dict.aria, aKey)) {
+            ariaNodes[k].setAttribute('aria-label', dict.aria[aKey]);
+          }
+        }
+
+        var svgNodes = document.querySelectorAll('[data-svg-i18n]');
+        for (var s = 0; s < svgNodes.length; s++) {
+          var sKey = svgNodes[s].getAttribute('data-svg-i18n');
+          if (Object.prototype.hasOwnProperty.call(dict.svg, sKey)) {
+            svgNodes[s].textContent = dict.svg[sKey];
+          }
+        }
+
+        if (promptEl) promptEl.textContent = dict.promptText;
+        if (promptFilenameEl) promptFilenameEl.textContent = dict.promptFilename;
+        if (btnCopy) {
+          btnCopy.classList.remove('copied');
+          btnCopy.textContent = dict.copyIdle;
+        }
+
+        var backLinks = [
+          document.getElementById('hero-back-link'),
+          document.getElementById('nav-back-link'),
+          document.getElementById('footer-back-link')
+        ];
+        for (var b = 0; b < backLinks.length; b++) {
+          if (backLinks[b]) backLinks[b].setAttribute('href', dict.indexHref);
+        }
+
+        var langBtns = document.querySelectorAll('[data-lang-btn]');
+        for (var lb = 0; lb < langBtns.length; lb++) {
+          var isActive = langBtns[lb].getAttribute('data-lang-btn') === currentLang;
+          langBtns[lb].classList.toggle('active', isActive);
+          langBtns[lb].setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        }
+
+        if (activeTipKey && tooltipEl && tooltipEl.classList.contains('is-visible')) {
+          renderTooltipContent(activeTipKey);
+        }
+
+        if (updateUrl && window.history && typeof window.history.replaceState === 'function') {
+          try {
+            var url = new URL(window.location.href);
+            if (currentLang === 'en') {
+              url.searchParams.set('lang', 'en');
+            } else {
+              url.searchParams.delete('lang');
+            }
+            window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+          } catch (err) {
+            // Safe fallback on restricted file:// environments
+          }
+        }
+      }
+
+      function detectInitialLanguage() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var q = (params.get('lang') || '').toLowerCase();
+          return q === 'en' ? 'en' : 'pt';
+        } catch (err) {
+          return 'pt';
+        }
+      }
+
+      var allLangButtons = document.querySelectorAll('[data-lang-btn]');
+      for (var i = 0; i < allLangButtons.length; i++) {
+        allLangButtons[i].addEventListener('click', function () {
+          var targetLang = this.getAttribute('data-lang-btn');
+          if (targetLang !== currentLang) {
+            applyLanguage(targetLang, true);
+          }
+        });
+      }
+
+      // ===== INTERACTIVE VISUAL TOOLTIP (#visualTooltip) =====
+      function renderTooltipContent(key) {
+        if (!tooltipEl) return false;
+        var dict = I18N[currentLang];
+        var entry = dict.tips[key];
+        if (!entry) return false;
+        tooltipEl.innerHTML = '';
+        var titleSpan = document.createElement('span');
+        titleSpan.className = 'visual-tooltip-title';
+        titleSpan.textContent = entry.title;
+        var bodySpan = document.createElement('span');
+        bodySpan.className = 'visual-tooltip-body';
+        bodySpan.textContent = entry.body;
+        tooltipEl.appendChild(titleSpan);
+        tooltipEl.appendChild(bodySpan);
+        return true;
+      }
+
+      function positionTooltip(x, y) {
+        if (!tooltipEl) return;
+        var pad = 12;
+        var offsetX = 16;
+        var offsetY = 18;
+        var vw = window.innerWidth || document.documentElement.clientWidth || 1024;
+        var vh = window.innerHeight || document.documentElement.clientHeight || 768;
+        var rect = tooltipEl.getBoundingClientRect();
+        var w = rect.width || 300;
+        var h = rect.height || 110;
+
+        var left = x + offsetX;
+        var top = y + offsetY;
+
+        if (left + w + pad > vw) {
+          left = Math.max(pad, x - w - offsetX);
+        }
+        if (left < pad) left = pad;
+
+        if (top + h + pad > vh) {
+          top = Math.max(pad, y - h - offsetY);
+        }
+        if (top < pad) top = pad;
+
+        tooltipEl.style.left = Math.round(left) + 'px';
+        tooltipEl.style.top = Math.round(top) + 'px';
+      }
+
+      function showTooltip(key, x, y) {
+        if (!tooltipEl || !renderTooltipContent(key)) return;
+        activeTipKey = key;
+        tooltipEl.setAttribute('aria-hidden', 'false');
+        tooltipEl.classList.add('is-visible');
+        positionTooltip(x, y);
+      }
+
+      function showTooltipNearElement(key, el) {
+        if (!el) return;
+        var r = el.getBoundingClientRect();
+        showTooltip(key, r.left + Math.min(r.width * 0.5, 220), r.top + Math.min(r.height, 44));
+      }
+
+      function hideTooltip() {
+        if (!tooltipEl) return;
+        activeTipKey = null;
+        tooltipEl.classList.remove('is-visible');
+        tooltipEl.setAttribute('aria-hidden', 'true');
+      }
+
+      var tipTargets = document.querySelectorAll('[data-visual-tip]');
+      for (var t = 0; t < tipTargets.length; t++) {
+        (function (el) {
+          var key = el.getAttribute('data-visual-tip');
+          el.addEventListener('mouseenter', function (e) {
+            showTooltip(key, e.clientX, e.clientY);
+          });
+          el.addEventListener('mousemove', function (e) {
+            if (activeTipKey === key) {
+              positionTooltip(e.clientX, e.clientY);
+            } else {
+              showTooltip(key, e.clientX, e.clientY);
+            }
+          });
+          el.addEventListener('mouseleave', function () {
+            hideTooltip();
+          });
+          el.addEventListener('focusin', function (e) {
+            showTooltipNearElement(key, e.target || el);
+          });
+          el.addEventListener('focusout', function (e) {
+            if (!el.contains(e.relatedTarget)) hideTooltip();
+          });
+        })(tipTargets[t]);
+      }
+
+      var tipTriggers = document.querySelectorAll('[data-visual-tip-trigger]');
+      for (var tr = 0; tr < tipTriggers.length; tr++) {
+        (function (btn) {
+          var key = btn.getAttribute('data-visual-tip-trigger');
+          btn.addEventListener('mouseenter', function (e) {
+            showTooltip(key, e.clientX, e.clientY);
+          });
+          btn.addEventListener('mousemove', function (e) {
+            positionTooltip(e.clientX, e.clientY);
+          });
+          btn.addEventListener('mouseleave', function () {
+            hideTooltip();
+          });
+          btn.addEventListener('focusin', function () {
+            showTooltipNearElement(key, btn);
+          });
+          btn.addEventListener('focusout', function () {
+            hideTooltip();
+          });
+          btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            if (activeTipKey === key && tooltipEl && tooltipEl.classList.contains('is-visible')) {
+              hideTooltip();
+            } else {
+              showTooltipNearElement(key, btn);
+            }
+          });
+        })(tipTriggers[tr]);
+      }
+
+      document.addEventListener('click', function (e) {
+        if (!e.target || !e.target.closest || !e.target.closest('[data-visual-tip-trigger]')) {
+          hideTooltip();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          hideTooltip();
+        }
+      });
+
+      window.addEventListener('scroll', function () {
+        if (activeTipKey) hideTooltip();
+      }, { passive: true });
+
+      // ===== COPY & DOWNLOAD REUSABLE PROMPT =====
       function showFeedback(msg) {
         if (!feedback) return;
         feedback.textContent = msg;
@@ -1673,13 +3082,14 @@ Comece listando os arquivos de entrada disponíveis, proponha o plano de execuç
       }
 
       function markCopied() {
-        var original = btnCopy.textContent;
-        btnCopy.textContent = '✓ Prompt copiado!';
+        var dict = I18N[currentLang];
+        btnCopy.textContent = dict.copyDone;
         btnCopy.classList.add('copied');
-        showFeedback('✓ Prompt copiado para a área de transferência.');
+        showFeedback(dict.copyToast);
         clearTimeout(markCopied._t);
         markCopied._t = setTimeout(function () {
-          btnCopy.textContent = original || 'Copiar Prompt Modelo';
+          var activeDict = I18N[currentLang];
+          btnCopy.textContent = activeDict.copyIdle;
           btnCopy.classList.remove('copied');
         }, 2600);
       }
@@ -1706,20 +3116,21 @@ Comece listando os arquivos de entrada disponíveis, proponha o plano de execuç
 
       if (btnCopy && promptEl) {
         btnCopy.addEventListener('click', function () {
-          var text = promptEl.textContent;
+          var dict = I18N[currentLang];
+          var text = dict.promptText;
           if (navigator.clipboard && window.isSecureContext) {
             navigator.clipboard.writeText(text).then(markCopied).catch(function () {
               if (fallbackCopy(text)) {
                 markCopied();
               } else {
-                showFeedback('Selecione o texto manualmente para copiar.');
+                showFeedback(dict.copyFail);
               }
             });
           } else {
             if (fallbackCopy(text)) {
               markCopied();
             } else {
-              showFeedback('Selecione o texto manualmente para copiar.');
+              showFeedback(dict.copyFail);
             }
           }
         });
@@ -1727,19 +3138,23 @@ Comece listando os arquivos de entrada disponíveis, proponha o plano de execuç
 
       if (btnDownload && promptEl) {
         btnDownload.addEventListener('click', function () {
-          var text = promptEl.textContent;
+          var dict = I18N[currentLang];
+          var text = dict.promptText;
           var blob = new Blob([text], { type: 'text/markdown;charset=utf-8' });
           var url = URL.createObjectURL(blob);
           var a = document.createElement('a');
           a.href = url;
-          a.download = 'prompt-modelo-expedicao-multiagente.md';
+          a.download = dict.promptFilename;
           document.body.appendChild(a);
           a.click();
           document.body.removeChild(a);
           setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-          showFeedback('✓ Download iniciado: prompt-modelo-expedicao-multiagente.md');
+          showFeedback(dict.downloadToast);
         });
       }
+
+      // Initialize language from URL (?lang=en)
+      applyLanguage(detectInitialLanguage(), false);
     })();
   </script>
 </body>

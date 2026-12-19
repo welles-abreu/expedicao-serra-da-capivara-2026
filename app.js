@@ -912,8 +912,14 @@
     }
 
     // Call to Action
-    const ctaText = story.callToAction || 'Conheça, divulgue e apoie as iniciativas comunitárias da Serra da Capivara e o Museu Zabelê.';
-    setText('iderlanCtaText', ctaText);
+    const cta = story.callToAction;
+    if (cta && typeof cta === 'object') {
+      setText('iderlanCtaTitle', cta.title || 'Por que apoiar o Museu Zabelê');
+      setText('iderlanCtaText', cta.text || 'Conheça, divulgue e apoie as iniciativas comunitárias da Serra da Capivara e o Museu Zabelê.');
+    } else {
+      setText('iderlanCtaTitle', 'Por que apoiar o Museu Zabelê');
+      setText('iderlanCtaText', cta || 'Conheça, divulgue e apoie as iniciativas comunitárias da Serra da Capivara e o Museu Zabelê.');
+    }
 
     const seeDay07Btn = document.getElementById('iderlanPhotosBtn');
     if (seeDay07Btn) {

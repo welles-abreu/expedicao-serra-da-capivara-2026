@@ -30,8 +30,7 @@
       navIderlan: 'Iderlan & Zabelê',
       navCompare: 'Planejado × Executado',
       navGallery: 'Galeria ({n})',
-      navInfographic: 'Infográfico Agêntico',
-      navGithub: 'GitHub ↗',
+      navContact: 'Dúvidas & Dicas',
       heroEyebrow: 'Expedição Fotográfica Georreferenciada · Maio de 2026',
       heroTitle: 'Expedição Serra da Capivara 2026',
       heroSubtitle: 'O “S” do Sertão — Brasília · Bahia · Piauí · Pernambuco · Piauí · Brasília',
@@ -93,9 +92,6 @@
       compareEyebrow: 'Auditoria de Campo · 10 Dias',
       compareTitle: 'Roteiro Planejado × Expedição Executada',
       compareSubtitle: 'O mapa real da viagem revelou desvios memoráveis, antecipações logísticas e descobertas que nenhum roteiro prévio teria previsto.',
-      compareInfogPrefix: 'Os detalhes de reconciliação entre o plano original e os registros GPS constam no ',
-      compareInfogLink: 'Infográfico Agêntico',
-      compareInfogSuffix: '.',
       compareDeviationsTitle: 'Principais Desvios & Achados',
       compareTableTitle: 'Comparativo Dia a Dia',
       colDay: 'Dia / Data',
@@ -106,9 +102,9 @@
       lblPlanned: 'Planejado',
       lblExecuted: 'Executado',
       lblEvidence: 'Evidência',
-      galleryEyebrow: 'Acervo Digital Georreferenciado · 29,24 MiB',
+      galleryEyebrow: 'Acervo Digital Georreferenciado · 25,45 MiB',
       galleryTitle: 'Galeria de Fotos',
-      gallerySubtitle: 'Explore as 161 fotografias otimizadas para a web (156 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.',
+      gallerySubtitle: 'Explore as 143 fotografias otimizadas para a web (138 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.',
       filterAllDays: 'Todos',
       filterSiteLabel: 'Filtrar por sítio',
       filterSiteAll: 'Todos os sítios',
@@ -129,11 +125,14 @@
       lbNext: 'Próxima foto',
       footerTagline: 'Registro editorial e cartográfico independente da viagem realizada entre 1 e 10 de maio de 2026, unindo o Cerrado do Planalto Central, os cânions do sul do Piauí, o Vale do São Francisco e o Parque Nacional Serra da Capivara.',
       footerNavTitle: 'Navegação',
+      footerContactTitle: 'Dúvidas ou dicas sobre o roteiro?',
+      footerContactText: 'Planejando visitar os cânions do sul do Piauí, o Vale do São Francisco ou a Serra da Capivara? Envie dúvidas, sugestões ou dicas de trilha pelo LinkedIn.',
+      footerContactBtn: 'Falar com Welles Abreu no LinkedIn ↗',
       footerLgpdTitle: 'Aviso de Privacidade & LGPD (Lei nº 13.709/2018)',
       footerLgpdP1: 'Zero cookies, zero armazenamento local ou de sessão no navegador e zero rastreadores ou ferramentas de análise de audiência. Dados pessoais privados — como telefones, e-mails pessoais e modelo do aparelho fotográfico — foram intencionalmente omitidos desta publicação.',
       footerLgpdP2: '<strong>Recursos externos:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap e Google Fonts recebem apenas o endereço IP técnico necessário à entrega dos mapas e da tipografia.',
-      footerLgpdP3: '<strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 161 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.',
-      footerLgpdCtrl: '<strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.',
+      footerLgpdP3: '<strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 143 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.',
+      footerLgpdCtrl: '<strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>.',
       footerCopy: '© 2026 Expedição Serra da Capivara · Acervo Fotográfico & Cartografia Digital',
       footerStack: 'Construído em HTML, CSS & JS puro · Leaflet 1.9.4',
       tipHint: 'Passe o mouse ou toque em ⓘ · Esc fecha'
@@ -147,8 +146,7 @@
       navIderlan: 'Iderlan & Zabelê',
       navCompare: 'Planned × Executed',
       navGallery: 'Gallery ({n})',
-      navInfographic: 'Agentic Infographic',
-      navGithub: 'GitHub ↗',
+      navContact: 'Questions & Tips',
       heroEyebrow: 'Georeferenced Photo Expedition · May 2026',
       heroTitle: 'Serra da Capivara Expedition 2026',
       heroSubtitle: 'The “S” through Brazil’s Sertão — Brasília · Bahia · Piauí · Pernambuco · Piauí · Brasília',
@@ -210,9 +208,6 @@
       compareEyebrow: 'Field Audit · 10 Days',
       compareTitle: 'Planned Itinerary × Executed Expedition',
       compareSubtitle: 'The real map of the trip revealed memorable detours, logistical shortcuts, and discoveries no prior plan could have predicted.',
-      compareInfogPrefix: 'Full reconciliation details between the original plan and GPS records are documented in the ',
-      compareInfogLink: 'Agentic Infographic',
-      compareInfogSuffix: '.',
       compareDeviationsTitle: 'Key Deviations & Findings',
       compareTableTitle: 'Day-by-Day Comparison',
       colDay: 'Day / Date',
@@ -223,9 +218,9 @@
       lblPlanned: 'Planned',
       lblExecuted: 'Executed',
       lblEvidence: 'Evidence',
-      galleryEyebrow: 'Georeferenced Digital Archive · 29.24 MiB',
+      galleryEyebrow: 'Georeferenced Digital Archive · 25.45 MiB',
       galleryTitle: 'Photo Gallery',
-      gallerySubtitle: 'Browse all 161 web-optimized photographs (156 with original EXIF GPS and 5 with inferred site), with coordinates and direct shortcuts to the interactive map. Privacy-reviewed and suitable for all ages — archaeological and funerary museum records appear strictly in scientific and educational context.',
+      gallerySubtitle: 'Browse all 143 web-optimized photographs (138 with original EXIF GPS and 5 with inferred site), with coordinates and direct shortcuts to the interactive map. Privacy-reviewed and suitable for all ages — archaeological and funerary museum records appear strictly in scientific and educational context.',
       filterAllDays: 'All',
       filterSiteLabel: 'Filter by site',
       filterSiteAll: 'All sites',
@@ -246,11 +241,14 @@
       lbNext: 'Next photo',
       footerTagline: 'Independent editorial and cartographic record of the journey taken from May 1 to 10, 2026, linking the Central Plateau Cerrado, southern Piauí canyons, the São Francisco Valley, and Serra da Capivara National Park.',
       footerNavTitle: 'Navigation',
+      footerContactTitle: 'Questions or tips about the route?',
+      footerContactText: 'Planning to visit the canyons of southern Piauí, the São Francisco Valley, or Serra da Capivara? Send questions, suggestions, or trail tips on LinkedIn.',
+      footerContactBtn: 'Message Welles Abreu on LinkedIn ↗',
       footerLgpdTitle: 'Privacy Notice & LGPD (Brazilian Law No. 13,709/2018)',
       footerLgpdP1: 'Zero cookies, zero browser local or session storage, and zero trackers or analytics tools. Private personal details — such as phone numbers, personal emails, and camera model — were intentionally omitted from this publication.',
       footerLgpdP2: '<strong>External resources:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap, and Google Fonts receive only the technical IP address needed to deliver maps and typography.',
-      footerLgpdP3: '<strong>Archive & suitability:</strong> published <code>.jpg</code> files contain no binary EXIF metadata. All 161 photos underwent visual privacy and all-ages review; archaeological and funerary museum pieces appear strictly in scientific and educational context.',
-      footerLgpdCtrl: '<strong>Controller / Data Subject Channel (LGPD Art. 18):</strong> Welles Matias de Abreu — <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.',
+      footerLgpdP3: '<strong>Archive & suitability:</strong> published <code>.jpg</code> files contain no binary EXIF metadata. All 143 photos underwent visual privacy and all-ages review; archaeological and funerary museum pieces appear strictly in scientific and educational context.',
+      footerLgpdCtrl: '<strong>Controller / Data Subject Channel (LGPD Art. 18):</strong> Welles Matias de Abreu — <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>.',
       footerCopy: '© 2026 Serra da Capivara Expedition · Photo Archive & Digital Cartography',
       footerStack: 'Built in pure HTML, CSS & JS · Leaflet 1.9.4',
       tipHint: 'Hover or tap ⓘ · Esc closes'
@@ -315,10 +313,25 @@
       .replace(/'/g, '&#39;');
   }
 
+  const PREFER_LOCAL_UI_KEYS = new Set([
+    'navContact',
+    'footerContactTitle',
+    'footerContactText',
+    'footerContactBtn',
+    'footerLgpdTitle',
+    'footerLgpdP1',
+    'footerLgpdP2',
+    'footerLgpdP3',
+    'footerLgpdCtrl',
+    'galleryEyebrow',
+    'gallerySubtitle',
+    'kpiPhotosLabel'
+  ]);
+
   function ui(key, vars) {
     const ext = (I18N.ui && I18N.ui[state.lang]) || {};
     const def = DEFAULT_UI[state.lang] || DEFAULT_UI.pt;
-    let text = (ext[key] !== undefined && ext[key] !== null && ext[key] !== '') ? ext[key] : def[key];
+    let text = (!PREFER_LOCAL_UI_KEYS.has(key) && ext[key] !== undefined && ext[key] !== null && ext[key] !== '') ? ext[key] : def[key];
     if (text === undefined || text === null) text = DEFAULT_UI.pt[key] || '';
     text = String(text);
     if (vars && typeof vars === 'object') {
@@ -363,11 +376,6 @@
   function setAttr(id, attr, val) {
     const el = document.getElementById(id);
     if (el) el.setAttribute(attr, val);
-  }
-
-  function infograficoHref(hash) {
-    const base = state.lang === 'en' ? 'infografico.html?lang=en' : 'infografico.html';
-    return hash ? `${base}#${hash}` : base;
   }
 
   function lookupOverride(collection, id) {
@@ -616,19 +624,12 @@
     setText('navCompareLink', ui('navCompare'));
     const navGalleryText = ui('navGallery', { n: formatInt(totalPhotos) });
     setText('navGalleryLink', navGalleryText.includes('(') ? navGalleryText : `${navGalleryText} (${formatInt(totalPhotos)})`);
-    setText('navInfographicLink', ui('navInfographic'));
-    setText('navGithubLink', formatArrowLabel(ui('navGithub'), '↗', 'right'));
+    const navContactLabel = ui('navContact') || (isEn ? 'Questions & Tips' : 'Dúvidas & Dicas');
+    setText('navContactText', navContactLabel);
+    setAttr('navContactLink', 'aria-label', isEn ? 'Questions and tips about the route on LinkedIn' : 'Dúvidas e dicas sobre o roteiro no LinkedIn');
     setAttr('navLinks', 'aria-label', isEn ? 'Main navigation' : 'Navegação principal');
     setAttr('langSwitch', 'aria-label', isEn ? 'Select language' : 'Selecionar idioma');
     setAttr('navToggle', 'aria-label', isEn ? 'Open menu' : 'Abrir menu');
-
-    // Links para infografico.html preservando idioma
-    const infogMain = document.getElementById('navInfographicLink');
-    if (infogMain) infogMain.href = infograficoHref('');
-    const infogFooter = document.getElementById('footerNavInfographic');
-    if (infogFooter) infogFooter.href = infograficoHref('');
-    const infogCompare = document.getElementById('compareInfogLink');
-    if (infogCompare) infogCompare.href = infograficoHref('reconciliacao');
 
     // Hero & Footer
     hydrateHeroAndFooter();
@@ -759,8 +760,12 @@
     setText('footerNavIderlan', ui('navIderlan'));
     setText('footerNavCompare', ui('navCompare'));
     setText('footerNavGallery', isEn ? `Gallery (${formatInt(totalPhotos)} photos)` : `Galeria (${formatInt(totalPhotos)} fotos)`);
-    setText('footerNavInfographic', `${ui('navInfographic')} →`);
-    setText('footerNavGithub', isEn ? 'GitHub Repository ↗' : 'Repositório no GitHub ↗');
+
+    setText('footerContactTitle', ui('footerContactTitle') || (isEn ? 'Questions or tips about the route?' : 'Dúvidas ou dicas sobre o roteiro?'));
+    setText('footerContactText', ui('footerContactText') || (isEn
+      ? 'Planning to visit the canyons of southern Piauí, the São Francisco Valley, or Serra da Capivara? Send questions, suggestions, or trail tips on LinkedIn.'
+      : 'Planejando visitar os cânions do sul do Piauí, o Vale do São Francisco ou a Serra da Capivara? Envie dúvidas, sugestões ou dicas de trilha pelo LinkedIn.'));
+    setText('footerContactBtnText', formatArrowLabel(ui('footerContactBtn') || (isEn ? 'Message Welles Abreu on LinkedIn ↗' : 'Falar com Welles Abreu no LinkedIn ↗'), '↗', 'right'));
 
     setText('footerLgpdTitle', ui('footerLgpdTitle'));
     const setRichOrText = (id, val) => {
@@ -1803,7 +1808,7 @@
   }
 
   /* ========================================================================
-     7. Planejado × Executado (linha discreta com link para infográfico)
+     7. Planejado × Executado
      ======================================================================== */
   function renderComparisonSection() {
     const isEn = state.lang === 'en';
@@ -1812,9 +1817,6 @@
     setText('compareEyebrow', ui('compareEyebrow'));
     setText('compare-title', ui('compareTitle'));
     setText('compareSubtitle', ui('compareSubtitle'));
-    setText('compareInfogPrefix', ui('compareInfogPrefix'));
-    setText('compareInfogLink', ui('compareInfogLink'));
-    setText('compareInfogSuffix', ui('compareInfogSuffix'));
     setText('compareDeviationsTitle', ui('compareDeviationsTitle'));
     setText('compareTableTitle', ui('compareTableTitle'));
     setText('colDay', ui('colDay'));
@@ -1896,7 +1898,7 @@
   }
 
   /* ========================================================================
-     8. Galeria (161 Fotos)
+     8. Galeria (143 Fotos)
      ======================================================================== */
   function renderGalleryControls() {
     setText('galleryEyebrow', ui('galleryEyebrow'));

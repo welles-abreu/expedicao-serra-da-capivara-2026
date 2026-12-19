@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Expedição Serra da Capivara 2026 — Mapa Georreferenciado &amp; Relato Editorial</title>
-  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 161 fotos, 11 sítios, 4 estados, 3.128 km de rotas, história das atrações e a trajetória de Iderlan e do Museu Zabelê." />
+  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 143 fotos, 11 sítios, 4 estados, 3.128 km de rotas, história das atrações e a trajetória de Iderlan e do Museu Zabelê." />
   <meta name="theme-color" content="#1c1614" />
 
   <!-- Tipografia editorial opcional (fallback elegante em CSS) -->
@@ -15,7 +15,7 @@
   <!-- Leaflet 1.9.4 (com fallback offline SVG em app.js) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="styles.css?v=20261219d" />
+  <link rel="stylesheet" href="styles.css?v=20261219e" />
 </head>
 <body>
   <a class="skip-link" id="skipLink" href="#mapa-historia">Pular para o mapa interativo</a>
@@ -41,12 +41,17 @@
         <a href="#atracoes" class="nav-link" id="navAttractionsLink">Atrações</a>
         <a href="#iderlan-zabele" class="nav-link" id="navIderlanLink">Iderlan &amp; Zabelê</a>
         <a href="#comparativo" class="nav-link" id="navCompareLink">Planejado × Executado</a>
-        <a href="#galeria" class="nav-link" id="navGalleryLink">Galeria (161)</a>
-        <a href="infografico.html" class="nav-link nav-link-highlight" id="navInfographicLink">Infográfico Agêntico</a>
-        <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" class="nav-link nav-link-ghost" id="navGithubLink">GitHub ↗</a>
+        <a href="#galeria" class="nav-link" id="navGalleryLink">Galeria (143)</a>
       </nav>
 
       <div class="topbar-actions">
+        <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer" class="topbar-contact-btn" id="navContactLink" aria-label="Dúvidas e dicas sobre o roteiro no LinkedIn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+          </svg>
+          <span id="navContactText">Dúvidas &amp; Dicas</span>
+        </a>
+
         <div class="lang-switch" id="langSwitch" role="group" aria-label="Selecionar idioma">
           <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
@@ -125,9 +130,9 @@
               <div class="kpi-sub" id="kpiStatesSub">O &ldquo;S&rdquo; pelo Cerrado e Caatinga</div>
             </div>
             <div class="kpi-card">
-              <div class="kpi-value" id="kpiPhotos">161 Fotos</div>
+              <div class="kpi-value" id="kpiPhotos">143 Fotos</div>
               <div class="kpi-label" id="kpiPhotosLabel">Acervo curado</div>
-              <div class="kpi-sub" id="kpiPhotosSub">156 com GPS EXIF · 5 inferidas</div>
+              <div class="kpi-sub" id="kpiPhotosSub">138 com GPS EXIF · 5 inferidas</div>
             </div>
             <div class="kpi-card">
               <div class="kpi-value" id="kpiSites">11 Sítios</div>
@@ -197,7 +202,7 @@
             <div class="map-toolbar" data-visual-tip="leaflet-map">
               <div class="map-filter-group" role="group" aria-label="Camadas de dados do mapa">
                 <button type="button" class="map-chip active" id="toggleGpsBtn" aria-pressed="true">
-                  <span aria-hidden="true">●</span> <span id="layerPhotosLabel">Fotos (156)</span>
+                  <span aria-hidden="true">●</span> <span id="layerPhotosLabel">Fotos (138)</span>
                 </button>
                 <button type="button" class="map-chip active" id="toggleSitesBtn" aria-pressed="true">
                   <span aria-hidden="true">◆</span> <span id="layerSitesLabel">Sítios (11)</span>
@@ -349,12 +354,6 @@
           </p>
         </header>
 
-        <p class="compare-infog-note" id="compareInfogNote">
-          <span id="compareInfogPrefix">Os detalhes de reconciliação entre o plano original e os registros GPS constam no </span>
-          <a href="infografico.html#reconciliacao" id="compareInfogLink">Infográfico Agêntico</a>
-          <span id="compareInfogSuffix">.</span>
-        </p>
-
         <div class="visual-section-head">
           <h3 class="visual-subhead" id="compareDeviationsTitle">Principais Desvios &amp; Achados</h3>
           <button type="button" class="visual-tip-badge visual-tip-badge-inline" data-visual-tip-trigger="deviations-grid" aria-label="Explicar cartões de desvios e achados">ⓘ</button>
@@ -384,18 +383,18 @@
     </section>
 
     <!-- ==================================================================
-         7. SEÇÃO #galeria — FOTOS (161)
+         7. SEÇÃO #galeria — FOTOS (143)
          ================================================================== -->
     <section class="section section-gallery" id="galeria" aria-labelledby="gallery-title">
       <div class="container">
         <header class="section-header">
           <div class="eyebrow eyebrow-light">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span id="galleryEyebrow">Acervo Digital Georreferenciado · 29,24 MiB</span>
+            <span id="galleryEyebrow">Acervo Digital Georreferenciado · 25,45 MiB</span>
           </div>
           <h2 class="section-title" id="gallery-title">Galeria de Fotos</h2>
           <p class="section-desc" id="gallerySubtitle">
-            Explore as 161 fotografias otimizadas para a web (156 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.
+            Explore as 143 fotografias otimizadas para a web (138 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.
           </p>
         </header>
 
@@ -420,7 +419,7 @@
         </div>
 
         <div class="gallery-status-bar">
-          <span id="galleryCountText">Exibindo 0 de 161 fotos</span>
+          <span id="galleryCountText">Exibindo 0 de 143 fotos</span>
           <div class="gallery-status-actions">
             <button type="button" class="gallery-clear-btn" id="clearFiltersBtn" hidden>Limpar filtros</button>
             <button type="button" class="visual-tip-badge visual-tip-badge-inline" data-visual-tip-trigger="photo-gallery" aria-label="Explicar galeria de fotos">ⓘ</button>
@@ -461,9 +460,7 @@
             <li><a href="#atracoes" id="footerNavAttractions">História das Atrações</a></li>
             <li><a href="#iderlan-zabele" id="footerNavIderlan">Iderlan &amp; Museu Zabelê</a></li>
             <li><a href="#comparativo" id="footerNavCompare">Planejado × Executado</a></li>
-            <li><a href="#galeria" id="footerNavGallery">Galeria (161 fotos)</a></li>
-            <li><a href="infografico.html" id="footerNavInfographic">Infográfico Agêntico →</a></li>
-            <li><a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" id="footerNavGithub">Repositório no GitHub ↗</a></li>
+            <li><a href="#galeria" id="footerNavGallery">Galeria (143 fotos)</a></li>
           </ul>
         </div>
 
@@ -473,11 +470,24 @@
             <div id="footerPrivacy">
               <p id="footerLgpdP1">Zero cookies, zero armazenamento local ou de sessão no navegador e zero rastreadores ou ferramentas de análise de audiência. Dados pessoais privados — como telefones, e-mails pessoais e modelo do aparelho fotográfico — foram intencionalmente omitidos desta publicação.</p>
               <p id="footerLgpdP2"><strong>Recursos externos:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap e Google Fonts recebem apenas o endereço IP técnico necessário à entrega dos mapas e da tipografia.</p>
-              <p id="footerLgpdP3"><strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 161 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.</p>
-              <p id="footerLgpdCtrl"><strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.</p>
+              <p id="footerLgpdP3"><strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 143 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.</p>
+              <p id="footerLgpdCtrl"><strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>.</p>
             </div>
           </div>
         </div>
+      </div>
+
+      <div class="footer-contact-card" id="footerContactCard">
+        <div class="footer-contact-copy">
+          <h4 id="footerContactTitle">Dúvidas ou dicas sobre o roteiro?</h4>
+          <p id="footerContactText">Planejando visitar os cânions do sul do Piauí, o Vale do São Francisco ou a Serra da Capivara? Envie dúvidas, sugestões ou dicas de trilha pelo LinkedIn.</p>
+        </div>
+        <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer" class="footer-linkedin-btn" id="footerContactBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+          </svg>
+          <span id="footerContactBtnText">Falar com Welles Abreu no LinkedIn ↗</span>
+        </a>
       </div>
 
       <div class="footer-bottom">
@@ -522,11 +532,11 @@
 
   <!-- Scripts de dados e aplicação (ordem obrigatória) -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/expedicao.js?v=20261219d"></script>
-  <script src="data/routes.js?v=20261219d"></script>
-  <script src="data/narrative.js?v=20261219d"></script>
-  <script src="data/attractions.js?v=20261219d"></script>
-  <script src="data/i18n.js?v=20261219d"></script>
-  <script src="app.js?v=20261219d"></script>
+  <script src="data/expedicao.js?v=20261219e"></script>
+  <script src="data/routes.js?v=20261219e"></script>
+  <script src="data/narrative.js?v=20261219e"></script>
+  <script src="data/attractions.js?v=20261219e"></script>
+  <script src="data/i18n.js?v=20261219e"></script>
+  <script src="app.js?v=20261219e"></script>
 </body>
 </html>

@@ -3,13 +3,13 @@
                  "title":  "Expedição Serra da Capivara 2026",
                  "subtitle":  "Brasília → Piauí → Pernambuco → Piauí → Brasília",
                  "period":  "1 a 10 de maio de 2026",
-                 "generatedAt":  "2026-12-19T10:37:41-03:00",
+                 "generatedAt":  "2026-12-19T11:12:20-03:00",
                  "source":  "Coordenadas geográficas das fotos + Google Maps (Planos de viagem, geocodificação e rotas)",
-                 "privacyNote":  "Em conformidade com a LGPD (Lei nº 13.709/2018), telefones, e-mails pessoais e identificação de aparelho foram omitidos; os arquivos JPG publicados não carregam metadados EXIF binários; todas as imagens passaram por revisão visual de privacidade e adequação etária."
+                 "privacyNote":  "Em conformidade com a LGPD (Lei nº 13.709/2018), telefones, e-mails pessoais e identificação de aparelho foram omitidos; os arquivos JPG publicados não carregam metadados EXIF binários; todas as imagens passaram por revisão visual de privacidade, adequação etária e deduplicação."
              },
     "stats":  {
-                  "totalPhotos":  161,
-                  "photosWithOriginalGps":  156,
+                  "totalPhotos":  143,
+                  "photosWithOriginalGps":  138,
                   "photosWithInferredSite":  5,
                   "totalSites":  11,
                   "totalDays":  10,
@@ -22,10 +22,11 @@
                                  ],
                   "roadDistanceKmMain":  3128,
                   "estimatedTotalKm":  3607.1,
-                  "webAssetsMb":  26.4,
-                  "thumbAssetsMb":  2.83,
-                  "totalAssetsMb":  29.24,
+                  "webAssetsMb":  22.98,
+                  "thumbAssetsMb":  2.47,
+                  "totalAssetsMb":  25.45,
                   "removedAfterModeration":  10,
+                  "removedDuplicates":  18,
                   "rotatedAfterModeration":  12,
                   "errorsCount":  0
               },
@@ -33,26 +34,26 @@
                    {
                        "date":  "2026-05-03",
                        "dateLabel":  "03/05/2026",
-                       "photoCount":  4,
-                       "gpsPhotoCount":  4
+                       "photoCount":  2,
+                       "gpsPhotoCount":  2
                    },
                    {
                        "date":  "2026-05-04",
                        "dateLabel":  "04/05/2026",
-                       "photoCount":  3,
-                       "gpsPhotoCount":  3
+                       "photoCount":  2,
+                       "gpsPhotoCount":  2
                    },
                    {
                        "date":  "2026-05-06",
                        "dateLabel":  "06/05/2026",
-                       "photoCount":  125,
-                       "gpsPhotoCount":  123
+                       "photoCount":  117,
+                       "gpsPhotoCount":  115
                    },
                    {
                        "date":  "2026-05-07",
                        "dateLabel":  "07/05/2026",
-                       "photoCount":  29,
-                       "gpsPhotoCount":  26
+                       "photoCount":  22,
+                       "gpsPhotoCount":  19
                    }
                ],
     "sites":  [
@@ -70,10 +71,10 @@
                       "color":  "#c2410c",
                       "category":  "canyon",
                       "description":  "Acesso rural no vale dos Cânions do Viana (Pitombeira), cruzando o Riacho da Tábua entre Paredes do Viana e Sítio da Lagoa.",
-                      "photoCount":  2,
-                      "gpsPhotoCount":  2,
+                      "photoCount":  1,
+                      "gpsPhotoCount":  1,
                       "firstTime":  "09:54:58",
-                      "lastTime":  "09:55:02",
+                      "lastTime":  "09:54:58",
                       "coverThumb":  "assets/photos/thumb/20260503_095458.jpg",
                       "coverWeb":  "assets/photos/web/20260503_095458.jpg"
                   },
@@ -91,10 +92,10 @@
                       "color":  "#b45309",
                       "category":  "gastronomia",
                       "description":  "Parada gastronômica regional na comunidade Conceição, fora do piquenique previsto inicialmente no planejamento.",
-                      "photoCount":  2,
-                      "gpsPhotoCount":  2,
+                      "photoCount":  1,
+                      "gpsPhotoCount":  1,
                       "firstTime":  "13:24:24",
-                      "lastTime":  "13:24:28",
+                      "lastTime":  "13:24:24",
                       "coverThumb":  "assets/photos/thumb/20260503_132424.jpg",
                       "coverWeb":  "assets/photos/web/20260503_132424.jpg"
                   },
@@ -112,9 +113,9 @@
                       "color":  "#0369a1",
                       "category":  "agua",
                       "description":  "Oásis termal/poço de águas cristalinas próximo à BR-135 e ao Rio Gurguéia, visitado na saída de Bom Jesus rumo a Petrolina.",
-                      "photoCount":  3,
-                      "gpsPhotoCount":  3,
-                      "firstTime":  "09:29:00",
+                      "photoCount":  2,
+                      "gpsPhotoCount":  2,
+                      "firstTime":  "09:30:43",
                       "lastTime":  "09:31:45",
                       "coverThumb":  "assets/photos/thumb/20260504_093145.jpg",
                       "coverWeb":  "assets/photos/web/20260504_093145.jpg"
@@ -154,8 +155,8 @@
                       "color":  "#9a3412",
                       "category":  "museu",
                       "description":  "Sede da FUMDHAM e acervo arqueológico de referência mundial, com vestígios da ocupação humana mais antiga das Américas.",
-                      "photoCount":  73,
-                      "gpsPhotoCount":  73,
+                      "photoCount":  67,
+                      "gpsPhotoCount":  67,
                       "firstTime":  "13:39:00",
                       "lastTime":  "14:27:19",
                       "coverThumb":  "assets/photos/thumb/20260506_133900.jpg",
@@ -175,8 +176,8 @@
                       "color":  "#15803d",
                       "category":  "museu",
                       "description":  "Arquitetura espiralada premiada dedicada à paleontologia, megafauna e evolução do semiárido brasileiro, ao lado do monumento do urubu-rei.",
-                      "photoCount":  44,
-                      "gpsPhotoCount":  42,
+                      "photoCount":  43,
+                      "gpsPhotoCount":  41,
                       "firstTime":  "15:38:21",
                       "lastTime":  "16:30:22",
                       "coverThumb":  "assets/photos/thumb/20260506_160300.jpg",
@@ -196,8 +197,8 @@
                       "color":  "#a16207",
                       "category":  "cultura",
                       "description":  "Ateliê e fábrica de cerâmica artística inspirada nas pinturas rupestres pré-históricas do parque.",
-                      "photoCount":  7,
-                      "gpsPhotoCount":  7,
+                      "photoCount":  6,
+                      "gpsPhotoCount":  6,
                       "firstTime":  "17:03:49",
                       "lastTime":  "17:08:43",
                       "coverThumb":  "assets/photos/thumb/20260506_170348.jpg",
@@ -217,10 +218,10 @@
                       "color":  "#7c2d12",
                       "category":  "hospedagem",
                       "description":  "Hospedagem confirmada na noite de 6 para 7 de maio no povoado Sítio do Mocó, portal de acesso aos principais circuitos do parque.",
-                      "photoCount":  2,
-                      "gpsPhotoCount":  2,
+                      "photoCount":  1,
+                      "gpsPhotoCount":  1,
                       "firstTime":  "06:06:09",
-                      "lastTime":  "06:06:24",
+                      "lastTime":  "06:06:09",
                       "coverThumb":  "assets/photos/thumb/20260507_060609.jpg",
                       "coverWeb":  "assets/photos/web/20260507_060609.jpg"
                   },
@@ -238,10 +239,10 @@
                       "color":  "#b91c1c",
                       "category":  "parque",
                       "description":  "Coração do Parque Nacional da Serra da Capivara, com Toca da Fumaça I, mirantes da Ponta da Pedra e o icônico arco de arenito guiados por Iderlan.",
-                      "photoCount":  11,
-                      "gpsPhotoCount":  11,
+                      "photoCount":  7,
+                      "gpsPhotoCount":  7,
                       "firstTime":  "09:47:05",
-                      "lastTime":  "10:47:39",
+                      "lastTime":  "10:47:34",
                       "coverThumb":  "assets/photos/thumb/20260507_094656.jpg",
                       "coverWeb":  "assets/photos/web/20260507_094656.jpg"
                   },
@@ -259,8 +260,8 @@
                       "color":  "#0f766e",
                       "category":  "parque",
                       "description":  "Formação geológica e reservatório natural escavado na rocha em meio à caatinga, parte do percurso de imersão guiado por Iderlan.",
-                      "photoCount":  14,
-                      "gpsPhotoCount":  11,
+                      "photoCount":  13,
+                      "gpsPhotoCount":  10,
                       "firstTime":  "14:08:00",
                       "lastTime":  "14:55:56",
                       "coverThumb":  "assets/photos/thumb/20260507_140809.jpg",
@@ -280,10 +281,10 @@
                       "color":  "#4338ca",
                       "category":  "parque",
                       "description":  "Piscina natural e paisagem rupestre no entardecer do dia 7 de maio, encerrando a jornada de campo na Serra da Capivara.",
-                      "photoCount":  2,
-                      "gpsPhotoCount":  2,
+                      "photoCount":  1,
+                      "gpsPhotoCount":  1,
                       "firstTime":  "17:43:59",
-                      "lastTime":  "17:44:00",
+                      "lastTime":  "17:43:59",
                       "coverThumb":  "assets/photos/thumb/20260507_174359.jpg",
                       "coverWeb":  "assets/photos/web/20260507_174359.jpg"
                   }
@@ -312,27 +313,6 @@
                    },
                    {
                        "id":  "foto-002",
-                       "file":  "20260503_095501.jpg",
-                       "webSrc":  "assets/photos/web/20260503_095501.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260503_095501.jpg",
-                       "date":  "2026-05-03",
-                       "dateLabel":  "03/05/2026",
-                       "time":  "09:55:02",
-                       "timestamp":  "2026-05-03T09:55:02",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.31988,
-                       "lon":  -44.20773,
-                       "altitudeM":  355,
-                       "siteId":  "canions-viana",
-                       "siteName":  "Cânions do Viana",
-                       "chapterId":  "dia-03"
-                   },
-                   {
-                       "id":  "foto-003",
                        "file":  "20260503_132424.jpg",
                        "webSrc":  "assets/photos/web/20260503_132424.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260503_132424.jpg",
@@ -353,49 +333,7 @@
                        "chapterId":  "dia-03"
                    },
                    {
-                       "id":  "foto-004",
-                       "file":  "20260503_132428.jpg",
-                       "webSrc":  "assets/photos/web/20260503_132428.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260503_132428.jpg",
-                       "date":  "2026-05-03",
-                       "dateLabel":  "03/05/2026",
-                       "time":  "13:24:28",
-                       "timestamp":  "2026-05-03T13:24:28",
-                       "width":  960,
-                       "height":  1280,
-                       "orientation":  "portrait",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.48562,
-                       "lon":  -43.96794,
-                       "altitudeM":  422,
-                       "siteId":  "galinhada-claudiana",
-                       "siteName":  "Galinhada da Claudiana",
-                       "chapterId":  "dia-03"
-                   },
-                   {
-                       "id":  "foto-005",
-                       "file":  "20260504_092900.jpg",
-                       "webSrc":  "assets/photos/web/20260504_092900.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260504_092900.jpg",
-                       "date":  "2026-05-04",
-                       "dateLabel":  "04/05/2026",
-                       "time":  "09:29:00",
-                       "timestamp":  "2026-05-04T09:29:00",
-                       "width":  960,
-                       "height":  1280,
-                       "orientation":  "portrait",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.54701,
-                       "lon":  -43.94985,
-                       "altitudeM":  201,
-                       "siteId":  "poco-violeto",
-                       "siteName":  "Poço Violeto",
-                       "chapterId":  "dia-04"
-                   },
-                   {
-                       "id":  "foto-006",
+                       "id":  "foto-003",
                        "file":  "20260504_093043.jpg",
                        "webSrc":  "assets/photos/web/20260504_093043.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260504_093043.jpg",
@@ -416,7 +354,7 @@
                        "chapterId":  "dia-04"
                    },
                    {
-                       "id":  "foto-007",
+                       "id":  "foto-004",
                        "file":  "20260504_093145.jpg",
                        "webSrc":  "assets/photos/web/20260504_093145.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260504_093145.jpg",
@@ -437,7 +375,7 @@
                        "chapterId":  "dia-04"
                    },
                    {
-                       "id":  "foto-008",
+                       "id":  "foto-005",
                        "file":  "20260506_115740.jpg",
                        "webSrc":  "assets/photos/web/20260506_115740.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_115740.jpg",
@@ -458,7 +396,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-009",
+                       "id":  "foto-006",
                        "file":  "20260506_133900.jpg",
                        "webSrc":  "assets/photos/web/20260506_133900.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_133900.jpg",
@@ -479,7 +417,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-010",
+                       "id":  "foto-007",
                        "file":  "20260506_133913.jpg",
                        "webSrc":  "assets/photos/web/20260506_133913.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_133913.jpg",
@@ -500,7 +438,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-011",
+                       "id":  "foto-008",
                        "file":  "20260506_133923.jpg",
                        "webSrc":  "assets/photos/web/20260506_133923.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_133923.jpg",
@@ -521,7 +459,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-012",
+                       "id":  "foto-009",
                        "file":  "20260506_134143.jpg",
                        "webSrc":  "assets/photos/web/20260506_134143.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134143.jpg",
@@ -542,7 +480,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-013",
+                       "id":  "foto-010",
                        "file":  "20260506_134338.jpg",
                        "webSrc":  "assets/photos/web/20260506_134338.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134338.jpg",
@@ -563,7 +501,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-014",
+                       "id":  "foto-011",
                        "file":  "20260506_134554.jpg",
                        "webSrc":  "assets/photos/web/20260506_134554.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134554.jpg",
@@ -584,7 +522,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-015",
+                       "id":  "foto-012",
                        "file":  "20260506_134803.jpg",
                        "webSrc":  "assets/photos/web/20260506_134803.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134803.jpg",
@@ -605,7 +543,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-016",
+                       "id":  "foto-013",
                        "file":  "20260506_134808.jpg",
                        "webSrc":  "assets/photos/web/20260506_134808.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134808.jpg",
@@ -626,28 +564,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-017",
-                       "file":  "20260506_134838.jpg",
-                       "webSrc":  "assets/photos/web/20260506_134838.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_134838.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "13:48:38",
-                       "timestamp":  "2026-05-06T13:48:38",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.03266,
-                       "lon":  -42.70101,
-                       "altitudeM":  378,
-                       "siteId":  "museu-homem-americano",
-                       "siteName":  "Museu do Homem Americano",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-018",
+                       "id":  "foto-014",
                        "file":  "20260506_134854.jpg",
                        "webSrc":  "assets/photos/web/20260506_134854.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134854.jpg",
@@ -668,28 +585,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-019",
-                       "file":  "20260506_135008.jpg",
-                       "webSrc":  "assets/photos/web/20260506_135008.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_135008.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "13:50:08",
-                       "timestamp":  "2026-05-06T13:50:08",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.03262,
-                       "lon":  -42.70095,
-                       "altitudeM":  366,
-                       "siteId":  "museu-homem-americano",
-                       "siteName":  "Museu do Homem Americano",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-020",
+                       "id":  "foto-015",
                        "file":  "20260506_135023.jpg",
                        "webSrc":  "assets/photos/web/20260506_135023.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135023.jpg",
@@ -710,7 +606,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-021",
+                       "id":  "foto-016",
                        "file":  "20260506_135125.jpg",
                        "webSrc":  "assets/photos/web/20260506_135125.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135125.jpg",
@@ -731,7 +627,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-022",
+                       "id":  "foto-017",
                        "file":  "20260506_135201.jpg",
                        "webSrc":  "assets/photos/web/20260506_135201.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135201.jpg",
@@ -752,7 +648,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-023",
+                       "id":  "foto-018",
                        "file":  "20260506_135305.jpg",
                        "webSrc":  "assets/photos/web/20260506_135305.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135305.jpg",
@@ -773,28 +669,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-024",
-                       "file":  "20260506_135312.jpg",
-                       "webSrc":  "assets/photos/web/20260506_135312.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_135312.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "13:53:12",
-                       "timestamp":  "2026-05-06T13:53:12",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.03261,
-                       "lon":  -42.70096,
-                       "altitudeM":  368,
-                       "siteId":  "museu-homem-americano",
-                       "siteName":  "Museu do Homem Americano",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-025",
+                       "id":  "foto-019",
                        "file":  "20260506_135318.jpg",
                        "webSrc":  "assets/photos/web/20260506_135318.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135318.jpg",
@@ -815,7 +690,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-026",
+                       "id":  "foto-020",
                        "file":  "20260506_135340.jpg",
                        "webSrc":  "assets/photos/web/20260506_135340.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135340.jpg",
@@ -836,28 +711,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-027",
-                       "file":  "20260506_135348.jpg",
-                       "webSrc":  "assets/photos/web/20260506_135348.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_135348.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "13:53:48",
-                       "timestamp":  "2026-05-06T13:53:48",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.03261,
-                       "lon":  -42.70101,
-                       "altitudeM":  371,
-                       "siteId":  "museu-homem-americano",
-                       "siteName":  "Museu do Homem Americano",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-028",
+                       "id":  "foto-021",
                        "file":  "20260506_135522.jpg",
                        "webSrc":  "assets/photos/web/20260506_135522.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135522.jpg",
@@ -878,7 +732,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-029",
+                       "id":  "foto-022",
                        "file":  "20260506_135648.jpg",
                        "webSrc":  "assets/photos/web/20260506_135648.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135648.jpg",
@@ -899,7 +753,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-030",
+                       "id":  "foto-023",
                        "file":  "20260506_135731.jpg",
                        "webSrc":  "assets/photos/web/20260506_135731.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135731.jpg",
@@ -920,7 +774,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-031",
+                       "id":  "foto-024",
                        "file":  "20260506_135824.jpg",
                        "webSrc":  "assets/photos/web/20260506_135824.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135824.jpg",
@@ -941,28 +795,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-032",
-                       "file":  "20260506_135845.jpg",
-                       "webSrc":  "assets/photos/web/20260506_135845.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_135845.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "13:58:46",
-                       "timestamp":  "2026-05-06T13:58:46",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.03262,
-                       "lon":  -42.70092,
-                       "altitudeM":  374,
-                       "siteId":  "museu-homem-americano",
-                       "siteName":  "Museu do Homem Americano",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-033",
+                       "id":  "foto-025",
                        "file":  "20260506_135856.jpg",
                        "webSrc":  "assets/photos/web/20260506_135856.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135856.jpg",
@@ -983,7 +816,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-034",
+                       "id":  "foto-026",
                        "file":  "20260506_135915.jpg",
                        "webSrc":  "assets/photos/web/20260506_135915.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135915.jpg",
@@ -1004,7 +837,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-035",
+                       "id":  "foto-027",
                        "file":  "20260506_135923.jpg",
                        "webSrc":  "assets/photos/web/20260506_135923.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135923.jpg",
@@ -1025,7 +858,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-036",
+                       "id":  "foto-028",
                        "file":  "20260506_135931.jpg",
                        "webSrc":  "assets/photos/web/20260506_135931.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135931.jpg",
@@ -1046,7 +879,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-037",
+                       "id":  "foto-029",
                        "file":  "20260506_135948.jpg",
                        "webSrc":  "assets/photos/web/20260506_135948.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135948.jpg",
@@ -1067,7 +900,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-038",
+                       "id":  "foto-030",
                        "file":  "20260506_135955.jpg",
                        "webSrc":  "assets/photos/web/20260506_135955.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135955.jpg",
@@ -1088,7 +921,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-039",
+                       "id":  "foto-031",
                        "file":  "20260506_140005.jpg",
                        "webSrc":  "assets/photos/web/20260506_140005.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140005.jpg",
@@ -1109,7 +942,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-040",
+                       "id":  "foto-032",
                        "file":  "20260506_140050.jpg",
                        "webSrc":  "assets/photos/web/20260506_140050.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140050.jpg",
@@ -1130,7 +963,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-041",
+                       "id":  "foto-033",
                        "file":  "20260506_140104.jpg",
                        "webSrc":  "assets/photos/web/20260506_140104.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140104.jpg",
@@ -1151,7 +984,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-042",
+                       "id":  "foto-034",
                        "file":  "20260506_140341.jpg",
                        "webSrc":  "assets/photos/web/20260506_140341.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140341.jpg",
@@ -1172,7 +1005,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-043",
+                       "id":  "foto-035",
                        "file":  "20260506_140456.jpg",
                        "webSrc":  "assets/photos/web/20260506_140456.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140456.jpg",
@@ -1193,7 +1026,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-044",
+                       "id":  "foto-036",
                        "file":  "20260506_140511.jpg",
                        "webSrc":  "assets/photos/web/20260506_140511.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140511.jpg",
@@ -1214,7 +1047,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-045",
+                       "id":  "foto-037",
                        "file":  "20260506_140523.jpg",
                        "webSrc":  "assets/photos/web/20260506_140523.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140523.jpg",
@@ -1235,7 +1068,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-046",
+                       "id":  "foto-038",
                        "file":  "20260506_140954.jpg",
                        "webSrc":  "assets/photos/web/20260506_140954.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140954.jpg",
@@ -1256,7 +1089,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-047",
+                       "id":  "foto-039",
                        "file":  "20260506_141129.jpg",
                        "webSrc":  "assets/photos/web/20260506_141129.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141129.jpg",
@@ -1277,7 +1110,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-048",
+                       "id":  "foto-040",
                        "file":  "20260506_141221.jpg",
                        "webSrc":  "assets/photos/web/20260506_141221.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141221.jpg",
@@ -1298,7 +1131,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-049",
+                       "id":  "foto-041",
                        "file":  "20260506_141332.jpg",
                        "webSrc":  "assets/photos/web/20260506_141332.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141332.jpg",
@@ -1319,7 +1152,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-050",
+                       "id":  "foto-042",
                        "file":  "20260506_141445.jpg",
                        "webSrc":  "assets/photos/web/20260506_141445.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141445.jpg",
@@ -1340,7 +1173,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-051",
+                       "id":  "foto-043",
                        "file":  "20260506_141513.jpg",
                        "webSrc":  "assets/photos/web/20260506_141513.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141513.jpg",
@@ -1361,7 +1194,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-052",
+                       "id":  "foto-044",
                        "file":  "20260506_141639.jpg",
                        "webSrc":  "assets/photos/web/20260506_141639.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141639.jpg",
@@ -1382,7 +1215,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-053",
+                       "id":  "foto-045",
                        "file":  "20260506_141705.jpg",
                        "webSrc":  "assets/photos/web/20260506_141705.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141705.jpg",
@@ -1403,7 +1236,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-054",
+                       "id":  "foto-046",
                        "file":  "20260506_141720.jpg",
                        "webSrc":  "assets/photos/web/20260506_141720.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141720.jpg",
@@ -1424,7 +1257,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-055",
+                       "id":  "foto-047",
                        "file":  "20260506_141803.jpg",
                        "webSrc":  "assets/photos/web/20260506_141803.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141803.jpg",
@@ -1445,7 +1278,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-056",
+                       "id":  "foto-048",
                        "file":  "20260506_141848.jpg",
                        "webSrc":  "assets/photos/web/20260506_141848.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141848.jpg",
@@ -1466,7 +1299,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-057",
+                       "id":  "foto-049",
                        "file":  "20260506_141915.jpg",
                        "webSrc":  "assets/photos/web/20260506_141915.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141915.jpg",
@@ -1487,7 +1320,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-058",
+                       "id":  "foto-050",
                        "file":  "20260506_141922.jpg",
                        "webSrc":  "assets/photos/web/20260506_141922.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141922.jpg",
@@ -1508,7 +1341,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-059",
+                       "id":  "foto-051",
                        "file":  "20260506_141929.jpg",
                        "webSrc":  "assets/photos/web/20260506_141929.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141929.jpg",
@@ -1529,7 +1362,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-060",
+                       "id":  "foto-052",
                        "file":  "20260506_142021.jpg",
                        "webSrc":  "assets/photos/web/20260506_142021.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142021.jpg",
@@ -1550,7 +1383,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-061",
+                       "id":  "foto-053",
                        "file":  "20260506_142036.jpg",
                        "webSrc":  "assets/photos/web/20260506_142036.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142036.jpg",
@@ -1571,7 +1404,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-062",
+                       "id":  "foto-054",
                        "file":  "20260506_142042.jpg",
                        "webSrc":  "assets/photos/web/20260506_142042.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142042.jpg",
@@ -1592,28 +1425,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-063",
-                       "file":  "20260506_142202.jpg",
-                       "webSrc":  "assets/photos/web/20260506_142202.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_142202.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "14:22:02",
-                       "timestamp":  "2026-05-06T14:22:02",
-                       "width":  960,
-                       "height":  1280,
-                       "orientation":  "portrait",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -9.03266,
-                       "lon":  -42.70077,
-                       "altitudeM":  379,
-                       "siteId":  "museu-homem-americano",
-                       "siteName":  "Museu do Homem Americano",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-064",
+                       "id":  "foto-055",
                        "file":  "20260506_142215.jpg",
                        "webSrc":  "assets/photos/web/20260506_142215.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142215.jpg",
@@ -1634,7 +1446,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-065",
+                       "id":  "foto-056",
                        "file":  "20260506_142230.jpg",
                        "webSrc":  "assets/photos/web/20260506_142230.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142230.jpg",
@@ -1655,7 +1467,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-066",
+                       "id":  "foto-057",
                        "file":  "20260506_142236.jpg",
                        "webSrc":  "assets/photos/web/20260506_142236.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142236.jpg",
@@ -1676,7 +1488,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-067",
+                       "id":  "foto-058",
                        "file":  "20260506_142248.jpg",
                        "webSrc":  "assets/photos/web/20260506_142248.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142248.jpg",
@@ -1697,7 +1509,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-068",
+                       "id":  "foto-059",
                        "file":  "20260506_142258.jpg",
                        "webSrc":  "assets/photos/web/20260506_142258.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142258.jpg",
@@ -1718,7 +1530,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-069",
+                       "id":  "foto-060",
                        "file":  "20260506_142308.jpg",
                        "webSrc":  "assets/photos/web/20260506_142308.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142308.jpg",
@@ -1739,7 +1551,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-070",
+                       "id":  "foto-061",
                        "file":  "20260506_142319.jpg",
                        "webSrc":  "assets/photos/web/20260506_142319.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142319.jpg",
@@ -1760,7 +1572,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-071",
+                       "id":  "foto-062",
                        "file":  "20260506_142352.jpg",
                        "webSrc":  "assets/photos/web/20260506_142352.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142352.jpg",
@@ -1781,7 +1593,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-072",
+                       "id":  "foto-063",
                        "file":  "20260506_142404.jpg",
                        "webSrc":  "assets/photos/web/20260506_142404.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142404.jpg",
@@ -1802,7 +1614,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-073",
+                       "id":  "foto-064",
                        "file":  "20260506_142438.jpg",
                        "webSrc":  "assets/photos/web/20260506_142438.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142438.jpg",
@@ -1823,7 +1635,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-074",
+                       "id":  "foto-065",
                        "file":  "20260506_142449.jpg",
                        "webSrc":  "assets/photos/web/20260506_142449.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142449.jpg",
@@ -1844,7 +1656,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-075",
+                       "id":  "foto-066",
                        "file":  "20260506_142512.jpg",
                        "webSrc":  "assets/photos/web/20260506_142512.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142512.jpg",
@@ -1865,7 +1677,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-076",
+                       "id":  "foto-067",
                        "file":  "20260506_142529.jpg",
                        "webSrc":  "assets/photos/web/20260506_142529.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142529.jpg",
@@ -1886,7 +1698,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-077",
+                       "id":  "foto-068",
                        "file":  "20260506_142543.jpg",
                        "webSrc":  "assets/photos/web/20260506_142543.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142543.jpg",
@@ -1907,7 +1719,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-078",
+                       "id":  "foto-069",
                        "file":  "20260506_142617.jpg",
                        "webSrc":  "assets/photos/web/20260506_142617.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142617.jpg",
@@ -1928,7 +1740,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-079",
+                       "id":  "foto-070",
                        "file":  "20260506_142652.jpg",
                        "webSrc":  "assets/photos/web/20260506_142652.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142652.jpg",
@@ -1949,7 +1761,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-080",
+                       "id":  "foto-071",
                        "file":  "20260506_142705.jpg",
                        "webSrc":  "assets/photos/web/20260506_142705.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142705.jpg",
@@ -1970,7 +1782,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-081",
+                       "id":  "foto-072",
                        "file":  "20260506_142719.jpg",
                        "webSrc":  "assets/photos/web/20260506_142719.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142719.jpg",
@@ -1991,7 +1803,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-082",
+                       "id":  "foto-073",
                        "file":  "20260506_153821.jpg",
                        "webSrc":  "assets/photos/web/20260506_153821.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_153821.jpg",
@@ -2012,7 +1824,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-083",
+                       "id":  "foto-074",
                        "file":  "20260506_155011.jpg",
                        "webSrc":  "assets/photos/web/20260506_155011.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155011.jpg",
@@ -2033,7 +1845,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-084",
+                       "id":  "foto-075",
                        "file":  "20260506_155520.jpg",
                        "webSrc":  "assets/photos/web/20260506_155520.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155520.jpg",
@@ -2054,7 +1866,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-085",
+                       "id":  "foto-076",
                        "file":  "20260506_155713.jpg",
                        "webSrc":  "assets/photos/web/20260506_155713.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155713.jpg",
@@ -2075,7 +1887,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-086",
+                       "id":  "foto-077",
                        "file":  "20260506_155717.jpg",
                        "webSrc":  "assets/photos/web/20260506_155717.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155717.jpg",
@@ -2096,7 +1908,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-087",
+                       "id":  "foto-078",
                        "file":  "20260506_155720.jpg",
                        "webSrc":  "assets/photos/web/20260506_155720.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155720.jpg",
@@ -2117,7 +1929,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-088",
+                       "id":  "foto-079",
                        "file":  "20260506_155727.jpg",
                        "webSrc":  "assets/photos/web/20260506_155727.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155727.jpg",
@@ -2138,7 +1950,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-089",
+                       "id":  "foto-080",
                        "file":  "20260506_155738.jpg",
                        "webSrc":  "assets/photos/web/20260506_155738.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155738.jpg",
@@ -2159,7 +1971,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-090",
+                       "id":  "foto-081",
                        "file":  "20260506_155751.jpg",
                        "webSrc":  "assets/photos/web/20260506_155751.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155751.jpg",
@@ -2180,7 +1992,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-091",
+                       "id":  "foto-082",
                        "file":  "20260506_155804.jpg",
                        "webSrc":  "assets/photos/web/20260506_155804.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155804.jpg",
@@ -2201,7 +2013,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-092",
+                       "id":  "foto-083",
                        "file":  "20260506_155815.jpg",
                        "webSrc":  "assets/photos/web/20260506_155815.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155815.jpg",
@@ -2222,7 +2034,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-093",
+                       "id":  "foto-084",
                        "file":  "20260506_155827.jpg",
                        "webSrc":  "assets/photos/web/20260506_155827.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155827.jpg",
@@ -2243,7 +2055,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-094",
+                       "id":  "foto-085",
                        "file":  "20260506_155837.jpg",
                        "webSrc":  "assets/photos/web/20260506_155837.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155837.jpg",
@@ -2264,7 +2076,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-095",
+                       "id":  "foto-086",
                        "file":  "20260506_155941.jpg",
                        "webSrc":  "assets/photos/web/20260506_155941.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155941.jpg",
@@ -2285,7 +2097,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-096",
+                       "id":  "foto-087",
                        "file":  "20260506_160145.jpg",
                        "webSrc":  "assets/photos/web/20260506_160145.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160145.jpg",
@@ -2306,7 +2118,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-097",
+                       "id":  "foto-088",
                        "file":  "20260506_160205.jpg",
                        "webSrc":  "assets/photos/web/20260506_160205.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160205.jpg",
@@ -2327,7 +2139,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-098",
+                       "id":  "foto-089",
                        "file":  "20260506_160300.jpg",
                        "webSrc":  "assets/photos/web/20260506_160300.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160300.jpg",
@@ -2348,7 +2160,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-099",
+                       "id":  "foto-090",
                        "file":  "20260506_160352.jpg",
                        "webSrc":  "assets/photos/web/20260506_160352.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160352.jpg",
@@ -2369,7 +2181,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-100",
+                       "id":  "foto-091",
                        "file":  "20260506_160404.jpg",
                        "webSrc":  "assets/photos/web/20260506_160404.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160404.jpg",
@@ -2390,7 +2202,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-101",
+                       "id":  "foto-092",
                        "file":  "20260506_160430.jpg",
                        "webSrc":  "assets/photos/web/20260506_160430.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160430.jpg",
@@ -2411,7 +2223,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-102",
+                       "id":  "foto-093",
                        "file":  "20260506_160441.jpg",
                        "webSrc":  "assets/photos/web/20260506_160441.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160441.jpg",
@@ -2432,7 +2244,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-103",
+                       "id":  "foto-094",
                        "file":  "20260506_160447.jpg",
                        "webSrc":  "assets/photos/web/20260506_160447.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160447.jpg",
@@ -2453,7 +2265,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-104",
+                       "id":  "foto-095",
                        "file":  "20260506_160458.jpg",
                        "webSrc":  "assets/photos/web/20260506_160458.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160458.jpg",
@@ -2474,7 +2286,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-105",
+                       "id":  "foto-096",
                        "file":  "20260506_160515.jpg",
                        "webSrc":  "assets/photos/web/20260506_160515.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160515.jpg",
@@ -2495,7 +2307,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-106",
+                       "id":  "foto-097",
                        "file":  "20260506_160537.jpg",
                        "webSrc":  "assets/photos/web/20260506_160537.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160537.jpg",
@@ -2516,7 +2328,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-107",
+                       "id":  "foto-098",
                        "file":  "20260506_160558.jpg",
                        "webSrc":  "assets/photos/web/20260506_160558.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160558.jpg",
@@ -2537,7 +2349,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-108",
+                       "id":  "foto-099",
                        "file":  "20260506_160641.jpg",
                        "webSrc":  "assets/photos/web/20260506_160641.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160641.jpg",
@@ -2558,7 +2370,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-109",
+                       "id":  "foto-100",
                        "file":  "20260506_160649.jpg",
                        "webSrc":  "assets/photos/web/20260506_160649.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160649.jpg",
@@ -2579,7 +2391,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-110",
+                       "id":  "foto-101",
                        "file":  "20260506_160721.jpg",
                        "webSrc":  "assets/photos/web/20260506_160721.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160721.jpg",
@@ -2600,7 +2412,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-111",
+                       "id":  "foto-102",
                        "file":  "20260506_160735.jpg",
                        "webSrc":  "assets/photos/web/20260506_160735.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160735.jpg",
@@ -2621,7 +2433,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-112",
+                       "id":  "foto-103",
                        "file":  "20260506_162250.jpg",
                        "webSrc":  "assets/photos/web/20260506_162250.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162250.jpg",
@@ -2642,7 +2454,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-113",
+                       "id":  "foto-104",
                        "file":  "20260506_162650.jpg",
                        "webSrc":  "assets/photos/web/20260506_162650.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162650.jpg",
@@ -2663,7 +2475,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-114",
+                       "id":  "foto-105",
                        "file":  "20260506_162848.jpg",
                        "webSrc":  "assets/photos/web/20260506_162848.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162848.jpg",
@@ -2684,7 +2496,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-115",
+                       "id":  "foto-106",
                        "file":  "20260506_162857.jpg",
                        "webSrc":  "assets/photos/web/20260506_162857.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162857.jpg",
@@ -2705,7 +2517,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-116",
+                       "id":  "foto-107",
                        "file":  "20260506_162904.jpg",
                        "webSrc":  "assets/photos/web/20260506_162904.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162904.jpg",
@@ -2726,7 +2538,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-117",
+                       "id":  "foto-108",
                        "file":  "20260506_162915.jpg",
                        "webSrc":  "assets/photos/web/20260506_162915.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162915.jpg",
@@ -2747,7 +2559,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-118",
+                       "id":  "foto-109",
                        "file":  "20260506_162922.jpg",
                        "webSrc":  "assets/photos/web/20260506_162922.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162922.jpg",
@@ -2768,7 +2580,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-119",
+                       "id":  "foto-110",
                        "file":  "20260506_162929.jpg",
                        "webSrc":  "assets/photos/web/20260506_162929.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162929.jpg",
@@ -2789,7 +2601,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-120",
+                       "id":  "foto-111",
                        "file":  "20260506_162935.jpg",
                        "webSrc":  "assets/photos/web/20260506_162935.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162935.jpg",
@@ -2810,7 +2622,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-121",
+                       "id":  "foto-112",
                        "file":  "20260506_162943.jpg",
                        "webSrc":  "assets/photos/web/20260506_162943.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162943.jpg",
@@ -2831,7 +2643,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-122",
+                       "id":  "foto-113",
                        "file":  "20260506_162950.jpg",
                        "webSrc":  "assets/photos/web/20260506_162950.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162950.jpg",
@@ -2852,7 +2664,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-123",
+                       "id":  "foto-114",
                        "file":  "20260506_162953.jpg",
                        "webSrc":  "assets/photos/web/20260506_162953.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162953.jpg",
@@ -2873,28 +2685,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-124",
-                       "file":  "20260506_162957.jpg",
-                       "webSrc":  "assets/photos/web/20260506_162957.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_162957.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "16:29:58",
-                       "timestamp":  "2026-05-06T16:29:58",
-                       "width":  960,
-                       "height":  1280,
-                       "orientation":  "portrait",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.83403,
-                       "lon":  -42.53979,
-                       "altitudeM":  344,
-                       "siteId":  "museu-natureza",
-                       "siteName":  "Museu da Natureza",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-125",
+                       "id":  "foto-115",
                        "file":  "20260506_163022.jpg",
                        "webSrc":  "assets/photos/web/20260506_163022.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_163022.jpg",
@@ -2915,7 +2706,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-126",
+                       "id":  "foto-116",
                        "file":  "20260506_170348.jpg",
                        "webSrc":  "assets/photos/web/20260506_170348.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170348.jpg",
@@ -2936,7 +2727,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-127",
+                       "id":  "foto-117",
                        "file":  "20260506_170457.jpg",
                        "webSrc":  "assets/photos/web/20260506_170457.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170457.jpg",
@@ -2957,7 +2748,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-128",
+                       "id":  "foto-118",
                        "file":  "20260506_170553.jpg",
                        "webSrc":  "assets/photos/web/20260506_170553.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170553.jpg",
@@ -2978,7 +2769,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-129",
+                       "id":  "foto-119",
                        "file":  "20260506_170630.jpg",
                        "webSrc":  "assets/photos/web/20260506_170630.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170630.jpg",
@@ -2999,28 +2790,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-130",
-                       "file":  "20260506_170708.jpg",
-                       "webSrc":  "assets/photos/web/20260506_170708.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260506_170708.jpg",
-                       "date":  "2026-05-06",
-                       "dateLabel":  "06/05/2026",
-                       "time":  "17:07:09",
-                       "timestamp":  "2026-05-06T17:07:09",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.81887,
-                       "lon":  -42.51508,
-                       "altitudeM":  372,
-                       "siteId":  "ceramica-capivara",
-                       "siteName":  "Cerâmica Serra da Capivara",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-131",
+                       "id":  "foto-120",
                        "file":  "20260506_170749.jpg",
                        "webSrc":  "assets/photos/web/20260506_170749.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170749.jpg",
@@ -3041,7 +2811,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-132",
+                       "id":  "foto-121",
                        "file":  "20260506_170843.jpg",
                        "webSrc":  "assets/photos/web/20260506_170843.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170843.jpg",
@@ -3062,7 +2832,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-133",
+                       "id":  "foto-122",
                        "file":  "20260507_060609.jpg",
                        "webSrc":  "assets/photos/web/20260507_060609.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_060609.jpg",
@@ -3083,28 +2853,7 @@
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-134",
-                       "file":  "20260507_060623.jpg",
-                       "webSrc":  "assets/photos/web/20260507_060623.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260507_060623.jpg",
-                       "date":  "2026-05-07",
-                       "dateLabel":  "07/05/2026",
-                       "time":  "06:06:24",
-                       "timestamp":  "2026-05-07T06:06:24",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.84892,
-                       "lon":  -42.55653,
-                       "altitudeM":  369,
-                       "siteId":  "baixao-do-ouro",
-                       "siteName":  "Baixão do Ouro Park Hotel",
-                       "chapterId":  "dia-06"
-                   },
-                   {
-                       "id":  "foto-135",
+                       "id":  "foto-123",
                        "file":  "20260507_094656.jpg",
                        "webSrc":  "assets/photos/web/20260507_094656.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_094656.jpg",
@@ -3125,49 +2874,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-136",
-                       "file":  "20260507_094727.jpg",
-                       "webSrc":  "assets/photos/web/20260507_094727.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260507_094727.jpg",
-                       "date":  "2026-05-07",
-                       "dateLabel":  "07/05/2026",
-                       "time":  "09:47:27",
-                       "timestamp":  "2026-05-07T09:47:27",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.82999,
-                       "lon":  -42.55328,
-                       "altitudeM":  433,
-                       "siteId":  "boqueirao-pedra-furada",
-                       "siteName":  "Boqueirão da Pedra Furada",
-                       "chapterId":  "dia-07"
-                   },
-                   {
-                       "id":  "foto-137",
-                       "file":  "20260507_094734.jpg",
-                       "webSrc":  "assets/photos/web/20260507_094734.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260507_094734.jpg",
-                       "date":  "2026-05-07",
-                       "dateLabel":  "07/05/2026",
-                       "time":  "09:47:34",
-                       "timestamp":  "2026-05-07T09:47:34",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.82999,
-                       "lon":  -42.55328,
-                       "altitudeM":  433,
-                       "siteId":  "boqueirao-pedra-furada",
-                       "siteName":  "Boqueirão da Pedra Furada",
-                       "chapterId":  "dia-07"
-                   },
-                   {
-                       "id":  "foto-138",
+                       "id":  "foto-124",
                        "file":  "20260507_094816.jpg",
                        "webSrc":  "assets/photos/web/20260507_094816.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_094816.jpg",
@@ -3188,7 +2895,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-139",
+                       "id":  "foto-125",
                        "file":  "20260507_095420.jpg",
                        "webSrc":  "assets/photos/web/20260507_095420.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095420.jpg",
@@ -3209,7 +2916,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-140",
+                       "id":  "foto-126",
                        "file":  "20260507_095536.jpg",
                        "webSrc":  "assets/photos/web/20260507_095536.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095536.jpg",
@@ -3230,28 +2937,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-141",
-                       "file":  "20260507_095540.jpg",
-                       "webSrc":  "assets/photos/web/20260507_095540.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260507_095540.jpg",
-                       "date":  "2026-05-07",
-                       "dateLabel":  "07/05/2026",
-                       "time":  "09:55:40",
-                       "timestamp":  "2026-05-07T09:55:40",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.82991,
-                       "lon":  -42.55315,
-                       "altitudeM":  426,
-                       "siteId":  "boqueirao-pedra-furada",
-                       "siteName":  "Boqueirão da Pedra Furada",
-                       "chapterId":  "dia-07"
-                   },
-                   {
-                       "id":  "foto-142",
+                       "id":  "foto-127",
                        "file":  "20260507_095728.jpg",
                        "webSrc":  "assets/photos/web/20260507_095728.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095728.jpg",
@@ -3272,7 +2958,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-143",
+                       "id":  "foto-128",
                        "file":  "20260507_095739.jpg",
                        "webSrc":  "assets/photos/web/20260507_095739.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095739.jpg",
@@ -3293,7 +2979,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-144",
+                       "id":  "foto-129",
                        "file":  "20260507_104733.jpg",
                        "webSrc":  "assets/photos/web/20260507_104733.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_104733.jpg",
@@ -3314,28 +3000,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-145",
-                       "file":  "20260507_104739.jpg",
-                       "webSrc":  "assets/photos/web/20260507_104739.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260507_104739.jpg",
-                       "date":  "2026-05-07",
-                       "dateLabel":  "07/05/2026",
-                       "time":  "10:47:39",
-                       "timestamp":  "2026-05-07T10:47:39",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.83389,
-                       "lon":  -42.55363,
-                       "altitudeM":  399,
-                       "siteId":  "boqueirao-pedra-furada",
-                       "siteName":  "Boqueirão da Pedra Furada",
-                       "chapterId":  "dia-07"
-                   },
-                   {
-                       "id":  "foto-146",
+                       "id":  "foto-130",
                        "file":  "20260507_140800.jpg",
                        "webSrc":  "assets/photos/web/20260507_140800.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_140800.jpg",
@@ -3356,7 +3021,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-147",
+                       "id":  "foto-131",
                        "file":  "20260507_140809.jpg",
                        "webSrc":  "assets/photos/web/20260507_140809.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_140809.jpg",
@@ -3377,7 +3042,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-148",
+                       "id":  "foto-132",
                        "file":  "20260507_141830.jpg",
                        "webSrc":  "assets/photos/web/20260507_141830.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_141830.jpg",
@@ -3398,7 +3063,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-149",
+                       "id":  "foto-133",
                        "file":  "20260507_141835.jpg",
                        "webSrc":  "assets/photos/web/20260507_141835.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_141835.jpg",
@@ -3419,7 +3084,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-150",
+                       "id":  "foto-134",
                        "file":  "20260507_143748.jpg",
                        "webSrc":  "assets/photos/web/20260507_143748.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_143748.jpg",
@@ -3440,28 +3105,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-151",
-                       "file":  "20260507_145149.jpg",
-                       "webSrc":  "assets/photos/web/20260507_145149.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260507_145149.jpg",
-                       "date":  "2026-05-07",
-                       "dateLabel":  "07/05/2026",
-                       "time":  "14:51:49",
-                       "timestamp":  "2026-05-07T14:51:49",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.81766,
-                       "lon":  -42.55893,
-                       "altitudeM":  439,
-                       "siteId":  "caldeirao-rodrigues",
-                       "siteName":  "Caldeirão dos Rodrigues",
-                       "chapterId":  "dia-07"
-                   },
-                   {
-                       "id":  "foto-152",
+                       "id":  "foto-135",
                        "file":  "20260507_145227.jpg",
                        "webSrc":  "assets/photos/web/20260507_145227.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145227.jpg",
@@ -3482,7 +3126,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-153",
+                       "id":  "foto-136",
                        "file":  "20260507_145242.jpg",
                        "webSrc":  "assets/photos/web/20260507_145242.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145242.jpg",
@@ -3503,7 +3147,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-154",
+                       "id":  "foto-137",
                        "file":  "20260507_145358.jpg",
                        "webSrc":  "assets/photos/web/20260507_145358.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145358.jpg",
@@ -3524,7 +3168,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-155",
+                       "id":  "foto-138",
                        "file":  "20260507_145409.jpg",
                        "webSrc":  "assets/photos/web/20260507_145409.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145409.jpg",
@@ -3545,7 +3189,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-156",
+                       "id":  "foto-139",
                        "file":  "20260507_145428.jpg",
                        "webSrc":  "assets/photos/web/20260507_145428.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145428.jpg",
@@ -3566,7 +3210,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-157",
+                       "id":  "foto-140",
                        "file":  "20260507_145542.jpg",
                        "webSrc":  "assets/photos/web/20260507_145542.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145542.jpg",
@@ -3587,7 +3231,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-158",
+                       "id":  "foto-141",
                        "file":  "20260507_145547.jpg",
                        "webSrc":  "assets/photos/web/20260507_145547.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145547.jpg",
@@ -3608,7 +3252,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-159",
+                       "id":  "foto-142",
                        "file":  "20260507_145556.jpg",
                        "webSrc":  "assets/photos/web/20260507_145556.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145556.jpg",
@@ -3629,7 +3273,7 @@
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-160",
+                       "id":  "foto-143",
                        "file":  "20260507_174359.jpg",
                        "webSrc":  "assets/photos/web/20260507_174359.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_174359.jpg",
@@ -3645,27 +3289,6 @@
                        "lat":  -8.87636,
                        "lon":  -42.71304,
                        "altitudeM":  464,
-                       "siteId":  "sitio-joao-pimenta",
-                       "siteName":  "Sítio e Caldeirão João Pimenta",
-                       "chapterId":  "dia-07"
-                   },
-                   {
-                       "id":  "foto-161",
-                       "file":  "20260507_174400.jpg",
-                       "webSrc":  "assets/photos/web/20260507_174400.jpg",
-                       "thumbSrc":  "assets/photos/thumb/20260507_174400.jpg",
-                       "date":  "2026-05-07",
-                       "dateLabel":  "07/05/2026",
-                       "time":  "17:44:00",
-                       "timestamp":  "2026-05-07T17:44:00",
-                       "width":  1280,
-                       "height":  960,
-                       "orientation":  "landscape",
-                       "hasOriginalGps":  true,
-                       "gpsInferred":  false,
-                       "lat":  -8.87634,
-                       "lon":  -42.71304,
-                       "altitudeM":  463,
                        "siteId":  "sitio-joao-pimenta",
                        "siteName":  "Sítio e Caldeirão João Pimenta",
                        "chapterId":  "dia-07"

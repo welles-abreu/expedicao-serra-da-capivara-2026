@@ -3,7 +3,7 @@ window.EXPEDICAO_I18N = {
     "pt": {
       "hero-kpis": {
         "title": "Indicadores da Expedição",
-        "text": "Resumo auditado: 3.128 km nos trechos principais do Google Maps (3.607,1 km com circuitos locais OSRM), 4 estados (DF · BA · PI · PE), 161 fotos (156 GPS original + 5 inferidas), 11 sítios e 10 dias."
+        "text": "Resumo auditado: 3.128 km nos trechos principais do Google Maps (3.607,1 km com circuitos locais OSRM), 4 estados (DF · BA · PI · PE), 143 fotos (138 GPS original + 5 inferidas), 11 sítios e 10 dias."
       },
       "hero-pedra": {
         "title": "Cartão-Postal da Viagem",
@@ -15,7 +15,7 @@ window.EXPEDICAO_I18N = {
       },
       "leaflet-map": {
         "title": "Mapa Interativo da Rota",
-        "text": "Alterne camadas (161 fotos, 11 sítios e 9 cidades), mude o mapa-base (Satélite, Relevo ou Ruas) e clique nos marcadores para ver detalhes e abrir no Google Maps."
+        "text": "Alterne camadas (143 fotos, 11 sítios e 9 cidades), mude o mapa-base (Satélite, Relevo ou Ruas) e clique nos marcadores para ver detalhes e abrir no Google Maps."
       },
       "map-legend": {
         "title": "Legenda por Fase",
@@ -46,14 +46,14 @@ window.EXPEDICAO_I18N = {
         "text": "Tabela comparativa completa dos 9 blocos do roteiro (01/05 a 10/05/2026), indicando o status (planejado, desvio, confirmado ou antecipado) e a fonte de evidência."
       },
       "photo-gallery": {
-        "title": "Galeria Filtrável (161 Fotos · 29,24 MiB)",
+        "title": "Galeria Filtrável (143 Fotos · 25,45 MiB)",
         "text": "Combine filtros de data, sítio, busca textual e opção 'Somente GPS original'. Todas as imagens estão sem metadados EXIF binários e otimizadas para carregamento rápido."
       }
     },
     "en": {
       "hero-kpis": {
         "title": "Expedition Metrics",
-        "text": "Audited summary: 3,128 km on main Google Maps legs (3,607.1 km with OSRM local loops), 4 states (DF · BA · PI · PE), 161 photos (156 original GPS + 5 inferred), 11 sites, and 10 days."
+        "text": "Audited summary: 3,128 km on main Google Maps legs (3,607.1 km with OSRM local loops), 4 states (DF · BA · PI · PE), 143 photos (138 original GPS + 5 inferred), 11 sites, and 10 days."
       },
       "hero-pedra": {
         "title": "Signature Landmark",
@@ -65,7 +65,7 @@ window.EXPEDICAO_I18N = {
       },
       "leaflet-map": {
         "title": "Interactive Route Map",
-        "text": "Toggle layers (161 photos, 11 sites, and 9 cities), switch basemaps (Satellite, Topo, or Streets), and click any marker for context and a direct Google Maps link."
+        "text": "Toggle layers (143 photos, 11 sites, and 9 cities), switch basemaps (Satellite, Topo, or Streets), and click any marker for context and a direct Google Maps link."
       },
       "map-legend": {
         "title": "Color Legend by Phase",
@@ -96,7 +96,7 @@ window.EXPEDICAO_I18N = {
         "text": "Full comparison table covering the 9 itinerary blocks (May 1–10, 2026), showing status (planned, detour, confirmed, or moved forward) and evidence source."
       },
       "photo-gallery": {
-        "title": "Filterable Gallery (161 Photos · 29.24 MiB)",
+        "title": "Filterable Gallery (143 Photos · 25.45 MiB)",
         "text": "Combine date, site, text search, and 'Original GPS only' filters. Every published image has binary EXIF metadata stripped and is optimized for fast browsing."
       }
     }
@@ -111,8 +111,7 @@ window.EXPEDICAO_I18N = {
       "navIderlan": "Iderlan & Zabelê",
       "navCompare": "Planejado × Executado",
       "navGallery": "Galeria",
-      "navInfographic": "Infográfico",
-      "navGithub": "GitHub",
+      "navContact": "Dúvidas & Dicas",
       "heroEyebrow": "Caderno Digital de Viagem · 1 a 10 de maio de 2026",
       "heroTitle": "Expedição Serra da Capivara 2026",
       "heroSubtitle": "Um grande 'S' pelo sertão brasileiro: do Planalto Central aos paredões pré-históricos do Piauí, cruzando o Rio São Francisco até o encontro transformador com Iderlan e a memória viva do Museu Zabelê.",
@@ -125,7 +124,7 @@ window.EXPEDICAO_I18N = {
       "kpiDistSub": "3.607,1 km com circuitos locais OSRM",
       "kpiStatesLabel": "estados/DF conectados",
       "kpiStatesSub": "DF · BA · PI · PE",
-      "kpiPhotosLabel": "fotos publicadas (29,24 MiB)",
+      "kpiPhotosLabel": "fotos publicadas (25,45 MiB)",
       "kpiSitesLabel": "sítios geocodificados",
       "kpiSitesSub": "Clusters GPS e registros de campo",
       "kpiDaysLabel": "dias de expedição",
@@ -169,14 +168,11 @@ window.EXPEDICAO_I18N = {
       "attrNoPhotoSub": "Registrada no roteiro salvo no Google Maps (04–05/05/2026)",
       "iderlanTimelineTitle": "Trajetória de vida e ciência",
       "iderlanPillarsTitle": "Os quatro pilares do Museu Zabelê",
-      "iderlanPhotosBtn": "Ver as 29 fotos de 7 de maio",
+      "iderlanPhotosBtn": "Ver as 22 fotos de 7 de maio",
       "iderlanMosaicTitle": "Registros de 7 de maio de 2026",
       "compareEyebrow": "Auditoria do Roteiro",
       "compareTitle": "Planejado × Executado",
       "compareSubtitle": "Confronto entre o planejamento salvo no Google Maps e as evidências reais de data, hora e coordenadas GPS registradas durante os 10 dias de expedição.",
-      "compareInfogPrefix": "Quer entender o passo a passo da reconstrução, da curadoria visual e da arquitetura deste painel?",
-      "compareInfogLink": "Abrir o infográfico metodológico →",
-      "compareInfogSuffix": " (nota metodológica completa, revisão de privacidade e pipeline técnico).",
       "compareDeviationsTitle": "Principais desvios e descobertas confirmadas",
       "compareTableTitle": "Comparativo dia a dia (01/05 a 10/05/2026)",
       "colDay": "Data",
@@ -189,7 +185,7 @@ window.EXPEDICAO_I18N = {
       "lblEvidence": "Evidência:",
       "galleryEyebrow": "Acervo Fotográfico Auditado",
       "galleryTitle": "Galeria da Expedição",
-      "gallerySubtitle": "161 fotografias otimizadas (29,24 MiB em versões web e miniaturas), com 156 posições GPS originais e 5 sítios inferidos pela sequência temporal — sem metadados EXIF binários.",
+      "gallerySubtitle": "143 fotografias otimizadas (25,45 MiB: 22,98 MiB em versões web e 2,47 MiB em miniaturas), com 138 posições GPS originais e 5 sítios inferidos pela sequência temporal — sem metadados EXIF binários.",
       "filterAllDays": "Todas as datas",
       "filterSiteLabel": "Sítio / local",
       "filterSiteAll": "Todos os 11 sítios",
@@ -210,11 +206,14 @@ window.EXPEDICAO_I18N = {
       "lbNext": "Próxima foto",
       "footerTagline": "Relato interativo, cartografia auditada e memória visual da travessia Brasília → Sul do Piauí → Vale do São Francisco → Serra da Capivara → Brasília (1 a 10 de maio de 2026).",
       "footerNavTitle": "Navegação",
+      "footerContactTitle": "Dúvidas ou dicas sobre o roteiro?",
+      "footerContactText": "Tem dúvidas sobre estradas, passeios, guias ou quer compartilhar dicas da Serra da Capivara? Fale comigo pelo LinkedIn.",
+      "footerContactBtn": "Falar com Welles Abreu no LinkedIn",
       "footerLgpdTitle": "Privacidade & LGPD",
       "footerLgpdP1": "Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), telefones, e-mails pessoais e identificações de aparelho foram integralmente omitidos.",
-      "footerLgpdP2": "Todas as 161 fotografias publicadas passaram por revisão visual de adequação etária e privacidade (10 imagens removidas e 12 com rotação corrigida) e não carregam metadados EXIF binários.",
+      "footerLgpdP2": "Das 171 fotos originais, 10 foram removidas na moderação de adequação etária, qualidade e privacidade, 18 repetidas/similares foram deduplicadas e 12 vitrines tiveram rotação corrigida em 90°. As 143 fotografias publicadas não carregam metadados EXIF binários.",
       "footerLgpdP3": "Artefatos e sepultamentos arqueológicos em exposição museológica integram estritamente o contexto científico e educativo. Este site não usa cookies nem rastreamento.",
-      "footerLgpdCtrl": "Controlador / Autoria: Welles Matias de Abreu · Publicação estática via GitHub Pages.",
+      "footerLgpdCtrl": "Controlador / Autoria: Welles Matias de Abreu · Contato: https://www.linkedin.com/in/welles-abreu",
       "footerCopy": "© 2026 Welles Matias de Abreu · Expedição Serra da Capivara 2026",
       "footerStack": "HTML · CSS · JavaScript · Leaflet · OpenStreetMap · OSRM",
       "tipHint": "Passe o mouse ou toque para ver detalhes"
@@ -228,8 +227,7 @@ window.EXPEDICAO_I18N = {
       "navIderlan": "Iderlan & Zabelê",
       "navCompare": "Planned × Executed",
       "navGallery": "Gallery",
-      "navInfographic": "Infographic",
-      "navGithub": "GitHub",
+      "navContact": "Questions & Tips",
       "heroEyebrow": "Digital Travelogue · May 1–10, 2026",
       "heroTitle": "Serra da Capivara Expedition 2026",
       "heroSubtitle": "A grand 'S' across the Brazilian backlands: from the Central Plateau to the prehistoric cliffs of Piauí, crossing the São Francisco River to an unforgettable encounter with Iderlan and the living memory of the Zabelê Museum.",
@@ -242,7 +240,7 @@ window.EXPEDICAO_I18N = {
       "kpiDistSub": "3,607.1 km including OSRM local loops",
       "kpiStatesLabel": "states / DF connected",
       "kpiStatesSub": "DF · BA · PI · PE",
-      "kpiPhotosLabel": "published photos (29.24 MiB)",
+      "kpiPhotosLabel": "published photos (25.45 MiB)",
       "kpiSitesLabel": "geotagged sites",
       "kpiSitesSub": "GPS clusters & field records",
       "kpiDaysLabel": "expedition days",
@@ -286,14 +284,11 @@ window.EXPEDICAO_I18N = {
       "attrNoPhotoSub": "Saved in Google Maps Travel Plans (May 4–5, 2026)",
       "iderlanTimelineTitle": "Life and science timeline",
       "iderlanPillarsTitle": "The four pillars of the Zabelê Museum",
-      "iderlanPhotosBtn": "View all 29 photos from May 7",
+      "iderlanPhotosBtn": "View all 22 photos from May 7",
       "iderlanMosaicTitle": "Moments from May 7, 2026",
       "compareEyebrow": "Itinerary Audit",
       "compareTitle": "Planned × Executed",
       "compareSubtitle": "Cross-check between the plan saved in Google Maps and actual date, time, and GPS evidence gathered across the 10-day expedition.",
-      "compareInfogPrefix": "Want to explore the full reconstruction pipeline, visual curation, and technical architecture?",
-      "compareInfogLink": "Open the methodology infographic →",
-      "compareInfogSuffix": " (complete methodological note, privacy review, and technical workflow).",
       "compareDeviationsTitle": "Key confirmed deviations and discoveries",
       "compareTableTitle": "Day-by-day comparison (May 1–10, 2026)",
       "colDay": "Date",
@@ -306,7 +301,7 @@ window.EXPEDICAO_I18N = {
       "lblEvidence": "Evidence:",
       "galleryEyebrow": "Audited Photo Archive",
       "galleryTitle": "Expedition Gallery",
-      "gallerySubtitle": "161 optimized photographs (29.24 MiB across web and thumbnail sets), with 156 original GPS positions and 5 sites inferred from sequence timing — binary EXIF metadata removed.",
+      "gallerySubtitle": "143 optimized photographs (25.45 MiB: 22.98 MiB web and 2.47 MiB thumbnails), with 138 original GPS positions and 5 sites inferred from sequence timing — binary EXIF metadata removed.",
       "filterAllDays": "All dates",
       "filterSiteLabel": "Site / location",
       "filterSiteAll": "All 11 sites",
@@ -327,11 +322,14 @@ window.EXPEDICAO_I18N = {
       "lbNext": "Next photo",
       "footerTagline": "Interactive story, audited cartography, and visual archive of the Brasília → Southern Piauí → São Francisco Valley → Serra da Capivara → Brasília crossing (May 1–10, 2026).",
       "footerNavTitle": "Navigation",
+      "footerContactTitle": "Questions or tips about the route?",
+      "footerContactText": "Have questions about roads, trails, or guides, or want to share tips about Serra da Capivara? Reach out on LinkedIn.",
+      "footerContactBtn": "Message Welles Abreu on LinkedIn",
       "footerLgpdTitle": "Privacy & LGPD",
       "footerLgpdP1": "In compliance with Brazil's General Data Protection Law (LGPD, Law No. 13,709/2018), phone numbers, personal emails, and hardware identifiers have been omitted.",
-      "footerLgpdP2": "All 161 published photographs underwent visual review for age appropriateness and privacy (10 images removed and 12 rotated) and carry no binary EXIF metadata.",
+      "footerLgpdP2": "From 171 originals, 10 were removed during age-appropriateness, quality, and privacy review, 18 repeated/similar shots were deduplicated, and 12 display cases were rotated 90°. The 143 published photographs carry no binary EXIF metadata.",
       "footerLgpdP3": "Archaeological artifacts and burials on museum display appear strictly within a scientific and educational context. This site uses no cookies or tracking.",
-      "footerLgpdCtrl": "Controller / Author: Welles Matias de Abreu · Static hosting via GitHub Pages.",
+      "footerLgpdCtrl": "Controller / Author: Welles Matias de Abreu · Contact: https://www.linkedin.com/in/welles-abreu",
       "footerCopy": "© 2026 Welles Matias de Abreu · Serra da Capivara Expedition 2026",
       "footerStack": "HTML · CSS · JavaScript · Leaflet · OpenStreetMap · OSRM",
       "tipHint": "Hover or tap for details"
@@ -382,10 +380,10 @@ window.EXPEDICAO_I18N = {
         "distanceLabel": "~180 km · Full day (rural loop)",
         "overnight": "Bom Jesus (PI)",
         "statusBadge": "GPS Confirmed · Deviation Logged",
-        "narrative": "Day three brings the expedition's first geotagged photographs — and reveals the raw force of deep Piauí. At 09:54, GPS coordinates place the couple in the rural valley of Viana Canyons (Pitombeira), near the Riacho da Tábua crossing between Paredes do Viana and Sítio da Lagoa. Two images preserve incised rock engravings and traces of ochre pigment etched directly onto the stratified sandstone shelter.\n\nBy early afternoon, the journey delivers its first confirmed spontaneous detour from the original plan. Instead of the scheduled picnic, lunch happened in the Conceição community at Galinhada da Claudiana, captured in two photos at 13:24 — including the shaded courtyard framed by wooden pole fences and rainwater pools that portray the quiet warmth of rural Piauí.\n\nThis circuit forms a fitting prelude to the expedition: even before reaching Serra da Capivara, the landscape begins teaching how to read stone, deep time, and regional hospitality far off the rushed tourist track.",
+        "narrative": "Day three brings the expedition's first geotagged photographs — and reveals the raw force of deep Piauí. At 09:54, GPS coordinates place the couple in the rural valley of Viana Canyons (Pitombeira), near the Riacho da Tábua crossing between Paredes do Viana and Sítio da Lagoa. One image preserves incised rock engravings and traces of ochre pigment etched directly onto the stratified sandstone shelter.\n\nBy early afternoon, the journey delivers its first confirmed spontaneous detour from the original plan. Instead of the scheduled picnic, lunch happened in the Conceição community at Galinhada da Claudiana, captured in one photo at 13:24 — showing the shaded courtyard framed by wooden pole fences and rainwater pools that portray the quiet warmth of rural Piauí.\n\nThis circuit forms a fitting prelude to the expedition: even before reaching Serra da Capivara, the landscape begins teaching how to read stone, deep time, and regional hospitality far off the rushed tourist track.",
         "highlights": [
-          "09:54 — Rock engravings and traces of ochre pigment on sandstone at Viana Canyons (2 photos)",
-          "13:24 — Confirmed culinary detour: lunch at Galinhada da Claudiana, Conceição community (2 photos)",
+          "09:54 — Rock engravings and traces of ochre pigment on sandstone at Viana Canyons (1 photo)",
+          "13:24 — Confirmed culinary detour: lunch at Galinhada da Claudiana, Conceição community (1 photo)",
           "Spontaneous swap of the planned picnic for traditional regional cooking"
         ]
       },
@@ -397,9 +395,9 @@ window.EXPEDICAO_I18N = {
         "distanceLabel": "616 km · ~8h47 (BR-135 / PI-140 / BR-324 / BR-235)",
         "overnight": "Petrolina (PE)",
         "statusBadge": "GPS Confirmed · Deviation Logged",
-        "narrative": "The longest highway crossing of the trip links southern Piauí to Pernambuco's interior over 616 kilometers via BR-135, PI-140, BR-324, and BR-235, passing Canto do Buriti and the Bahian shore of Sobradinho Lake in Remanso. Before gathering full highway speed, however, the morning yields an unexpected and memorable detour.\n\nAt 09:29 in Alvorada do Gurguéia (PI), three photos document a pause at Poço Violeto — a clear-water oasis fed by the celebrated flowing artesian wells of the Gurguéia Valley. Among the images is the historic plaque installed on March 22, 2004 (World Water Day) by the State of Piauí, SEMAR, ANA, and the Ministry of the Environment, marking flow-control equipment protecting local aquifers.\n\nBack on the road, shifting biomes and waterways carry the car to Petrolina along the banks of the São Francisco River, sketching the southern bend of the expedition's great 'S' across the backlands.",
+        "narrative": "The longest highway crossing of the trip links southern Piauí to Pernambuco's interior over 616 kilometers via BR-135, PI-140, BR-324, and BR-235, passing Canto do Buriti and the Bahian shore of Sobradinho Lake in Remanso. Before gathering full highway speed, however, the morning yields an unexpected and memorable detour.\n\nAt 09:30 in Alvorada do Gurguéia (PI), two photos document a pause at Poço Violeto — a clear-water oasis fed by the celebrated flowing artesian wells of the Gurguéia Valley. Among the images is the historic plaque installed on March 22, 2004 (World Water Day) by the State of Piauí, SEMAR, ANA, and the Ministry of the Environment, marking flow-control equipment protecting local aquifers.\n\nBack on the road, shifting biomes and waterways carry the car to Petrolina along the banks of the São Francisco River, sketching the southern bend of the expedition's great 'S' across the backlands.",
         "highlights": [
-          "09:29–09:31 — Unplanned stop at Poço Violeto, Alvorada do Gurguéia (3 photos)",
+          "09:30–09:31 — Unplanned stop at Poço Violeto, Alvorada do Gurguéia (2 photos)",
           "Record of the 2004 Gurguéia Valley flowing-well flow-control plaque",
           "616 km crossing via Canto do Buriti (PI) and Remanso (BA) to Petrolina (PE)"
         ]
@@ -427,12 +425,12 @@ window.EXPEDICAO_I18N = {
         "distanceLabel": "305 km · ~4h18 (BR-235 / BR-324)",
         "overnight": "Coronel José Dias — Sítio do Mocó (PI)",
         "statusBadge": "GPS Confirmed · Early Marathon",
-        "narrative": "One of the most intense — and revealing — days of the entire expedition. Departing Petrolina via BR-235 and BR-324, the travelers arrive in the Serra da Capivara region ahead of schedule and turn the afternoon into a full museum and craft marathon, capturing 125 of the 161 published photographs.\n\nThe first GPS fix hits João Pimenta Site Access (11:57) in São Raimundo Nonato. Next, from 13:39 to 14:27, 73 photos cover the Museum of the American Man (FUMDHAM) — including the panel 'The data that changed the prehistory of the Americas,' detailing radiocarbon and thermoluminescence dates from Pedra Furada and Caldeirão dos Rodrigues. Instead of waiting until May 8 as originally planned, the visit to the Museum of Nature in Coronel José Dias moved forward to 15:38–16:30: 44 photos explore its spiral architecture and Brazil's faunal evolution, highlighted by the Saturnalia tupiniquim panel (~225 million years old).\n\nLate afternoon adds a gem at Serra da Capivara Ceramics (17:03–17:08, 7 photos), where plaster molds and drying clay pieces reveal a creative economy inspired by rock art. The day ends with an overnight stay at Baixão do Ouro Park Hotel in Sítio do Mocó — confirmed by morning photographs taken at 06:06 the next day at the threshold of the great cliffs.",
+        "narrative": "One of the most intense — and revealing — days of the entire expedition. Departing Petrolina via BR-235 and BR-324, the travelers arrive in the Serra da Capivara region ahead of schedule and turn the afternoon into a full museum and craft marathon, capturing 117 of the 143 published photographs.\n\nThe first GPS fix hits João Pimenta Site Access (11:57) in São Raimundo Nonato. Next, from 13:39 to 14:27, 67 photos cover the Museum of the American Man (FUMDHAM) — including the panel 'The data that changed the prehistory of the Americas,' detailing radiocarbon and thermoluminescence dates from Pedra Furada and Caldeirão dos Rodrigues. Instead of waiting until May 8 as originally planned, the visit to the Museum of Nature in Coronel José Dias moved forward to 15:38–16:30: 43 photos explore its spiral architecture and Brazil's faunal evolution, highlighted by the Saturnalia tupiniquim panel (~225 million years old).\n\nLate afternoon adds a gem at Serra da Capivara Ceramics (17:03–17:08, 6 photos), where plaster molds and drying clay pieces reveal a creative economy inspired by rock art. The day ends with an overnight stay at Baixão do Ouro Park Hotel in Sítio do Mocó — confirmed by a morning photograph taken at 06:06 the next day at the threshold of the great cliffs.",
         "highlights": [
-          "125 photos in a single day — 77.6% of the published archive",
-          "13:39–14:27 — Museum of the American Man (73 photos)",
-          "15:38–16:30 — Early Museum of Nature visit (44 photos, featuring Saturnalia tupiniquim)",
-          "17:03–17:08 — Serra da Capivara Ceramics (7 photos); Baixão do Ouro overnight confirmed at 06:06 on May 7"
+          "117 photos in a single day — 81.8% of the published archive",
+          "13:39–14:27 — Museum of the American Man (67 photos)",
+          "15:38–16:30 — Early Museum of Nature visit (43 photos, featuring Saturnalia tupiniquim)",
+          "17:03–17:08 — Serra da Capivara Ceramics (6 photos); Baixão do Ouro overnight confirmed at 06:06 on May 7"
         ]
       },
       {
@@ -443,13 +441,13 @@ window.EXPEDICAO_I18N = {
         "distanceLabel": "~95 km · Full day (park roads / PI-140)",
         "overnight": "Coronel José Dias / São Raimundo Nonato (PI)",
         "statusBadge": "Centerpiece · GPS Confirmed",
-        "narrative": "This is the day the expedition transcends geography and becomes an unforgettable human encounter. After a last-minute cancellation by the booked guide, a referral the evening before introduced the couple to archaeologist Iderlan — a master's graduate shaped by Niède Guidon, veteran of the Franco-Brazilian Project, and son of the traditional Zabelê community. Departure from Baixão do Ouro Park Hotel takes place at first light (2 photos at 06:06, confirming the overnight stay from May 6).\n\nBetween 09:47 and 10:47, 11 photographs frame the scale of Boqueirão da Pedra Furada: sweeping panoramas of stratified sandstone walls above green Caatinga, weathered escarpments carved over millennia, and the monumental arch of Pedra Furada set against blue sky and white clouds (20260507_104733.jpg). In the afternoon, between 14:08 and 14:55, the route climbs through Caldeirão dos Rodrigues and the Metal Stairway of Fundo do Baixão da Pedra Furada — a high-complexity trail limited to 10 simultaneous visitors — documented in 14 photos.\n\nAt dusk (17:43), two images at João Pimenta Site and Caldeirão close the day beneath a golden-pink horizon over the endless green Caatinga. In that quiet finale echoed not only 100,000 years of human history etched in stone, but the living resilience of the Zabelê Museum.",
+        "narrative": "This is the day the expedition transcends geography and becomes an unforgettable human encounter. After a last-minute cancellation by the booked guide, a referral the evening before introduced the couple to archaeologist Iderlan — a master's graduate shaped by Niède Guidon, veteran of the Franco-Brazilian Project, and son of the traditional Zabelê community. Departure from Baixão do Ouro Park Hotel takes place at first light (1 photo at 06:06, confirming the overnight stay from May 6).\n\nBetween 09:47 and 10:47, 7 photographs frame the scale of Boqueirão da Pedra Furada: sweeping panoramas of stratified sandstone walls above green Caatinga, weathered escarpments carved over millennia, and the monumental arch of Pedra Furada set against blue sky and white clouds (20260507_104733.jpg). In the afternoon, between 14:08 and 14:55, the route climbs through Caldeirão dos Rodrigues and the Metal Stairway of Fundo do Baixão da Pedra Furada — a high-complexity trail limited to 10 simultaneous visitors — documented in 13 photos.\n\nAt dusk (17:43), one image at João Pimenta Site and Caldeirão closes the day beneath a golden-pink horizon over the endless green Caatinga. In that quiet finale echoed not only 100,000 years of human history etched in stone, but the living resilience of the Zabelê Museum.",
         "highlights": [
           "Transformative encounter with Iderlan, master archaeologist and founder of the Zabelê Museum",
-          "06:06 — Morning photos at Baixão do Ouro Park Hotel (2 photos)",
-          "09:47–10:47 — Boqueirão da Pedra Furada and the iconic sandstone arch (11 photos)",
-          "14:08–14:55 — Metal Stairway and Caldeirão dos Rodrigues (14 photos)",
-          "17:43 — Sunset at João Pimenta Site and Caldeirão (2 photos)"
+          "06:06 — Morning photo at Baixão do Ouro Park Hotel (1 photo)",
+          "09:47–10:47 — Boqueirão da Pedra Furada and the iconic sandstone arch (7 photos)",
+          "14:08–14:55 — Metal Stairway and Caldeirão dos Rodrigues (13 photos)",
+          "17:43 — Sunset at João Pimenta Site and Caldeirão (1 photo)"
         ]
       },
       {
@@ -460,7 +458,7 @@ window.EXPEDICAO_I18N = {
         "distanceLabel": "520 km · ~9h36 (BR-020)",
         "overnight": "Barreiras (BA)",
         "statusBadge": "Planned · Museum Moved to May 6",
-        "narrative": "Carrying an archive rich with images and stories, the return leg heads southwest toward Western Bahia. The 520 kilometers along BR-020 between São Raimundo Nonato and Barreiras take roughly 9h36 of driving, crossing southwestern Piauí back to the city that hosted the outbound stop.\n\nAn important finding from cross-checking plan versus execution appears here: the original itinerary scheduled the Museum of Nature for the morning of May 8 before departure. Timestamps and GPS locations across 44 photos prove the visit was seamlessly moved forward to the afternoon of May 6, clearing May 8–9 for a calmer return drive.\n\nWith no photographs logged on these two dates, this segment is represented by official BR-020 geometry and saved planning records.",
+        "narrative": "Carrying an archive rich with images and stories, the return leg heads southwest toward Western Bahia. The 520 kilometers along BR-020 between São Raimundo Nonato and Barreiras take roughly 9h36 of driving, crossing southwestern Piauí back to the city that hosted the outbound stop.\n\nAn important finding from cross-checking plan versus execution appears here: the original itinerary scheduled the Museum of Nature for the morning of May 8 before departure. Timestamps and GPS locations across 43 photos prove the visit was seamlessly moved forward to the afternoon of May 6, clearing May 8–9 for a calmer return drive.\n\nWith no photographs logged on these two dates, this segment is represented by official BR-020 geometry and saved planning records.",
         "highlights": [
           "520 km and roughly 9h36 of driving along BR-020",
           "Audit note: Museum of Nature (planned for May 8) was visited ahead of schedule on May 6",
@@ -491,7 +489,7 @@ window.EXPEDICAO_I18N = {
           "title": "Regional lunch replacing the picnic",
           "planned": "Outdoor picnic during the rural Viana Canyons circuit.",
           "executed": "Traditional lunch at Galinhada da Claudiana in the Conceição community (Bom Jesus, PI).",
-          "evidence": "2 original-GPS photos on May 3, 2026 at 13:24 (-9.48562, -43.96796)."
+          "evidence": "1 original-GPS photo on May 3, 2026 at 13:24 (-9.48562, -43.96796)."
         },
         {
           "id": "dev-2",
@@ -499,7 +497,7 @@ window.EXPEDICAO_I18N = {
           "title": "Unplanned stop at Poço Violeto",
           "planned": "Direct drive from Bom Jesus (PI) to Petrolina (PE) along the main highway route.",
           "executed": "Morning detour to Poço Violeto in Alvorada do Gurguéia (PI), photographing the flow-control plaque for the Gurguéia Valley artesian wells.",
-          "evidence": "3 original-GPS photos on May 4, 2026 between 09:29 and 09:31 (-8.54701, -43.94985)."
+          "evidence": "2 original-GPS photos on May 4, 2026 between 09:30 and 09:31 (-8.54701, -43.94985)."
         },
         {
           "id": "dev-3",
@@ -507,7 +505,7 @@ window.EXPEDICAO_I18N = {
           "title": "Early cultural marathon & Museum of Nature",
           "planned": "Museum of Nature visit scheduled for May 8, on the way out of Serra da Capivara.",
           "executed": "Early arrival on May 6 packed in João Pimenta Access, Museum of the American Man, Museum of Nature, Serra da Capivara Ceramics, and an overnight at Baixão do Ouro Park Hotel (confirmed the next morning).",
-          "evidence": "125 photos (123 original GPS + 2 inferred) on May 6, 2026 from 11:57 to 17:08, plus overnight confirmed at 06:06 on May 7."
+          "evidence": "117 photos (115 original GPS + 2 inferred) on May 6, 2026 from 11:57 to 17:08, plus overnight confirmed at 06:06 on May 7."
         },
         {
           "id": "dev-4",
@@ -515,7 +513,7 @@ window.EXPEDICAO_I18N = {
           "title": "Substitute guide & transformative meeting with Iderlan",
           "planned": "Guided tour of Serra da Capivara National Park with a previously hired guide.",
           "executed": "Last-minute cancellation led to a referral to Iderlan, a master-trained archaeologist from the Franco-Brazilian Project and founder of the Zabelê Museum — turning the hike into a scientific and social immersion.",
-          "evidence": "Author's field narrative + 29 photos (26 original GPS + 3 inferred) on May 7, 2026 between 06:06 and 17:44."
+          "evidence": "Author's field narrative + 22 photos (19 original GPS + 3 inferred) on May 7, 2026 between 06:06 and 17:43."
         }
       ],
       "comparisonRows": [
@@ -538,14 +536,14 @@ window.EXPEDICAO_I18N = {
           "planned": "Viana Canyons + picnic",
           "executed": "Viana Canyons (09:54) + Galinhada da Claudiana (13:24)",
           "status": "desvio",
-          "source": "GPS (4 photos)"
+          "source": "GPS (2 photos)"
         },
         {
           "day": "May 4",
           "planned": "Bom Jesus (PI) → Petrolina (PE) direct (616 km)",
-          "executed": "Morning detour to Poço Violeto (09:29) before continuing to Petrolina",
+          "executed": "Morning detour to Poço Violeto (09:30) before continuing to Petrolina",
           "status": "desvio",
-          "source": "GPS (3 photos)"
+          "source": "GPS (2 photos)"
         },
         {
           "day": "May 5",
@@ -559,14 +557,14 @@ window.EXPEDICAO_I18N = {
           "planned": "Drive Petrolina → Serra da Capivara (305 km)",
           "executed": "Early marathon: João Pimenta Access, Museum of the American Man, Museum of Nature, Ceramics & Baixão do Ouro overnight",
           "status": "desvio",
-          "source": "GPS (125 photos)"
+          "source": "GPS (117 photos)"
         },
         {
           "day": "May 7",
           "planned": "Serra da Capivara National Park tour with booked guide",
           "executed": "Full circuit guided by Iderlan: Pedra Furada, Caldeirão dos Rodrigues & João Pimenta Site",
           "status": "confirmado",
-          "source": "GPS (29 photos) + author narrative"
+          "source": "GPS (22 photos) + author narrative"
         },
         {
           "day": "May 8–9",
@@ -693,37 +691,37 @@ window.EXPEDICAO_I18N = {
         "name": "Museum of the American Man",
         "shortName": "American Man Museum",
         "description": "FUMDHAM headquarters and world-class archaeological collection holding traces of early human occupation in the Americas.",
-        "caption": "Exhibition panel 'The data that changed the prehistory of the Americas' at the Museum of the American Man (FUMDHAM, São Raimundo Nonato, PI), detailing dates up to 100,000 years at Pedra Furada and 18,600 years at Caldeirão dos Rodrigues. Visited May 6, 2026 (73 photos). Displayed artifacts and burials appear strictly within a scientific and museum context."
+        "caption": "Exhibition panel 'The data that changed the prehistory of the Americas' at the Museum of the American Man (FUMDHAM, São Raimundo Nonato, PI), detailing dates up to 100,000 years at Pedra Furada and 18,600 years at Caldeirão dos Rodrigues. Visited May 6, 2026 (67 photos). Displayed artifacts and burials appear strictly within a scientific and museum context."
       },
       "museu-natureza": {
         "name": "Museum of Nature",
         "shortName": "Museum of Nature",
         "description": "Award-winning spiral architecture devoted to paleontology, megafauna, and the evolution of Brazil's semi-arid biome beside the king vulture monument.",
-        "caption": "Display on Saturnalia tupiniquim — a dinosaur roughly 225 million years old discovered in Rio Grande do Sul — at the Museum of Nature (Coronel José Dias, PI). Visit moved forward from May 8 to May 6, 2026 (44 photos)."
+        "caption": "Display on Saturnalia tupiniquim — a dinosaur roughly 225 million years old discovered in Rio Grande do Sul — at the Museum of Nature (Coronel José Dias, PI). Visit moved forward from May 8 to May 6, 2026 (43 photos)."
       },
       "ceramica-capivara": {
         "name": "Serra da Capivara Ceramics",
         "shortName": "Capivara Ceramics",
         "description": "Artistic ceramics workshop and factory inspired by the park's prehistoric rock paintings.",
-        "caption": "Production bench at Serra da Capivara Ceramics (Coronel José Dias, PI) showing plaster molds and raw clay pieces drying, highlighting craftwork inspired by rock art. Captured May 6, 2026 between 17:03 and 17:08 (7 photos)."
+        "caption": "Production bench at Serra da Capivara Ceramics (Coronel José Dias, PI) showing plaster molds and raw clay pieces drying, highlighting craftwork inspired by rock art. Captured May 6, 2026 between 17:03 and 17:08 (6 photos)."
       },
       "baixao-do-ouro": {
         "name": "Baixão do Ouro Park Hotel",
         "shortName": "Baixão do Ouro",
         "description": "Confirmed overnight stay on May 6–7 in the Sítio do Mocó settlement, gateway to the park's main circuits.",
-        "caption": "Baixão do Ouro Park Hotel in Sítio do Mocó (Coronel José Dias, PI). Overnight stay from May 6 to May 7, 2026 confirmed by morning photographs taken at 06:06 (2 photos) prior to entering the park."
+        "caption": "Baixão do Ouro Park Hotel in Sítio do Mocó (Coronel José Dias, PI). Overnight stay from May 6 to May 7, 2026 confirmed by a morning photograph taken at 06:06 (1 photo) prior to entering the park."
       },
       "boqueirao-pedra-furada": {
         "name": "Boqueirão da Pedra Furada",
         "shortName": "Pedra Furada",
         "description": "Heart of Serra da Capivara National Park, featuring Toca da Fumaça I, Ponta da Pedra overlooks, and the iconic sandstone arch guided by Iderlan.",
-        "caption": "Panorama of sandstone walls and pinnacles framing the Caatinga valley at Boqueirão da Pedra Furada (Coronel José Dias, PI). Centerpiece of the circuit guided by Iderlan on the morning of May 7, 2026 (11 photos, including the Pedra Furada arch)."
+        "caption": "Panorama of sandstone walls and pinnacles framing the Caatinga valley at Boqueirão da Pedra Furada (Coronel José Dias, PI). Centerpiece of the circuit guided by Iderlan on the morning of May 7, 2026 (7 photos, including the Pedra Furada arch)."
       },
       "caldeirao-rodrigues": {
         "name": "Caldeirão dos Rodrigues",
         "shortName": "Caldeirão dos Rodrigues",
         "description": "Geological formation and natural rock waterhole in the Caatinga, part of the immersive circuit guided by Iderlan.",
-        "caption": "Directional sign at the entrance to the Metal Stairway of Fundo do Baixão da Pedra Furada leading to the Baixão dos Rodrigues / Caldeirão dos Rodrigues overlook (Coronel José Dias, PI). Afternoon of May 7, 2026 (14 photos)."
+        "caption": "Directional sign at the entrance to the Metal Stairway of Fundo do Baixão da Pedra Furada leading to the Baixão dos Rodrigues / Caldeirão dos Rodrigues overlook (Coronel José Dias, PI). Afternoon of May 7, 2026 (13 photos)."
       },
       "sitio-joao-pimenta": {
         "name": "João Pimenta Site and Caldeirão",

@@ -16,7 +16,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Painel de gravuras rupestres incisadas e vestígios de pigmento ocre no abrigo de arenito estratificado dos Cânions do Viana, em Bom Jesus (PI)",
       "paragraphs": [
         "Situados no extremo sul do Piauí, na área rural da Pitombeira entre Paredes do Viana e Sítio da Lagoa, os Cânions do Viana integram as escarpas sedimentares da Bacia do Parnaíba. Esculpidos ao longo de milhões de anos pela ação conjunta da água e do vento sobre camadas de arenito, os paredões revelam texturas estratificadas, corredores estreitos e chapadas cobertas pela vegetação de transição entre o Cerrado e a Caatinga.",
-        "Além da imponência geológica, o vale guarda marcas diretas da presença humana antiga. No registro da expedição às 09h54 de 03/05/2026, próximo à travessia do Riacho da Tábua, duas fotografias documentam gravuras rupestres incisadas na rocha e vestígios de pigmento ocre — primeiro sítio geocodificado da viagem e prenúncio silencioso do que aguardava na Serra da Capivara."
+        "Além da imponência geológica, o vale guarda marcas diretas da presença humana antiga. No registro da expedição às 09h54 de 03/05/2026, próximo à travessia do Riacho da Tábua, uma fotografia documenta gravuras rupestres incisadas na rocha e vestígios de pigmento ocre — primeiro sítio geocodificado da viagem e prenúncio silencioso do que aguardava na Serra da Capivara."
       ],
       "highlight": "Primeiro sítio com GPS original da expedição (03/05/2026, 09h54): gravuras rupestres e pigmento ocre em arenito da Bacia do Parnaíba."
     },
@@ -56,7 +56,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Placa oficial de 22 de março de 2004 (ANA, SEMAR e MMA) sobre o equipamento de controle de vazão dos poços jorrantes no Poço Violeto, Alvorada do Gurguéia (PI)",
       "paragraphs": [
         "O Vale do Gurguéia abriga um dos fenômenos hidrogeológicos mais singulares do Nordeste brasileiro: reservatórios artesianos profundos sob pressão natural que fazem a água brotar continuamente para a superfície em pleno clima semiárido. Conhecidos como poços jorrantes, esses sistemas criam oásis de águas claras junto à BR-135, contrastando com a vegetação seca e exigindo gestão cuidadosa para evitar o desperdício dos aquíferos.",
-        "Durante o longo deslocamento entre Bom Jesus (PI) e Petrolina (PE), na manhã de 04/05/2026 (09h29–09h31), uma parada fora do plano original rendeu três fotografias no Poço Violeto. Entre elas está a placa oficial instalada em 22 de março de 2004 — Dia Mundial da Água — pelo Governo do Piauí, SEMAR, ANA e Ministério do Meio Ambiente (MMA), marcando o equipamento de controle de vazão."
+        "Durante o longo deslocamento entre Bom Jesus (PI) e Petrolina (PE), na manhã de 04/05/2026 (09h30–09h31), uma parada fora do plano original rendeu duas fotografias no Poço Violeto. Entre elas está a placa oficial instalada em 22 de março de 2004 — Dia Mundial da Água — pelo Governo do Piauí, SEMAR, ANA e Ministério do Meio Ambiente (MMA), marcando o equipamento de controle de vazão."
       ],
       "highlight": "Registro da placa histórica de 22/03/2004 (Dia Mundial da Água) sobre o controle de vazão dos aquíferos artesianos do Gurguéia."
     },
@@ -93,12 +93,12 @@ window.EXPEDICAO_ATTRACTIONS = {
       "lat": -9.03261,
       "lon": -42.70093,
       "photo": "assets/photos/web/20260506_133900.jpg",
-      "photoAlt": "Exposição do Museu do Homem Americano (FUMDHAM), em São Raimundo Nonato (PI), parte da visita registrada em 73 fotografias em 06/05/2026",
+      "photoAlt": "Exposição do Museu do Homem Americano (FUMDHAM), em São Raimundo Nonato (PI), parte da visita registrada em 67 fotografias em 06/05/2026",
       "paragraphs": [
         "Fundado em 1998 pela Fundação Museu do Homem Americano (FUMDHAM), o museu materializa décadas de pesquisas conduzidas sob a liderança de Niède Guidon. Seu acervo reúne artefatos líticos lascados, urnas funerárias cerâmicas, reconstituições de sepultamentos e painéis científicos que explicam as datações de carbono-14 e termoluminescência em sítios como Pedra Furada e Caldeirão dos Rodrigues — incluindo peças emblemáticas da pré-história brasileira, como o esqueleto conhecido como Zuzu, datado em cerca de 9.920 anos.",
-        "Na tarde de 06/05/2026, entre 13h39 e 14h27, a expedição registrou 73 fotografias no local — o maior volume individual de todo o acervo de 161 fotos. Os artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico de divulgação do patrimônio histórico."
+        "Na tarde de 06/05/2026, entre 13h39 e 14h27, a expedição registrou 67 fotografias no local — o maior volume individual de todo o acervo de 143 fotos. Os artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico de divulgação do patrimônio histórico."
       ],
-      "highlight": "Criado em 1998 (FUMDHAM): 73 fotos na visita de 06/05/2026, destacando o legado de Niède Guidon, acervo lítico, urnas e o contexto de Zuzu (~9.920 anos)."
+      "highlight": "Criado em 1998 (FUMDHAM): 67 fotos na visita de 06/05/2026, destacando o legado de Niède Guidon, acervo lítico, urnas e o contexto de Zuzu (~9.920 anos)."
     },
     {
       "id": "museu-natureza",
@@ -116,9 +116,9 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Painel e exposição científica no interior do Museu da Natureza, em Coronel José Dias (PI), visita antecipada de 08/05 para 06/05/2026",
       "paragraphs": [
         "Inaugurado em 2018 em meio aos cenários abertos de Coronel José Dias, o Museu da Natureza chama atenção antes mesmo da entrada por sua arquitetura em espiral inspirada na própria dinâmica do tempo geológico. Em 12 salas expositivas interativas, o percurso atravessa a deriva continental, as mudanças climáticas que moldaram a Caatinga e a biodiversidade extinta do Brasil, reunindo referências à megafauna pleistocênica — como preguiças-gigantes e mastodontes — e a fósseis notáveis como o dinossauro Saturnalia tupiniquim, de cerca de 225 milhões de anos.",
-        "Previsto originalmente para a manhã de 08/05/2026, o museu protagonizou uma das principais antecipações comprovadas pelos registros da expedição: 44 fotografias (42 com GPS original e 2 inferidas) situam a visita entre 15h38 e 16h30 do dia 06/05/2026, liberando a janela de retorno de 8 e 9 de maio."
+        "Previsto originalmente para a manhã de 08/05/2026, o museu protagonizou uma das principais antecipações comprovadas pelos registros da expedição: 43 fotografias (41 com GPS original e 2 inferidas) situam a visita entre 15h38 e 16h30 do dia 06/05/2026, liberando a janela de retorno de 8 e 9 de maio."
       ],
-      "highlight": "Inaugurado em 2018: visita antecipada de 08/05 para 06/05/2026 (44 fotos), com destaque para a Caatinga, megafauna e Saturnalia tupiniquim."
+      "highlight": "Inaugurado em 2018: visita antecipada de 08/05 para 06/05/2026 (43 fotos), com destaque para a Caatinga, megafauna e Saturnalia tupiniquim."
     },
     {
       "id": "ceramica-capivara",
@@ -136,9 +136,9 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Bancada com moldes de gesso e peças em barro cru em secagem na Cerâmica Serra da Capivara, em Coronel José Dias (PI)",
       "paragraphs": [
         "Nascida como alternativa sustentável de geração de renda no entorno do Parque Nacional, a Cerâmica Serra da Capivara une técnica industrial de alta temperatura à sensibilidade artística de moradores locais. As peças — utilitários, murais e objetos decorativos — reinterpretam os traços geométricos, cenas de caça e animais das pinturas rupestres preservadas nos abrigos da região.",
-        "Entre 17h03 e 17h08 de 06/05/2026, sete fotografias encerraram a maratona cultural do sexto dia registrando moldes de gesso, peças em barro cru em secagem e bastidores da produção. O espaço mostra como a preservação do patrimônio arqueológico pode dialogar diretamente com o desenvolvimento social e a economia criativa do sertão."
+        "Entre 17h03 e 17h08 de 06/05/2026, seis fotografias encerraram a maratona cultural do sexto dia registrando moldes de gesso, peças em barro cru em secagem e bastidores da produção. O espaço mostra como a preservação do patrimônio arqueológico pode dialogar diretamente com o desenvolvimento social e a economia criativa do sertão."
       ],
-      "highlight": "7 fotos em 06/05/2026 (17h03–17h08): artesanato em alta temperatura inspirado na arte rupestre e exemplo concreto de economia criativa regional."
+      "highlight": "6 fotos em 06/05/2026 (17h03–17h08): artesanato em alta temperatura inspirado na arte rupestre e exemplo concreto de economia criativa regional."
     },
     {
       "id": "pedra-furada",
@@ -156,7 +156,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Arco natural de arenito da Pedra Furada recortado contra o céu azul e nuvens no Parque Nacional da Serra da Capivara, em Coronel José Dias (PI)",
       "paragraphs": [
         "Criado em 1979 e reconhecido como Patrimônio Mundial da UNESCO em 1991, o Parque Nacional da Serra da Capivara protege uma das maiores concentrações de sítios arqueológicos das Américas — mais de 1.300 áreas catalogadas com pinturas e gravuras rupestres que preservam cenas rituais, cotidianas e ambientais de populações pré-históricas. No coração do parque, o Boqueirão da Pedra Furada reúne paredões imponentes, abrigos como a Toca da Fumaça I e o célebre arco natural esculpido na rocha.",
-        "Guiada pelo arqueólogo Iderlan na manhã de 07/05/2026 (09h47–10h47), a visita gerou 11 fotografias de grande força visual — das panorâmicas dos paredões estratificados sobre o tapete verde da Caatinga ao registro icônico da Pedra Furada sob nuvens claras, transformado na imagem-símbolo desta expedição."
+        "Guiada pelo arqueólogo Iderlan na manhã de 07/05/2026 (09h47–10h47), a visita gerou 7 fotografias de grande força visual — das panorâmicas dos paredões estratificados sobre o tapete verde da Caatinga ao registro icônico da Pedra Furada sob nuvens claras, transformado na imagem-símbolo desta expedição."
       ],
       "highlight": "Parque criado em 1979 e Patrimônio Mundial UNESCO desde 1991: >1.300 sítios catalogados, Toca da Fumaça I e o arco icônico da Pedra Furada."
     },
@@ -176,7 +176,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Sinalização de acesso à Escada Metálica do Fundo do Baixão da Pedra Furada em direção ao Caldeirão dos Rodrigues, em Coronel José Dias (PI)",
       "paragraphs": [
         "Na paisagem semiárida da Caatinga, os caldeirões naturais — cavidades escavadas pela erosão na rocha que armazenam água das chuvas — foram decisivos para a sobrevivência de animais e grupos humanos ao longo de milênios. O entorno do Caldeirão dos Rodrigues combina esses reservatórios históricos a painéis de arte rupestre e formações verticais que exigem preparo técnico para exploração.",
-        "O acesso ao circuito inclui a Escada Metálica do Fundo do Baixão da Pedra Furada, estrutura de manejo inaugurada em 19/10/2021 para ampliar a segurança e a preservação ambiental em um percurso de elevada complexidade com limite simultâneo de 10 visitantes. Na tarde de 07/05/2026 (14h08–14h55), a expedição documentou o trecho em 14 fotografias (11 com GPS original e 3 inferidas)."
+        "O acesso ao circuito inclui a Escada Metálica do Fundo do Baixão da Pedra Furada, estrutura de manejo inaugurada em 19/10/2021 para ampliar a segurança e a preservação ambiental em um percurso de elevada complexidade com limite simultâneo de 10 visitantes. Na tarde de 07/05/2026 (14h08–14h55), a expedição documentou o trecho em 13 fotografias (10 com GPS original e 3 inferidas)."
       ],
       "highlight": "Escada Metálica inaugurada em 19/10/2021: circuito de alta complexidade (máx. 10 pessoas simultâneas) entre caldeirões vitais e painéis rupestres."
     },
@@ -218,7 +218,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Panel of incised rock engravings and traces of ochre pigment inside the stratified sandstone shelter of Viana Canyons, Bom Jesus (PI)",
       "paragraphs": [
         "Located in far southern Piauí in the rural Pitombeira area between Paredes do Viana and Sítio da Lagoa, the Viana Canyons are part of the sedimentary escarpments of the Parnaíba Basin. Sculpted over millions of years by wind and water acting upon sandstone layers, the cliffs reveal stratified textures, narrow corridors, and plateaus covered by the transitional flora between Cerrado savanna and Caatinga dry forest.",
-        "Beyond its geological grandeur, the valley preserves direct traces of ancient human presence. During the expedition's stop at 09:54 on May 3, 2026, near the Riacho da Tábua crossing, two photographs documented incised rock engravings and faint ochre pigments — the trip's very first geotagged site and a quiet prelude to Serra da Capivara."
+        "Beyond its geological grandeur, the valley preserves direct traces of ancient human presence. During the expedition's stop at 09:54 on May 3, 2026, near the Riacho da Tábua crossing, one photograph documented incised rock engravings and faint ochre pigments — the trip's very first geotagged site and a quiet prelude to Serra da Capivara."
       ],
       "highlight": "First original-GPS site of the expedition (May 3, 2026, 09:54): incised rock engravings and ochre pigment on Parnaíba Basin sandstone."
     },
@@ -258,7 +258,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Official March 22, 2004 plaque (ANA, SEMAR, and MMA) on the flow-control structure of the artesian wells at Poço Violeto, Alvorada do Gurguéia (PI)",
       "paragraphs": [
         "The Gurguéia Valley hosts one of northeastern Brazil's most remarkable hydrogeological phenomena: deep artesian aquifers under natural pressure that send water continuously surging to the surface in the middle of the semi-arid belt. Known locally as 'poços jorrantes' (flowing wells), they form clear-water oases alongside federal highway BR-135, contrasting sharply with the dry scrub and requiring careful flow control to protect underground reserves.",
-        "During the long highway crossing from Bom Jesus (PI) to Petrolina (PE) on the morning of May 4, 2026 (09:29–09:31), an unplanned stop yielded three photographs at Poço Violeto. Among them is the official plaque installed on March 22, 2004 — World Water Day — by the State of Piauí, SEMAR, the National Water Agency (ANA), and the Ministry of the Environment (MMA) documenting the well-control equipment."
+        "During the long highway crossing from Bom Jesus (PI) to Petrolina (PE) on the morning of May 4, 2026 (09:30–09:31), an unplanned stop yielded two photographs at Poço Violeto. Among them is the official plaque installed on March 22, 2004 — World Water Day — by the State of Piauí, SEMAR, the National Water Agency (ANA), and the Ministry of the Environment (MMA) documenting the well-control equipment."
       ],
       "highlight": "Documents the historic March 22, 2004 plaque (World Water Day) marking flow control for the Gurguéia artesian aquifers."
     },
@@ -295,12 +295,12 @@ window.EXPEDICAO_ATTRACTIONS = {
       "lat": -9.03261,
       "lon": -42.70093,
       "photo": "assets/photos/web/20260506_133900.jpg",
-      "photoAlt": "Exhibition inside the Museum of the American Man (FUMDHAM), São Raimundo Nonato (PI), documented across 73 photographs on May 6, 2026",
+      "photoAlt": "Exhibition inside the Museum of the American Man (FUMDHAM), São Raimundo Nonato (PI), documented across 67 photographs on May 6, 2026",
       "paragraphs": [
         "Founded in 1998 by the Museum of the American Man Foundation (FUMDHAM), this institution showcases decades of research led by archaeologist Niède Guidon. Its collection brings together flaked stone tools, ceramic funerary urns, burial reconstructions, and scientific panels explaining radiocarbon and thermoluminescence dates from sites like Pedra Furada and Caldeirão dos Rodrigues — including landmark prehistoric remains such as the Zuzu skeleton, dated to roughly 9,920 years ago.",
-        "On the afternoon of May 6, 2026, between 13:39 and 14:27, the expedition captured 73 photographs here — the largest single-site cluster within the 161-photo archive. Displayed artifacts and archaeological burials appear strictly within a scientific and museum-education context."
+        "On the afternoon of May 6, 2026, between 13:39 and 14:27, the expedition captured 67 photographs here — the largest single-site cluster within the 143-photo archive. Displayed artifacts and archaeological burials appear strictly within a scientific and museum-education context."
       ],
-      "highlight": "Founded in 1998 (FUMDHAM): 73 photos on May 6, 2026 highlighting Niède Guidon's legacy, lithic artifacts, urns, and the Zuzu context (~9,920 years)."
+      "highlight": "Founded in 1998 (FUMDHAM): 67 photos on May 6, 2026 highlighting Niède Guidon's legacy, lithic artifacts, urns, and the Zuzu context (~9,920 years)."
     },
     {
       "id": "museu-natureza",
@@ -318,9 +318,9 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Scientific exhibit inside the Museum of Nature in Coronel José Dias (PI), moved forward from May 8 to May 6, 2026",
       "paragraphs": [
         "Opened in 2018 amid the wide horizons of Coronel José Dias, the Museum of Nature stands out from afar for its spiral architecture symbolizing the unfolding of geological time. Across 12 interactive galleries, visitors trace continental drift, the climatic shifts that shaped the Caatinga biome, and Brazil's extinct biodiversity — featuring Pleistocene megafauna such as giant ground sloths and mastodons alongside remarkable fossils including Saturnalia tupiniquim, an early dinosaur roughly 225 million years old.",
-        "Originally scheduled for the morning of May 8, 2026, the museum became one of the expedition's clearest verified schedule shifts: 44 photographs (42 original GPS and 2 inferred) place the visit between 15:38 and 16:30 on May 6, 2026, freeing the May 8–9 return window."
+        "Originally scheduled for the morning of May 8, 2026, the museum became one of the expedition's clearest verified schedule shifts: 43 photographs (41 original GPS and 2 inferred) place the visit between 15:38 and 16:30 on May 6, 2026, freeing the May 8–9 return window."
       ],
-      "highlight": "Opened in 2018: moved up from May 8 to May 6, 2026 (44 photos), spotlighting Caatinga evolution, megafauna, and Saturnalia tupiniquim."
+      "highlight": "Opened in 2018: moved up from May 8 to May 6, 2026 (43 photos), spotlighting Caatinga evolution, megafauna, and Saturnalia tupiniquim."
     },
     {
       "id": "ceramica-capivara",
@@ -338,9 +338,9 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Workshop bench with plaster molds and raw drying clay pieces at Serra da Capivara Ceramics, Coronel José Dias (PI)",
       "paragraphs": [
         "Created as a sustainable livelihood initiative around the National Park, Serra da Capivara Ceramics merges high-temperature firing techniques with the artistry of local residents. Its tableware, murals, and decorative pieces reinterpret the geometric motifs, hunting scenes, and wildlife found in prehistoric rock paintings across nearby shelters.",
-        "Between 17:03 and 17:08 on May 6, 2026, seven photographs closed the sixth day's cultural marathon, capturing plaster molds, drying greenware, and workshop shelves. The studio illustrates how protecting archaeological heritage can directly nourish social development and the regional creative economy."
+        "Between 17:03 and 17:08 on May 6, 2026, six photographs closed the sixth day's cultural marathon, capturing plaster molds, drying greenware, and workshop shelves. The studio illustrates how protecting archaeological heritage can directly nourish social development and the regional creative economy."
       ],
-      "highlight": "7 photos on May 6, 2026 (17:03–17:08): high-fire ceramics inspired by rock art, anchoring a thriving local creative economy."
+      "highlight": "6 photos on May 6, 2026 (17:03–17:08): high-fire ceramics inspired by rock art, anchoring a thriving local creative economy."
     },
     {
       "id": "pedra-furada",
@@ -358,7 +358,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Iconic natural sandstone arch of Pedra Furada framed against blue sky and white clouds in Serra da Capivara National Park, Coronel José Dias (PI)",
       "paragraphs": [
         "Established in 1979 and inscribed as a UNESCO World Heritage Site in 1991, Serra da Capivara National Park safeguards one of the largest concentrations of archaeological sites in the Americas — more than 1,300 cataloged locations bearing rock paintings and engravings that depict rituals, daily life, and vanished ecosystems. At the heart of the park, Boqueirão da Pedra Furada gathers soaring cliffs, shelters such as Toca da Fumaça I, and the celebrated natural rock arch.",
-        "Guided by archaeologist Iderlan on the morning of May 7, 2026 (09:47–10:47), the visit produced 11 striking photographs — from wide panoramas of stratified walls rising above the green Caatinga canopy to the iconic arch of Pedra Furada under crisp clouds, chosen as the signature image of this expedition."
+        "Guided by archaeologist Iderlan on the morning of May 7, 2026 (09:47–10:47), the visit produced 7 striking photographs — from wide panoramas of stratified walls rising above the green Caatinga canopy to the iconic arch of Pedra Furada under crisp clouds, chosen as the signature image of this expedition."
       ],
       "highlight": "Created in 1979 and UNESCO World Heritage since 1991: >1,300 sites, Toca da Fumaça I, and the iconic Pedra Furada arch."
     },
@@ -378,7 +378,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Trail signage at the Metal Stairway of Fundo do Baixão da Pedra Furada leading toward Caldeirão dos Rodrigues, Coronel José Dias (PI)",
       "paragraphs": [
         "In the semi-arid Caatinga, natural rock basins known as 'caldeirões' — carved by erosion and filled by seasonal rain — were vital lifelines for wildlife and human groups over millennia. The Caldeirão dos Rodrigues area pairs these historic water reservoirs with rock-art panels and steep sandstone walls that demand careful navigation.",
-        "Access includes the Metal Stairway of Fundo do Baixão da Pedra Furada, inaugurated on October 19, 2021 to improve visitor safety and conservation along a high-complexity trail capped at 10 simultaneous visitors. On the afternoon of May 7, 2026 (14:08–14:55), the expedition documented the route in 14 photographs (11 original GPS and 3 inferred)."
+        "Access includes the Metal Stairway of Fundo do Baixão da Pedra Furada, inaugurated on October 19, 2021 to improve visitor safety and conservation along a high-complexity trail capped at 10 simultaneous visitors. On the afternoon of May 7, 2026 (14:08–14:55), the expedition documented the route in 13 photographs (10 original GPS and 3 inferred)."
       ],
       "highlight": "Metal Stairway opened Oct 19, 2021: high-complexity trail (max. 10 visitors at a time) connecting vital rock basins and prehistoric panels."
     },

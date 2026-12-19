@@ -76,10 +76,10 @@ window.EXPEDICAO_NARRATIVE = {
       "overnight": "Bom Jesus (PI)",
       "statusBadge": "Confirmado por GPS · Desvio Registrado",
       "statusType": "executed",
-      "narrative": "O terceiro dia traz os primeiros registros fotográficos geocodificados da expedição — e já revela a força do Piauí profundo. Às 09h54, os metadados GPS situam o casal no vale rural dos Cânions do Viana (Pitombeira), na travessia próxima ao Riacho da Tábua entre Paredes do Viana e Sítio da Lagoa. Duas fotografias preservam gravuras rupestres incisadas e vestígios de pigmento ocre diretamente sobre o abrigo de arenito estratificado.\n\nNo início da tarde, a viagem oferece o primeiro desvio espontâneo confirmado frente ao plano original. Em vez do piquenique previsto inicialmente, o almoço aconteceu na comunidade Conceição, na Galinhada da Claudiana, com duas fotos registradas às 13h24 — incluindo o terreiro sombreado com cercas de varas e espelho d'água de chuva que retrata a simplicidade hospitalar da roça piauiense.\n\nO circuito do dia é um prelúdio preciso da expedição: antes mesmo de chegar à Serra da Capivara, a paisagem já ensina a ler a rocha, o tempo e o afeto da comida regional feita fora dos roteiros apressados.",
+      "narrative": "O terceiro dia traz os primeiros registros fotográficos geocodificados da expedição — e já revela a força do Piauí profundo. Às 09h54, os metadados GPS situam o casal no vale rural dos Cânions do Viana (Pitombeira), na travessia próxima ao Riacho da Tábua entre Paredes do Viana e Sítio da Lagoa. Uma fotografia preserva gravuras rupestres incisadas e vestígios de pigmento ocre diretamente sobre o abrigo de arenito estratificado.\n\nNo início da tarde, a viagem oferece o primeiro desvio espontâneo confirmado frente ao plano original. Em vez do piquenique previsto inicialmente, o almoço aconteceu na comunidade Conceição, na Galinhada da Claudiana, com uma foto registrada às 13h24 — retratando o terreiro sombreado com cercas de varas e espelho d'água de chuva que expressa a simplicidade hospitalar da roça piauiense.\n\nO circuito do dia é um prelúdio preciso da expedição: antes mesmo de chegar à Serra da Capivara, a paisagem já ensina a ler a rocha, o tempo e o afeto da comida regional feita fora dos roteiros apressados.",
       "highlights": [
-        "09h54 — Registro de gravuras rupestres e vestígios de pintura em arenito nos Cânions do Viana (2 fotos)",
-        "13h24 — Desvio gastronômico confirmado: almoço na Galinhada da Claudiana, na comunidade Conceição (2 fotos)",
+        "09h54 — Registro de gravuras rupestres e vestígios de pintura em arenito nos Cânions do Viana (1 foto)",
+        "13h24 — Desvio gastronômico confirmado: almoço na Galinhada da Claudiana, na comunidade Conceição (1 foto)",
         "Troca espontânea do piquenique planejado por uma parada de culinária regional"
       ],
       "coverPhoto": "assets/photos/web/20260503_095458.jpg"
@@ -101,9 +101,9 @@ window.EXPEDICAO_NARRATIVE = {
       "overnight": "Petrolina (PE)",
       "statusBadge": "Confirmado por GPS · Desvio Registrado",
       "statusType": "executed",
-      "narrative": "A maior travessia rodoviária da viagem une o sul do Piauí ao sertão pernambucano, costurando 616 quilômetros pelas rodovias BR-135, PI-140, BR-324 e BR-235, com passagens por Canto do Buriti e pela margem baiana do Lago de Sobradinho, em Remanso. Antes de ganhar fôlego na estrada, porém, o trajeto reserva um desvio inesperado e memorável.\n\nÀs 09h29, em Alvorada do Gurguéia (PI), três fotografias documentam a parada no Poço Violeto — oásis de águas claras ligado aos célebres poços jorrantes do Vale do Gurguéia. Entre as imagens está a placa histórica instalada em 22 de março de 2004 (Dia Mundial da Água) pelo Governo do Piauí, SEMAR, ANA e Ministério do Meio Ambiente, marcando o equipamento de controle de vazão dos aquíferos subterrâneos da região.\n\nRetomada a estrada, o contraste de biomas e paisagens hídricas conduz o carro até Petrolina, às margens do Rio São Francisco, desenhando a alça sul do grande 'S' percorrido no sertão.",
+      "narrative": "A maior travessia rodoviária da viagem une o sul do Piauí ao sertão pernambucano, costurando 616 quilômetros pelas rodovias BR-135, PI-140, BR-324 e BR-235, com passagens por Canto do Buriti e pela margem baiana do Lago de Sobradinho, em Remanso. Antes de ganhar fôlego na estrada, porém, o trajeto reserva um desvio inesperado e memorável.\n\nÀs 09h30, em Alvorada do Gurguéia (PI), duas fotografias documentam a parada no Poço Violeto — oásis de águas claras ligado aos célebres poços jorrantes do Vale do Gurguéia. Entre as imagens está a placa histórica instalada em 22 de março de 2004 (Dia Mundial da Água) pelo Governo do Piauí, SEMAR, ANA e Ministério do Meio Ambiente, marcando o equipamento de controle de vazão dos aquíferos subterrâneos da região.\n\nRetomada a estrada, o contraste de biomas e paisagens hídricas conduz o carro até Petrolina, às margens do Rio São Francisco, desenhando a alça sul do grande 'S' percorrido no sertão.",
       "highlights": [
-        "09h29–09h31 — Parada fora do plano original no Poço Violeto, em Alvorada do Gurguéia (3 fotos)",
+        "09h30–09h31 — Parada fora do plano original no Poço Violeto, em Alvorada do Gurguéia (2 fotos)",
         "Registro da placa de controle de vazão de poços jorrantes do Vale do Gurguéia (2004)",
         "Travessia de 616 km passando por Canto do Buriti (PI) e Remanso (BA) até Petrolina (PE)"
       ],
@@ -157,12 +157,12 @@ window.EXPEDICAO_NARRATIVE = {
       "overnight": "Coronel José Dias — Sítio do Mocó (PI)",
       "statusBadge": "Confirmado por GPS · Maratona Antecipada",
       "statusType": "executed",
-      "narrative": "Um dos dias mais intensos — e reveladores — da expedição. Saindo de Petrolina pela BR-235 e BR-324, os viajantes chegam à região da Serra da Capivara antes do previsto e transformam a tarde em uma verdadeira maratona museológica e artesanal, concentrando 125 das 161 fotografias publicadas de toda a viagem.\n\nO primeiro ponto captado pelo GPS é o Acesso ao Sítio João Pimenta (11h57), em São Raimundo Nonato. Na sequência, entre 13h39 e 14h27, 73 fotos percorrem o Museu do Homem Americano, sede da FUMDHAM — incluindo o painel 'Os dados que mudaram a pré-história da América', que explica as datações de carbono-14 e termoluminescência em Pedra Furada e no Caldeirão dos Rodrigues. De lá, em vez de aguardar até o dia 8 de maio conforme o plano original, a visita ao Museu da Natureza, em Coronel José Dias, foi antecipada para 15h38–16h30: 44 fotos exploram sua arquitetura espiralada e a evolução da fauna brasileira, com destaque para o painel de Saturnalia tupiniquim, dinossauro de cerca de 225 milhões de anos.\n\nO fim da tarde ainda rende uma parada preciosa na Cerâmica Serra da Capivara (17h03–17h08, 7 fotos), onde moldes de gesso e peças em barro cru revelam a economia criativa inspirada nas pinturas rupestres. O dia se encerra com o pernoite no Baixão do Ouro Park Hotel, no povoado Sítio do Mocó — hospedagem confirmada pelos registros fotográficos matinais do dia seguinte, às 06h06, no limiar dos grandes paredões.",
+      "narrative": "Um dos dias mais intensos — e reveladores — da expedição. Saindo de Petrolina pela BR-235 e BR-324, os viajantes chegam à região da Serra da Capivara antes do previsto e transformam a tarde em uma verdadeira maratona museológica e artesanal, concentrando 117 das 143 fotografias publicadas de toda a viagem.\n\nO primeiro ponto captado pelo GPS é o Acesso ao Sítio João Pimenta (11h57), em São Raimundo Nonato. Na sequência, entre 13h39 e 14h27, 67 fotos percorrem o Museu do Homem Americano, sede da FUMDHAM — incluindo o painel 'Os dados que mudaram a pré-história da América', que explica as datações de carbono-14 e termoluminescência em Pedra Furada e no Caldeirão dos Rodrigues. De lá, em vez de aguardar até o dia 8 de maio conforme o plano original, a visita ao Museu da Natureza, em Coronel José Dias, foi antecipada para 15h38–16h30: 43 fotos exploram sua arquitetura espiralada e a evolução da fauna brasileira, com destaque para o painel de Saturnalia tupiniquim, dinossauro de cerca de 225 milhões de anos.\n\nO fim da tarde ainda rende uma parada preciosa na Cerâmica Serra da Capivara (17h03–17h08, 6 fotos), onde moldes de gesso e peças em barro cru revelam a economia criativa inspirada nas pinturas rupestres. O dia se encerra com o pernoite no Baixão do Ouro Park Hotel, no povoado Sítio do Mocó — hospedagem confirmada pelo registro fotográfico matinal do dia seguinte, às 06h06, no limiar dos grandes paredões.",
       "highlights": [
-        "125 fotos concentradas em um único dia — 77,6% do acervo publicado",
-        "13h39–14h27 — Museu do Homem Americano (73 fotos)",
-        "15h38–16h30 — Antecipação confirmada do Museu da Natureza (44 fotos, inclui Saturnalia tupiniquim)",
-        "17h03–17h08 — Cerâmica Serra da Capivara (7 fotos); pernoite no Baixão do Ouro Park Hotel confirmado às 06h06 de 07/05"
+        "117 fotos concentradas em um único dia — 81,8% do acervo publicado",
+        "13h39–14h27 — Museu do Homem Americano (67 fotos)",
+        "15h38–16h30 — Antecipação confirmada do Museu da Natureza (43 fotos, inclui Saturnalia tupiniquim)",
+        "17h03–17h08 — Cerâmica Serra da Capivara (6 fotos); pernoite no Baixão do Ouro Park Hotel confirmado às 06h06 de 07/05"
       ],
       "coverPhoto": "assets/photos/web/20260506_155727.jpg"
     },
@@ -188,13 +188,13 @@ window.EXPEDICAO_NARRATIVE = {
       "overnight": "Coronel José Dias / São Raimundo Nonato (PI)",
       "statusBadge": "Destaque Central · Confirmado por GPS",
       "statusType": "executed",
-      "narrative": "Este é o dia em que a expedição deixa de ser apenas roteiro geográfico e se torna encontro humano inesquecível. Diante do cancelamento de última hora do guia contratado, uma indicação na véspera levou o casal ao arqueólogo Iderlan — mestre em arqueologia formado sob a influência de Niède Guidon, egresso do Projeto Franco-Brasileiro e filho da comunidade tradicional de Zabelê. A saída do Baixão do Ouro Park Hotel acontece às primeiras luzes da manhã (2 fotos às 06h06, confirmando o pernoite iniciado em 06/05).\n\nEntre 09h47 e 10h47, 11 fotografias registram a grandiosidade do Boqueirão da Pedra Furada: panorâmicas dos paredões de arenito estratificado cercados pela caatinga verde, escarpas cinzentas esculpidas por milênios e o arco monumental da Pedra Furada recortado contra o céu azul e nuvens brancas (20260507_104733.jpg). À tarde, entre 14h08 e 14h55, a jornada segue pelo Caldeirão dos Rodrigues e pelo acesso da Escada Metálica do Fundo do Baixão da Pedra Furada — circuito de elevada complexidade com limite de 10 pessoas simultâneas —, documentado em 14 fotos.\n\nNo cair da tarde, às 17h43, duas fotografias no Sítio e Caldeirão João Pimenta selam o dia diante de um horizonte dourado e rosado que se estende sobre o mar verde da caatinga. Naquele encerramento silencioso, ecoava não só a grandeza de 100 mil anos de presença humana nas rochas, mas a história de resistência cultural do Museu Zabelê.",
+      "narrative": "Este é o dia em que a expedição deixa de ser apenas roteiro geográfico e se torna encontro humano inesquecível. Diante do cancelamento de última hora do guia contratado, uma indicação na véspera levou o casal ao arqueólogo Iderlan — mestre em arqueologia formado sob a influência de Niède Guidon, egresso do Projeto Franco-Brasileiro e filho da comunidade tradicional de Zabelê. A saída do Baixão do Ouro Park Hotel acontece às primeiras luzes da manhã (1 foto às 06h06, confirmando o pernoite iniciado em 06/05).\n\nEntre 09h47 e 10h47, 7 fotografias registram a grandiosidade do Boqueirão da Pedra Furada: panorâmicas dos paredões de arenito estratificado cercados pela caatinga verde, escarpas cinzentas esculpidas por milênios e o arco monumental da Pedra Furada recortado contra o céu azul e nuvens brancas (20260507_104733.jpg). À tarde, entre 14h08 e 14h55, a jornada segue pelo Caldeirão dos Rodrigues e pelo acesso da Escada Metálica do Fundo do Baixão da Pedra Furada — circuito de elevada complexidade com limite de 10 pessoas simultâneas —, documentado em 13 fotos.\n\nNo cair da tarde, às 17h43, uma fotografia no Sítio e Caldeirão João Pimenta sela o dia diante de um horizonte dourado e rosado que se estende sobre o mar verde da caatinga. Naquele encerramento silencioso, ecoava não só a grandeza de 100 mil anos de presença humana nas rochas, mas a história de resistência cultural do Museu Zabelê.",
       "highlights": [
         "Encontro transformador com Iderlan, mestre em arqueologia e fundador do Museu Zabelê",
-        "06h06 — Registros matinais no Baixão do Ouro Park Hotel (2 fotos)",
-        "09h47–10h47 — Boqueirão da Pedra Furada e arco icônico (11 fotos)",
-        "14h08–14h55 — Escada Metálica e Caldeirão dos Rodrigues (14 fotos)",
-        "17h43 — Entardecer no Sítio e Caldeirão João Pimenta (2 fotos)"
+        "06h06 — Registro matinal no Baixão do Ouro Park Hotel (1 foto)",
+        "09h47–10h47 — Boqueirão da Pedra Furada e arco icônico (7 fotos)",
+        "14h08–14h55 — Escada Metálica e Caldeirão dos Rodrigues (13 fotos)",
+        "17h43 — Entardecer no Sítio e Caldeirão João Pimenta (1 foto)"
       ],
       "coverPhoto": "assets/photos/web/20260507_104733.jpg"
     },
@@ -215,7 +215,7 @@ window.EXPEDICAO_NARRATIVE = {
       "overnight": "Barreiras (BA)",
       "statusBadge": "Planejado · Etapa Antecipada em 06/05",
       "statusType": "planned",
-      "narrative": "Com a bagagem cheia de imagens e aprendizados, inicia-se a perna de retorno em direção ao Oeste Baiano. Os 520 quilômetros pela BR-020 entre São Raimundo Nonato e Barreiras levam aproximadamente 9h36 de condução, atravessando o sudoeste piauiense até reencontrar a cidade que servira de pouso na ida.\n\nUm detalhe importante do cruzamento entre planejamento e execução aparece aqui: o roteiro original previa visitar o Museu da Natureza na manhã de 8 de maio, antes da partida. Os registros de data, hora e localização das 44 fotos provam, contudo, que essa visita foi brilhantemente antecipada para a tarde de 6 de maio, liberando a janela de retorno de 8 e 9 de maio para um deslocamento mais tranquilo.\n\nSem registros fotográficos nestas duas datas, o trecho é consolidado pela geometria rodoviária oficial da BR-020 e pelos registros de planejamento.",
+      "narrative": "Com a bagagem cheia de imagens e aprendizados, inicia-se a perna de retorno em direção ao Oeste Baiano. Os 520 quilômetros pela BR-020 entre São Raimundo Nonato e Barreiras levam aproximadamente 9h36 de condução, atravessando o sudoeste piauiense até reencontrar a cidade que servira de pouso na ida.\n\nUm detalhe importante do cruzamento entre planejamento e execução aparece aqui: o roteiro original previa visitar o Museu da Natureza na manhã de 8 de maio, antes da partida. Os registros de data, hora e localização das 43 fotos provam, contudo, que essa visita foi brilhantemente antecipada para a tarde de 6 de maio, liberando a janela de retorno de 8 e 9 de maio para um deslocamento mais tranquilo.\n\nSem registros fotográficos nestas duas datas, o trecho é consolidado pela geometria rodoviária oficial da BR-020 e pelos registros de planejamento.",
       "highlights": [
         "520 km e cerca de 9h36 de estrada pela BR-020",
         "Nota de auditoria: o Museu da Natureza, previsto para 08/05, foi executado antecipadamente em 06/05",
@@ -250,7 +250,7 @@ window.EXPEDICAO_NARRATIVE = {
     }
   ],
   "plannedVsExecuted": {
-    "methodologyNote": "Transparência metodológica: o Google Maps Web exibiu a mensagem 'A Linha do Tempo não está mais disponível em navegadores da Web' (recurso atualmente restrito ao aplicativo no celular). Por isso, o trajeto executado foi reconstruído cruzando quatro fontes verificáveis: (1) a lista 'Planos de viagem' e os locais salvos na conta Google Maps, (2) a geocodificação exata dos 11 clusters GPS presentes em 156 fotos com coordenada original (além de 5 fotos com sítio inferido pela sequência temporal), (3) os registros de data e hora das 161 fotos publicadas (29,24 MiB em versões web e miniaturas) e (4) as distâncias/rotas oficiais do Google Maps combinadas às geometrias rodoviárias OSRM. Todo o acervo passou por revisão visual de adequação etária e privacidade (10 imagens removidas e 12 com rotação corrigida); os arquivos JPG publicados não carregam metadados EXIF binários e identificações pessoais ou de aparelho foram omitidas (LGPD). Artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico.",
+    "methodologyNote": "Transparência metodológica: o Google Maps Web exibiu a mensagem 'A Linha do Tempo não está mais disponível em navegadores da Web' (recurso atualmente restrito ao aplicativo no celular). Por isso, o trajeto executado foi reconstruído cruzando quatro fontes verificáveis: (1) a lista 'Planos de viagem' e os locais salvos na conta Google Maps, (2) a geocodificação exata dos 11 clusters GPS presentes em 138 fotos com coordenada original (além de 5 fotos com sítio inferido pela sequência temporal), (3) os registros de data e hora das 143 fotos publicadas (25,45 MiB: 22,98 MiB em versões web e 2,47 MiB em miniaturas) e (4) as distâncias/rotas oficiais do Google Maps combinadas às geometrias rodoviárias OSRM. Todo o acervo passou por revisão visual e curadoria (171 originais → 10 removidas na moderação de adequação etária, qualidade e privacidade → 18 repetidas/similares removidas → 143 fotos únicas; 12 vitrines rotacionadas em 90°); os arquivos JPG publicados não carregam metadados EXIF binários e identificações pessoais ou de aparelho foram omitidas (LGPD). Artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico.",
     "keyDeviations": [
       {
         "id": "dev-1",
@@ -258,7 +258,7 @@ window.EXPEDICAO_NARRATIVE = {
         "title": "Almoço regional no lugar do piquenique",
         "planned": "Piquenique ao ar livre durante o circuito rural dos Cânions do Viana.",
         "executed": "Almoço regional na Galinhada da Claudiana, na comunidade Conceição (Bom Jesus, PI).",
-        "evidence": "2 fotos com GPS original em 03/05/2026 às 13h24 (-9.48562, -43.96796).",
+        "evidence": "1 foto com GPS original em 03/05/2026 às 13h24 (-9.48562, -43.96796).",
         "icon": "utensils"
       },
       {
@@ -267,7 +267,7 @@ window.EXPEDICAO_NARRATIVE = {
         "title": "Parada inesperada no Poço Violeto",
         "planned": "Deslocamento direto de Bom Jesus (PI) a Petrolina (PE) pela rota rodoviária principal.",
         "executed": "Desvio matinal ao Poço Violeto, em Alvorada do Gurguéia (PI), com registro da placa de controle de vazão dos poços jorrantes do Vale do Gurguéia.",
-        "evidence": "3 fotos com GPS original em 04/05/2026 entre 09h29 e 09h31 (-8.54701, -43.94985).",
+        "evidence": "2 fotos com GPS original em 04/05/2026 entre 09h30 e 09h31 (-8.54701, -43.94985).",
         "icon": "droplets"
       },
       {
@@ -276,7 +276,7 @@ window.EXPEDICAO_NARRATIVE = {
         "title": "Antecipação da maratona cultural e do Museu da Natureza",
         "planned": "Visita ao Museu da Natureza programada para 08/05, na saída da região da Serra da Capivara.",
         "executed": "A chegada antecipada em 06/05 concentrou Acesso João Pimenta, Museu do Homem Americano, Museu da Natureza, Cerâmica Serra da Capivara e pernoite no Baixão do Ouro Park Hotel (confirmado na manhã seguinte).",
-        "evidence": "125 fotos (123 com GPS original + 2 inferidas) em 06/05/2026 das 11h57 às 17h08, além do pernoite confirmado às 06h06 de 07/05.",
+        "evidence": "117 fotos (115 com GPS original + 2 inferidas) em 06/05/2026 das 11h57 às 17h08, além do pernoite confirmado às 06h06 de 07/05.",
         "icon": "compass"
       },
       {
@@ -285,7 +285,7 @@ window.EXPEDICAO_NARRATIVE = {
         "title": "Guia substituto e encontro transformador com Iderlan",
         "planned": "Passeio guiado no Parque Nacional da Serra da Capivara com guia contratado previamente.",
         "executed": "Cancelamento do guia original na véspera e indicação de Iderlan, arqueólogo mestre egresso do Projeto Franco-Brasileiro e fundador do Museu Zabelê — transformando o passeio em imersão científica e social.",
-        "evidence": "Relato autoral da viagem + 29 fotos (26 com GPS original + 3 inferidas) em 07/05/2026 entre 06h06 e 17h44.",
+        "evidence": "Relato autoral da viagem + 22 fotos (19 com GPS original + 3 inferidas) em 07/05/2026 entre 06h06 e 17h43.",
         "icon": "heart"
       }
     ],
@@ -309,14 +309,14 @@ window.EXPEDICAO_NARRATIVE = {
         "planned": "Cânions do Viana + piquenique",
         "executed": "Cânions do Viana (09h54) + Galinhada da Claudiana (13h24)",
         "status": "desvio",
-        "source": "GPS (4 fotos)"
+        "source": "GPS (2 fotos)"
       },
       {
         "day": "04/05",
         "planned": "Bom Jesus (PI) → Petrolina (PE) direto (616 km)",
-        "executed": "Parada matinal no Poço Violeto (09h29) antes de seguir a Petrolina",
+        "executed": "Parada matinal no Poço Violeto (09h30) antes de seguir a Petrolina",
         "status": "desvio",
-        "source": "GPS (3 fotos)"
+        "source": "GPS (2 fotos)"
       },
       {
         "day": "05/05",
@@ -330,14 +330,14 @@ window.EXPEDICAO_NARRATIVE = {
         "planned": "Deslocamento Petrolina → Serra da Capivara (305 km)",
         "executed": "Maratona antecipada: João Pimenta, Museu do Homem Americano, Museu da Natureza, Cerâmica e pernoite no Baixão do Ouro",
         "status": "desvio",
-        "source": "GPS (125 fotos)"
+        "source": "GPS (117 fotos)"
       },
       {
         "day": "07/05",
         "planned": "Circuito no PARNA Serra da Capivara com guia contratado",
         "executed": "Circuito completo guiado por Iderlan: Pedra Furada, Caldeirão dos Rodrigues e Sítio João Pimenta",
         "status": "confirmado",
-        "source": "GPS (29 fotos) + relato autoral"
+        "source": "GPS (22 fotos) + relato autoral"
       },
       {
         "day": "08–09/05",
@@ -444,13 +444,12 @@ window.EXPEDICAO_NARRATIVE = {
     "galinhada-claudiana": "Terreiro rural sombreado com cerca de varas e espelho d'água na comunidade Conceição (Bom Jesus, PI), local da parada gastronômica espontânea às 13h24 de 03/05/2026 que substituiu o piquenique previsto.",
     "poco-violeto": "Placa inaugural de 22 de março de 2004 (Dia Mundial da Água) sobre o equipamento de controle de vazão dos poços jorrantes do Vale do Gurguéia, no Poço Violeto (Alvorada do Gurguéia, PI) — desvio matinal de 04/05/2026.",
     "acesso-joao-pimenta": "Arbusto florido junto ao muro de pedra no Acesso ao Sítio João Pimenta (São Raimundo Nonato, PI). Registro às 11h57 de 06/05/2026 que marca a chegada antecipada à região da Serra da Capivara.",
-    "museu-homem-americano": "Painel expositivo 'Os dados que mudaram a pré-história da América' no Museu do Homem Americano (FUMDHAM, São Raimundo Nonato, PI), detalhando as datações de até 100 mil anos em Pedra Furada e 18.600 anos no Caldeirão dos Rodrigues. Visita de 06/05/2026 (73 fotos). Artefatos e sepultamentos arqueológicos em vitrines integram estritamente o contexto científico e museológico.",
-    "museu-natureza": "Painel de Saturnalia tupiniquim — dinossauro de cerca de 225 milhões de anos com fósseis encontrados no Rio Grande do Sul — exibido no Museu da Natureza (Coronel José Dias, PI). Visita antecipada de 08/05 para 06/05/2026 (44 fotos).",
-    "ceramica-capivara": "Bancada de produção na Cerâmica Serra da Capivara (Coronel José Dias, PI) com moldes de gesso e peças em barro cru em secagem, mostrando o ofício artesanal inspirado na arte rupestre. Registro em 06/05/2026 entre 17h03 e 17h08 (7 fotos).",
-    "baixao-do-ouro": "Baixão do Ouro Park Hotel, no povoado Sítio do Mocó (Coronel José Dias, PI). Pernoite de 06 para 07/05/2026 confirmado pelos registros fotográficos matinais às 06h06 (2 fotos), antes da saída rumo ao parque.",
-    "boqueirao-pedra-furada": "Panorama dos paredões de arenito e pináculos cercando o vale de caatinga no Boqueirão da Pedra Furada (Coronel José Dias, PI). Coração do circuito guiado por Iderlan na manhã de 07/05/2026 (11 fotos, incluindo o arco da Pedra Furada).",
-    "caldeirao-rodrigues": "Placa de orientação na entrada da Escada Metálica do Fundo do Baixão da Pedra Furada, acesso à vista panorâmica do Baixão dos Rodrigues / Caldeirão dos Rodrigues (Coronel José Dias, PI). Registro da tarde de 07/05/2026 (14 fotos).",
+    "museu-homem-americano": "Painel expositivo 'Os dados que mudaram a pré-história da América' no Museu do Homem Americano (FUMDHAM, São Raimundo Nonato, PI), detalhando as datações de até 100 mil anos em Pedra Furada e 18.600 anos no Caldeirão dos Rodrigues. Visita de 06/05/2026 (67 fotos). Artefatos e sepultamentos arqueológicos em vitrines integram estritamente o contexto científico e museológico.",
+    "museu-natureza": "Painel de Saturnalia tupiniquim — dinossauro de cerca de 225 milhões de anos com fósseis encontrados no Rio Grande do Sul — exibido no Museu da Natureza (Coronel José Dias, PI). Visita antecipada de 08/05 para 06/05/2026 (43 fotos).",
+    "ceramica-capivara": "Bancada de produção na Cerâmica Serra da Capivara (Coronel José Dias, PI) com moldes de gesso e peças em barro cru em secagem, mostrando o ofício artesanal inspirado na arte rupestre. Registro em 06/05/2026 entre 17h03 e 17h08 (6 fotos).",
+    "baixao-do-ouro": "Baixão do Ouro Park Hotel, no povoado Sítio do Mocó (Coronel José Dias, PI). Pernoite de 06 para 07/05/2026 confirmado pelo registro fotográfico matinal às 06h06 (1 foto), antes da saída rumo ao parque.",
+    "boqueirao-pedra-furada": "Panorama dos paredões de arenito e pináculos cercando o vale de caatinga no Boqueirão da Pedra Furada (Coronel José Dias, PI). Coração do circuito guiado por Iderlan na manhã de 07/05/2026 (7 fotos, incluindo o arco da Pedra Furada).",
+    "caldeirao-rodrigues": "Placa de orientação na entrada da Escada Metálica do Fundo do Baixão da Pedra Furada, acesso à vista panorâmica do Baixão dos Rodrigues / Caldeirão dos Rodrigues (Coronel José Dias, PI). Registro da tarde de 07/05/2026 (13 fotos).",
     "sitio-joao-pimenta": "Horizonte dourado e rosado ao entardecer sobre o tapete verde da caatinga e os afloramentos rochosos do Sítio e Caldeirão João Pimenta (São Raimundo Nonato, PI), encerrando o dia 07/05/2026 às 17h43."
   }
-}
-;
+};

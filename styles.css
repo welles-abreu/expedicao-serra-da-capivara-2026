@@ -1775,36 +1775,10 @@ button {
 }
 
 /* ==========================================================================
-   Seção #galeria — Galeria Georreferenciada & Vídeos
+   Seção #galeria — Galeria Georreferenciada
    ========================================================================== */
 .section-gallery {
   background: var(--sand-50);
-}
-
-.gallery-tabs {
-  display: inline-flex;
-  gap: 6px;
-  padding: 5px;
-  background: var(--sand-200);
-  border-radius: var(--radius-pill);
-  margin-bottom: 24px;
-}
-
-.tab-btn {
-  border: 0;
-  background: transparent;
-  color: var(--ink-700);
-  font-size: 0.9rem;
-  font-weight: 700;
-  padding: 10px 20px;
-  border-radius: var(--radius-pill);
-  transition: background var(--transition), color var(--transition), box-shadow var(--transition);
-}
-
-.tab-btn.active {
-  background: var(--white);
-  color: var(--terra-700);
-  box-shadow: var(--shadow-sm);
 }
 
 .gallery-toolbar {
@@ -2063,42 +2037,6 @@ button {
   gap: 12px;
 }
 
-/* Vídeos */
-.videos-note {
-  background: var(--terra-soft);
-  border: 1px solid rgba(194, 65, 12, 0.22);
-  border-radius: var(--radius-md);
-  padding: 14px 18px;
-  font-size: 0.9rem;
-  color: var(--terra-800);
-  margin-bottom: 20px;
-}
-
-.videos-summary-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-bottom: 18px;
-}
-
-.video-stat-pill {
-  background: var(--white);
-  border: 1px solid var(--sand-200);
-  border-radius: var(--radius-pill);
-  padding: 7px 14px;
-  font-size: 0.84rem;
-  font-weight: 600;
-  color: var(--ink-700);
-}
-
-.video-table td code {
-  font-family: var(--font-mono);
-  font-size: 0.82rem;
-  background: var(--sand-100);
-  padding: 2px 6px;
-  border-radius: 5px;
-}
-
 /* ==========================================================================
    Lightbox Modal
    ========================================================================== */
@@ -2339,7 +2277,42 @@ button {
 .lgpd-box strong {
   color: var(--terra-300);
   display: block;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+.lgpd-box p {
+  font-size: 0.8rem;
+  margin: 0 0 8px;
+  line-height: 1.55;
+  color: var(--ink-muted-dark);
+}
+
+.lgpd-box p:last-child {
+  margin-bottom: 0;
+}
+
+.lgpd-box p strong {
+  display: inline;
+  color: #f3e4d0;
+  margin-bottom: 0;
+}
+
+.lgpd-box code {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1px 5px;
+  border-radius: 4px;
+  color: #fff6e8;
+}
+
+.lgpd-box a {
+  color: var(--terra-300);
+  text-decoration: underline;
+  word-break: break-word;
+}
+.lgpd-box a:hover {
+  color: #fde68a;
 }
 
 .footer-bottom {

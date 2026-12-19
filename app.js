@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  const DATA = window.EXPEDICAO_DATA || { meta: {}, stats: {}, byDate: [], sites: [], photos: [], videos: [] };
+  const DATA = window.EXPEDICAO_DATA || { meta: {}, stats: {}, byDate: [], sites: [], photos: [] };
   const ROUTES = window.EXPEDICAO_ROUTES || { cities: [], legs: [] };
   const NARRATIVE = window.EXPEDICAO_NARRATIVE || {};
 
@@ -166,8 +166,8 @@
     const stats = DATA.stats || {};
     const totalPhotos = stats.totalPhotos ?? (DATA.photos || []).length;
     const gpsPhotos = stats.photosWithOriginalGps ?? (DATA.photos || []).filter(p => p.hasOriginalGps).length;
+    const inferredPhotos = stats.photosWithInferredSite ?? Math.max(0, totalPhotos - gpsPhotos);
     const totalSites = stats.totalSites ?? (DATA.sites || []).length;
-    const totalVideos = stats.totalVideos ?? (DATA.videos || []).length;
     const totalDays = stats.totalDays ?? 10;
     const totalStates = stats.totalStates ?? 4;
     const mainKm = stats.roadDistanceKmMain ?? 3128;
@@ -175,26 +175,17 @@
     setText('kpiDistance', `${formatInt(mainKm)} km`);
     setText('kpiStates', `${totalStates} Estados`);
     setText('kpiPhotos', `${formatInt(totalPhotos)} Fotos`);
-    setText('kpiPhotosSub', `${formatInt(gpsPhotos)} com GPS EXIF`);
+    setText('kpiPhotosSub', `${formatInt(gpsPhotos)} com GPS EXIF · ${formatInt(inferredPhotos)} inferidas`);
     setText('kpiSites', `${formatInt(totalSites)} Sítios`);
     setText('kpiDays', `${totalDays} Dias`);
-    setText('kpiVideosSub', `${formatInt(totalVideos)} vídeos catalogados`);
 
     setText('navGalleryLink', `Galeria (${formatInt(totalPhotos)})`);
     setText('toggleGpsCount', formatInt(gpsPhotos));
     setText('toggleSitesCount', formatInt(totalSites));
     setText('toggleCitiesCount', formatInt((ROUTES.cities || []).length));
-    setText('tabPhotosCount', formatInt(totalPhotos));
-    setText('tabVideosCount', formatInt(totalVideos));
-    if (stats.totalAssetsMb != null) {
-      setText('assetsTotalMb', formatMb(stats.totalAssetsMb));
-    }
 
     if (DATA.meta && DATA.meta.source) {
       setText('footerSource', `Fonte: ${DATA.meta.source}`);
-    }
-    if (DATA.meta && DATA.meta.privacyNote) {
-      setText('footerPrivacy', DATA.meta.privacyNote);
     }
 
     const startTourBtn = document.getElementById('heroStartTourBtn');
@@ -425,7 +416,7 @@
           <div class="popup-body">
             <div class="popup-tag">${escapeHtml(site.dateLabel || '')} · ${escapeHtml(site.city || '')} (${escapeHtml(site.state || '')})</div>
             <h4 class="popup-title">${escapeHtml(site.name)}</h4>
-            <p class="popup-meta">${escapeHtml(site.photoCount || 0)} foto(s) · ${escapeHtml(site.videoCount || 0)} vídeo(s)</p>
+            <p class="popup-meta">${escapeHtml(site.photoCount || 0)} foto(s)</p>
             ${caption ? `<p class="popup-desc">${escapeHtml(caption.slice(0, 150))}${caption.length > 150 ? '…' : ''}</p>` : ''}
             <div class="popup-actions">
               <button type="button" class="popup-btn popup-btn-primary js-site-filter" data-site-id="${escapeHtml(site.id)}">Ver na Galeria</button>
@@ -443,7 +434,6 @@
         if (btn) {
           btn.addEventListener('click', () => {
             applyGalleryFilter({ day: 'all', site: site.id, gpsOnly: false, search: '' });
-            switchGalleryTab('photos');
             document.getElementById('galeria').scrollIntoView({ behavior: 'smooth' });
           });
         }
@@ -597,23 +587,6 @@
         }
       }, 900);
     }, 350);
-  }
-
-  function focusCoordsOnMap(lat, lon, siteId) {
-    if (typeof lat !== 'number' || typeof lon !== 'number') return;
-    stopTour();
-    document.getElementById('mapa-historia')?.scrollIntoView({ behavior: 'smooth' });
-    if (!state.map) return;
-    if (!state.showSites) document.getElementById('toggleSitesBtn')?.click();
-    setTimeout(() => {
-      state.map.invalidateSize();
-      state.map.flyTo([lat, lon], 15, { duration: 1.0 });
-      setTimeout(() => {
-        if (siteId && state.siteMarkersById.has(siteId)) {
-          state.siteMarkersById.get(siteId).openPopup();
-        }
-      }, 850);
-    }, 320);
   }
 
   /* ========================================================================
@@ -781,7 +754,6 @@
           } else if (Array.isArray(ch.siteIds) && ch.siteIds.length === 1) {
             applyGalleryFilter({ day: 'all', site: ch.siteIds[0], gpsOnly: false, search: '' });
           }
-          switchGalleryTab('photos');
           document.getElementById('galeria')?.scrollIntoView({ behavior: 'smooth' });
         });
       }
@@ -926,7 +898,6 @@
       seeDay07Btn.addEventListener('click', e => {
         e.preventDefault();
         applyGalleryFilter({ day: '2026-05-07', site: 'all', gpsOnly: false, search: '' });
-        switchGalleryTab('photos');
         document.getElementById('galeria')?.scrollIntoView({ behavior: 'smooth' });
       });
     }
@@ -1002,7 +973,7 @@
     const cmp = NARRATIVE.plannedVsExecuted || {};
     setText(
       'methodologyNote',
-      cmp.methodologyNote || 'Com a migração do Google Maps Timeline para armazenamento local no dispositivo, a auditoria do trajeto executado reconcilia o documento "Planos de viagem" com 165 registros EXIF GPS originais das fotografias e as rotas rodoviárias calculadas via Google Maps e OSRM.'
+      cmp.methodologyNote || 'Com a migração do Google Maps Timeline para armazenamento local no dispositivo, a auditoria do trajeto executado reconcilia o documento "Planos de viagem" com 156 registros EXIF GPS originais das fotografias e as rotas rodoviárias calculadas via Google Maps e OSRM.'
     );
 
     const deviationsEl = document.getElementById('deviationsGrid');
@@ -1062,13 +1033,9 @@
   }
 
   /* ========================================================================
-     7. Galeria (171 Fotos) & Catálogo de Vídeos (17)
+     7. Galeria (161 Fotos)
      ======================================================================== */
   function initGallery() {
-    // Abas
-    document.getElementById('tabPhotos')?.addEventListener('click', () => switchGalleryTab('photos'));
-    document.getElementById('tabVideos')?.addEventListener('click', () => switchGalleryTab('videos'));
-
     // Day chips dinâmicos
     const dayChipsEl = document.getElementById('dayChips');
     if (dayChipsEl) {
@@ -1136,20 +1103,6 @@
     });
 
     renderGallery();
-    renderVideosTable();
-  }
-
-  function switchGalleryTab(tab) {
-    const isPhotos = tab === 'photos';
-    const tabP = document.getElementById('tabPhotos');
-    const tabV = document.getElementById('tabVideos');
-    const panelP = document.getElementById('panelPhotos');
-    const panelV = document.getElementById('panelVideos');
-
-    if (tabP) { tabP.classList.toggle('active', isPhotos); tabP.setAttribute('aria-selected', String(isPhotos)); }
-    if (tabV) { tabV.classList.toggle('active', !isPhotos); tabV.setAttribute('aria-selected', String(!isPhotos)); }
-    if (panelP) panelP.hidden = !isPhotos;
-    if (panelV) panelV.hidden = isPhotos;
   }
 
   function applyGalleryFilter(opts) {
@@ -1279,52 +1232,6 @@
     }
   }
 
-  function renderVideosTable() {
-    const videos = DATA.videos || [];
-    const totalMb = videos.reduce((acc, v) => acc + (Number(v.sizeMb) || 0), 0);
-    const daysSet = new Set(videos.map(v => v.dateLabel || v.date));
-
-    const summaryEl = document.getElementById('videosSummary');
-    if (summaryEl) {
-      summaryEl.innerHTML = `
-        <span class="video-stat-pill">🎬 <strong>${videos.length}</strong> vídeos MP4</span>
-        <span class="video-stat-pill">💾 <strong>${formatMb(totalMb)} MB</strong> no acervo bruto</span>
-        <span class="video-stat-pill">📅 <strong>${daysSet.size}</strong> dias registrados</span>
-      `;
-    }
-
-    const tbody = document.getElementById('videosTableBody');
-    if (!tbody) return;
-
-    tbody.innerHTML = videos.map((v, i) => {
-      const hasCoords = typeof v.lat === 'number' && typeof v.lon === 'number';
-      return `
-        <tr>
-          <td><strong>${i + 1}</strong></td>
-          <td><code>${escapeHtml(v.file)}</code></td>
-          <td>${escapeHtml(v.dateLabel || '')} <span class="compare-day-sub">${escapeHtml(v.time || '')}</span></td>
-          <td>${escapeHtml(v.siteName || 'Não identificado')}</td>
-          <td style="white-space:nowrap;">${formatMb(v.sizeMb)} MB</td>
-          <td>
-            ${hasCoords
-              ? `<button type="button" class="photo-map-btn js-video-map" data-lat="${v.lat}" data-lon="${v.lon}" data-site-id="${escapeHtml(v.siteId || '')}">📍 Ver sítio</button>`
-              : '<span style="color:#8f7e73;font-size:0.8rem;">—</span>'
-            }
-          </td>
-        </tr>
-      `;
-    }).join('');
-
-    tbody.querySelectorAll('.js-video-map').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const lat = Number(btn.getAttribute('data-lat'));
-        const lon = Number(btn.getAttribute('data-lon'));
-        const siteId = btn.getAttribute('data-site-id');
-        focusCoordsOnMap(lat, lon, siteId);
-      });
-    });
-  }
-
   /* ========================================================================
      8. Lightbox Modal Profissional
      ======================================================================== */
@@ -1413,7 +1320,6 @@
       chips.push(`${photo.hasOriginalGps ? 'GPS EXIF' : 'Sítio inferido'}: ${formatCoord(photo.lat, photo.lon)}`);
     }
     if (photo.altitudeM) chips.push(`Alt. ${photo.altitudeM} m`);
-    if (photo.device) chips.push(photo.device);
     if (photo.file) chips.push(photo.file);
 
     const metaEl = document.getElementById('lightboxMeta');

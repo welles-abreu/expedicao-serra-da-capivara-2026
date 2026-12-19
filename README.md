@@ -2,10 +2,11 @@
 
 ![Status](https://img.shields.io/badge/status-publicado-15803d)
 ![Período](https://img.shields.io/badge/per%C3%ADodo-1%20a%2010%20de%20maio%20de%202026-c2410c)
-![Arquitetura](https://img.shields.io/badge/arquitetura-multiagente%20%286%20pap%C3%A9is%29-6d28d9)
-![Privacidade](https://img.shields.io/badge/LGPD-conforme%20%28sem%20PII%29-0369a1)
+![Arquitetura](https://img.shields.io/badge/arquitetura-multiagente%20%288%20pap%C3%A9is%29-6d28d9)
+![Acervo](https://img.shields.io/badge/acervo-161%20fotos%20%7C%2029%2C24%20MiB-b45309)
+![Privacidade](https://img.shields.io/badge/LGPD-conforme%20%280%20EXIF%20%7C%20sem%20PII%29-0369a1)
 
-História digital interativa da viagem rodoviária **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada entre **1 e 10 de maio de 2026**, construída com colaboração de **6 papéis agênticos de IA**, extração de metadados EXIF/GPS, geocodificação validada no Google Maps, rotas rodoviárias OSRM e governança estrita de privacidade (LGPD).
+História digital interativa exclusivamente fotográfica da viagem rodoviária **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada entre **1 e 10 de maio de 2026**, construída com colaboração de **8 papéis agênticos de IA** (incluindo **3 moderadores visuais** em paralelo), extração controlada de coordenadas GPS, geocodificação validada no Google Maps, rotas rodoviárias OSRM e governança estrita de privacidade (LGPD).
 
 ---
 
@@ -15,7 +16,7 @@ História digital interativa da viagem rodoviária **Brasília (DF) → Piauí �
 - **Infográfico Agêntico & Prompt Modelo:** [https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html](https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html)
 - **Repositório GitHub:** [https://github.com/welles-abreu/expedicao-serra-da-capivara-2026](https://github.com/welles-abreu/expedicao-serra-da-capivara-2026)
 
-> O infográfico (`infografico.html`) é **100% autônomo** (sem CDN externa) e traz um **prompt-modelo reutilizável** com botões de copiar e baixar (`.md`) para replicar esta arquitetura em novas expedições.
+> O infográfico (`infografico.html`) é **100% autônomo** (zero CDNs externas, zero cookies, zero analytics) e traz um **prompt-modelo reutilizável** com botões de copiar e baixar (`.md`) para replicar esta arquitetura em novas expedições.
 
 ---
 
@@ -33,28 +34,46 @@ O coração humano da viagem acontece em **07/05/2026**, na jornada guiada por *
 
 | Indicador | Valor | Observação |
 | :--- | :--- | :--- |
-| **Otimização de mídia** | `980 MB → 30,52 MB` | `web/` = **27,56 MB** (1280 px, q=78) · `thumb/` = **2,96 MB** (420 px, q=72) |
-| **Fotografias processadas** | `171 fotos` | **165** com GPS EXIF original · **6** com sítio inferido por horário · **0 erros** |
-| **Vídeos catalogados** | `17 vídeos (.mp4)` | **266,29 MB** indexados em JSON, mantidos fora do Git via `.gitignore` |
+| **Acervo otimizado** | `29,24 MiB` | `web/`: **26,40 MiB** (1280 px, q=78) · `thumb/`: **2,83 MiB** (420 px, q=72) · `~186 KB/foto` em média |
+| **Fotografias publicadas** | `161 fotos` | **156** com GPS original · **5** com sítio inferido por horário · **0 erros** |
+| **Moderação visual** | `100% revisado` | A partir de **171** originais: **10 removidas** e **12 vitrines rotacionadas** em 90° |
+| **Metadados EXIF binários** | `0 tags sensíveis` | Validado nos **322 JPEGs** (`161 web + 161 thumb`) — sem GPS, câmera, data ou autor embutidos |
 | **Sítios geocodificados** | `11 sítios` | Coordenadas validadas no Google Maps entre Bom Jesus, SRN e Coronel José Dias |
 | **Extensão rodoviária** | `3.128 km` (Google Maps) | **3.607,1 km** com loops locais (8 rotas OSRM, 1.396 pontos simplificados) |
-| **Arquitetura de construção** | `6 papéis agênticos` | Execução paralela, auditoria QA/LGPD e verificação visual em navegador real |
+| **Arquitetura de construção** | `8 papéis agênticos` | Inclui 3 moderadores visuais em paralelo, auditoria QA/LGPD e verificação no navegador |
+
+---
+
+## Moderação Visual, Adequação Etária & Qualidade
+
+Antes da publicação, **3 agentes moderadores visuais** inspecionaram individualmente todas as **171 fotografias originais** do arquivo `.zip`, seguindo critérios objetivos de adequação para menores, qualidade técnica, orientação e privacidade (LGPD):
+
+| Ação | Quantidade | Detalhamento |
+| :--- | :---: | :--- |
+| **Originais avaliadas** | `171` | Revisão imagem a imagem em 3 lotes paralelos |
+| **Removidas — adequação etária** | `-5` | Cenas rupestres com conteúdo sexual explícito/sugestivo, inadequadas para público menor de idade |
+| **Removidas — qualidade técnica** | `-4` | Imagens tremidas, escuras ou tecnicamente inutilizáveis |
+| **Removidas — privacidade (LGPD)** | `-1` | Foto com rostos identificáveis de terceiros sem consentimento registrado |
+| **Rotacionadas — correção visual** | `12` | Vitrines horizontais de museu giradas em 90° para leitura correta |
+| **Publicadas (acervo final)** | **`161`** | **156** com GPS original + **5** com sítio inferido (`29,24 MiB` no total) |
+
+> **Nota Científica e Museológica:** Os registros arqueológicos e paleontológicos exibidos no acervo pertencem a exposições públicas e sítios visitáveis do **Parque Nacional Serra da Capivara**, do **Museu do Homem Americano** e do **Museu da Natureza**, sendo apresentados com finalidade estritamente educativa, documental e de divulgação científica. A remoção das 5 cenas específicas visa apenas assegurar classificação livre em um relato aberto na web, sem diminuir o valor histórico e científico da arte rupestre brasileira.
 
 ---
 
 ## Reconciliação Planejado × Executado
 
-> **Nota sobre o Google Maps Timeline na Web:** Ao inspecionar a conta logada no navegador, o Google Maps exibiu a mensagem *"A Linha do Tempo não está mais disponível em navegadores da Web"*. Para contornar essa limitação, os agentes triangularam **4 fontes complementares**: (1) print do roteiro planejado (`Planejamento.docx` + `Roteiro.xlsx`), (2) *Planos de viagem* / *Quero visitar* e geocodificação no Google Maps, (3) metadados EXIF/GPS das fotos e horários dos vídeos e (4) distâncias oficiais do Google Maps + geometrias rodoviárias OSRM.
+> **Nota sobre o Google Maps Timeline na Web:** Ao inspecionar a conta logada no navegador, o Google Maps exibiu a mensagem *"A Linha do Tempo não está mais disponível em navegadores da Web"*. Para contornar essa limitação, os agentes triangularam **4 fontes complementares**: (1) print do roteiro planejado (`Planejamento.docx` + `Roteiro.xlsx`), (2) *Planos de viagem* / *Quero visitar* e geocodificação no Google Maps, (3) coordenadas GPS originais e horários das fotos (extraídos durante o processamento antes da limpeza binária) e (4) distâncias oficiais do Google Maps + geometrias rodoviárias OSRM.
 
 | Data | Trecho / Local | Planejado × Executado | Evidência no Acervo |
 | :--- | :--- | :--- | :--- |
 | **01/05/2026** | Brasília (DF) → Barreiras (BA) | BR-020 (`610 km` Google Maps · `609,3 km` OSRM · 8h18) | Rota validada (sem fotos no `.zip`) |
 | **02/05/2026** | Barreiras (BA) → Bom Jesus (PI) | BR-135 via Corrente (`467 km` · `467,9 km` OSRM · 6h49) | Rota validada (sem fotos no `.zip`) |
-| **03/05/2026** | Cânions do Viana & **Galinhada da Claudiana** | **Achado:** parada gastronômica na comunidade Conceição fora do piquenique previsto | `4 fotos (4 GPS)` + `1 vídeo` |
-| **04/05/2026** | Bom Jesus → **Poço Violeto** → Petrolina (PE) | **Achado:** desvio ao oásis em Alvorada do Gurguéia (`616 km` · `645,3 km` OSRM) | `3 fotos (3 GPS)` + `4 vídeos` |
+| **03/05/2026** | Cânions do Viana & **Galinhada da Claudiana** | **Achado:** parada gastronômica na comunidade Conceição fora do piquenique previsto | `4 fotos (4 GPS)` |
+| **04/05/2026** | Bom Jesus → **Poço Violeto** → Petrolina (PE) | **Achado:** desvio ao oásis em Alvorada do Gurguéia (`616 km` · `645,3 km` OSRM) | `3 fotos (3 GPS)` |
 | **05/05/2026** | Petrolina (PE) | Enoturismo e Rio São Francisco | Relato autoral (sem fotos no `.zip`) |
-| **06/05/2026** | Petrolina → SRN → Coronel José Dias | **Achado:** chegada antecipada com maratona cultural (Acesso João Pimenta, Museu do Homem Americano, Museu da Natureza e Cerâmica) | `134 fotos (132 GPS)` + `7 vídeos` |
-| **07/05/2026** | Circuito PARNA Serra da Capivara | **Achado:** jornada guiada com **Iderlan** (Pedra Furada, Caldeirão dos Rodrigues, Sítio João Pimenta e Baixão do Ouro) + destaque ao Museu Zabelê | `30 fotos (26 GPS)` + `5 vídeos` |
+| **06/05/2026** | Petrolina → SRN → Coronel José Dias | **Achado:** chegada antecipada com maratona cultural (Acesso João Pimenta, Museu do Homem Americano, Museu da Natureza e Cerâmica Capivara) | `125 fotos (123 GPS)` |
+| **07/05/2026** | Circuito PARNA Serra da Capivara | **Achado:** jornada guiada com **Iderlan** (Pedra Furada, Caldeirão dos Rodrigues, Sítio João Pimenta e Baixão do Ouro) + destaque ao Museu Zabelê | `29 fotos (26 GPS)` |
 | **08–09/05/2026** | São Raimundo Nonato → Barreiras (BA) | Retorno pela BR-020 (`520 km` · `537,3 km` OSRM · 9h36) | Rota validada (sem fotos no `.zip`) |
 | **10/05/2026** | Barreiras (BA) → Brasília (DF) | Encerramento pela BR-020 (`610 km` · `608,0 km` OSRM · 8h01) | Rota validada (sem fotos no `.zip`) |
 
@@ -62,14 +81,16 @@ O coração humano da viagem acontece em **07/05/2026**, na jornada guiada por *
 
 ## Arquitetura Multiagente
 
-| Papel | Responsabilidade Principal | Entregas Chave |
-| :--- | :--- | :--- |
-| **1. Agente Coordenador** | Orquestração paralela, contratos de dados, `.gitignore`, Git e deploy | Estrutura do repo, integração e publicação no GitHub Pages |
-| **2. Agente Navegador (Google Maps)** | Contorno ao Timeline web via *Planos de viagem*, geocodificação e rotas | 11 sítios validados e km/duração oficiais |
-| **3. Engenheiro de Mídia & Rotas** | Extração EXIF/GPS, correção de orientação, resize e OSRM | `scripts/process_photos.ps1`, `scripts/fetch_routes.ps1`, `data/expedicao.*`, `data/routes.*` |
-| **4. Curador Editorial** | Redação dos 9 capítulos, comparativo e reportagem sobre Iderlan & Museu Zabelê | `data/narrative.js` |
-| **5. Cartógrafo Front-End** | Mapa interativo, Tour Guiado, galeria filtrável e Lightbox responsivo | `index.html` |
-| **6. Auditor QA & LGPD** | Integridade referencial, correções de script, checagem PII e teste visual real | Auditoria aprovada sem erros e sem dados pessoais expostos |
+| Papel | Perfil | Responsabilidade Principal | Entregas Chave |
+| :--- | :--- | :--- | :--- |
+| **1. Coordenador** | `coordinator` | Orquestração paralela, contratos de dados, `.gitignore`, cache-busting e deploy | Estrutura do repo, integração e publicação no GitHub Pages |
+| **2. Navegador (Google Maps)** | `browser-maps` | Contorno ao Timeline web via *Planos de viagem*, geocodificação e rotas | 11 sítios validados e km/duração oficiais |
+| **3. Engenheiro de Mídia & Rotas** | `media-routes` | Extração GPS/orientação, resize, strip EXIF binário, remoção de `device` e OSRM | `scripts/process_photos.ps1`, `scripts/fetch_routes.ps1`, `data/expedicao.*`, `data/routes.*` |
+| **4. Curador Editorial** | `editorial-curator` | Redação dos 9 capítulos, comparativo e reportagem sobre Iderlan & Museu Zabelê | `data/narrative.js` |
+| **5. Cartógrafo Front-End** | `frontend-cartographer` | Mapa interativo, Tour Guiado, galeria filtrável das 161 fotos e Lightbox | `index.html`, `app.js`, `styles.css` |
+| **6. Arquiteto de Infográfico** | `infographic-architect` | Página visual autônoma explicando pipeline, LGPD e prompt-modelo copiável | `infografico.html`, documentação técnica |
+| **7. Moderador Visual & Adequação** | `visual-moderator` (×3) | Inspeção visual paralela das 171 fotos originais (adequação etária, nitidez, rotação, LGPD) | 10 removidas, 12 rotacionadas → 161 aprovadas |
+| **8. Auditor QA & LGPD** | `qa-auditor` | Integridade referencial, checagem de 0 tags EXIF binárias, PII e teste visual real | Auditoria aprovada sem erros e sem dados pessoais expostos |
 
 ---
 
@@ -78,22 +99,25 @@ O coração humano da viagem acontece em **07/05/2026**, na jornada guiada por *
 ```text
 expedicao-serra-da-capivara-2026/
 ├── index.html                  # História interativa (mapa Leaflet, Tour Guiado, galeria e Lightbox)
+├── app.js                      # Lógica interativa do mapa, filtros, Tour Guiado e Lightbox
+├── styles.css                  # Estilos responsivos da história interativa
 ├── infografico.html            # Infográfico multiagente 100% autônomo + prompt-modelo copiável
 ├── README.md                   # Documentação pública do projeto
 ├── AGENTS.md                   # Guia operacional para agentes de IA
-├── .gitignore                  # Ignora *.zip, *.mp4 e arquivos temporários
+├── .gitignore                  # Ignora arquivos .zip brutos e temporários
 ├── assets/
 │   └── photos/
-│       ├── web/                # 171 fotos otimizadas (até 1280 px, q=78, 27,56 MB)
-│       └── thumb/              # 171 miniaturas (até 420 px, q=72, 2,96 MB)
+│       ├── web/                # 161 fotos otimizadas (até 1280 px, q=78, 26,40 MiB, 0 EXIF)
+│       └── thumb/              # 161 miniaturas (até 420 px, q=72, 2,83 MiB, 0 EXIF)
 ├── data/
-│   ├── expedicao.json          # Base estruturada (meta, stats, byDate, 11 sites, 171 fotos, 17 vídeos)
+│   ├── expedicao.json          # Base estruturada (meta, stats, byDate, 11 sites, 161 fotos)
 │   ├── expedicao.js            # Wrapper window.EXPEDICAO_DATA (suporte a file://)
 │   ├── routes.json             # 8 trechos rodoviários (Google Maps + OSRM simplificado)
 │   ├── routes.js               # Wrapper window.EXPEDICAO_ROUTES (suporte a file://)
-│   └── narrative.js            # Narrativa editorial em 9 capítulos + destaques
+│   ├── narrative.json          # Narrativa editorial estruturada
+│   └── narrative.js            # Wrapper window.EXPEDICAO_NARRATIVE (9 capítulos + destaques)
 └── scripts/
-    ├── process_photos.ps1      # Extrai EXIF/GPS, corrige orientação, gera web/thumb e JSON/JS
+    ├── process_photos.ps1      # Extrai GPS/orientação, aplica rotações, remove EXIF e gera web/thumb
     └── fetch_routes.ps1        # Consulta API OSRM e gera data/routes.json e routes.js
 ```
 
@@ -101,7 +125,7 @@ expedicao-serra-da-capivara-2026/
 
 ## Como Regenerar Fotos e Rotas
 
-### 1. Reprocessar fotos, metadados EXIF e catálogo de vídeos
+### 1. Reprocessar fotos e metadados
 
 Requer Windows PowerShell (usa apenas `System.IO.Compression` e `System.Drawing`, sem bibliotecas externas):
 
@@ -110,7 +134,7 @@ powershell -ExecutionPolicy Bypass -File ".\scripts\process_photos.ps1" `
   -ZipPath "C:\caminho\para\Photos-1-001.zip"
 ```
 
-Opções úteis: `-WebMaxDim 1280`, `-WebQuality 78`, `-ThumbMaxDim 420`, `-ThumbQuality 72` e `-SkipExisting`.
+Opções úteis: `-WebMaxDim 1280`, `-WebQuality 78`, `-ThumbMaxDim 420`, `-ThumbQuality 72` e `-SkipExisting`. O script grava os JPEGs finais sem metadados EXIF binários e sem o campo `device`.
 
 ### 2. Atualizar geometrias rodoviárias (OSRM)
 
@@ -124,10 +148,17 @@ Os arquivos `data/routes.json` e `data/routes.js` são gravados em **UTF-8 sem B
 
 ---
 
-## Privacidade e LGPD
+## Privacidade e LGPD (Lei nº 13.709/2018)
 
-Em conformidade com a **Lei Geral de Proteção de Dados (Lei nº 13.709/2018)**:
+Em conformidade com a **Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)**:
 
-- **Zero exposição de dados pessoais privados:** números de telefone pessoal (incluindo o do guia local Iderlan) e endereços de e-mail pessoais foram **intencionalmente omitidos** de todo o código, dos JSON/JS, do HTML e da documentação.
-- **Infográfico sem rastreamento:** `infografico.html` não utiliza CDNs externas, cookies, armazenamento local ou scripts de analytics.
-- **Transparência sobre dados:** registros de viagem sem foto no `.zip` estão claramente sinalizados como deslocamentos reconstruídos por planejamento e rotas oficiais.
+- **Minimização de dados pessoais (sem PII):** números de telefone pessoal (incluindo o do guia local Iderlan), endereços de e-mail pessoais, documentos e placas identificáveis de terceiros foram **intencionalmente omitidos** de todo o código, dos JSON/JS, do HTML e da documentação.
+- **Remoção do campo `device`:** nenhum dado de modelo de câmera ou fabricante é exposto em `data/expedicao.json` ou `data/expedicao.js`.
+- **Strip de EXIF binário (0 tags sensíveis):** todos os **322 JPEGs publicados** (`161 web + 161 thumb`) passam por regravação limpa, removendo GPS, modelo de câmera, data e autor embutidos nos arquivos de imagem.
+- **Moderação visual de terceiros e adequação etária:** uma fotografia com rostos identificáveis de terceiros e cinco cenas rupestres inadequadas para menores foram excluídas antes da publicação.
+- **Zero cookies e zero analytics:** o site não define cookies, não utiliza `localStorage` para rastreamento e não incorpora scripts de analytics ou publicidade.
+- **Transparência sobre provedores externos:**
+  - `index.html` carrega recursos externos opcionais de renderização cartográfica e tipografia: **Leaflet** (`unpkg.com`), **Google Fonts** (`fonts.googleapis.com` / `fonts.gstatic.com`) e camadas de mapa (**ArcGIS World Imagery**, **OpenTopoMap** e **OpenStreetMap**), além de links de saída para o Google Maps e o GitHub quando clicados pelo visitante.
+  - `infografico.html` é **100% autônomo**: não carrega nenhuma CDN externa, fonte remota, script externo, cookie ou rastreador, funcionando integralmente tanto em `https://` quanto em `file://`.
+- **Transparência metodológica:** registros de viagem sem foto no `.zip` estão sinalizados como deslocamentos reconstruídos a partir de planejamento, relato autoral e rotas oficiais; as 5 fotos sem GPS original estão marcadas como sítio inferido por proximidade temporal.
+- **Controlador e Canal do Titular (Art. 18 da LGPD):** **Welles Matias de Abreu**. Solicitações de confirmação, acesso, correção ou remoção de conteúdo podem ser encaminhadas diretamente via *Issues* no repositório oficial: [https://github.com/welles-abreu/expedicao-serra-da-capivara-2026](https://github.com/welles-abreu/expedicao-serra-da-capivara-2026).

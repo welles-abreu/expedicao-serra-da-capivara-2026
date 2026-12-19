@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Expedição Serra da Capivara 2026 — Mapa Georreferenciado &amp; Relato Editorial</title>
-  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 171 fotos, 11 sítios, 4 estados, 3.128 km de rotas e a história de Iderlan e do Museu Zabelê." />
+  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 161 fotos, 11 sítios, 4 estados, 3.128 km de rotas e a história de Iderlan e do Museu Zabelê." />
   <meta name="theme-color" content="#1c1614" />
 
   <!-- Tipografia editorial opcional (fallback elegante em CSS) -->
@@ -15,7 +15,7 @@
   <!-- Leaflet 1.9.4 (com fallback offline SVG em app.js) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261219b" />
 </head>
 <body>
   <a class="skip-link" href="#mapa-historia">Pular para o mapa interativo</a>
@@ -48,7 +48,7 @@
         <a href="#mapa-historia" class="nav-link">Mapa &amp; História</a>
         <a href="#iderlan-zabele" class="nav-link">Iderlan &amp; Zabelê</a>
         <a href="#comparativo" class="nav-link">Planejado × Executado</a>
-        <a href="#galeria" class="nav-link" id="navGalleryLink">Galeria (171)</a>
+        <a href="#galeria" class="nav-link" id="navGalleryLink">Galeria (161)</a>
         <a href="infografico.html" class="nav-link nav-link-highlight">Infográfico Agêntico</a>
         <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer" class="nav-link nav-link-ghost">GitHub ↗</a>
       </nav>
@@ -112,9 +112,9 @@
             <div class="kpi-sub">O &ldquo;S&rdquo; pelo Cerrado e Caatinga</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-value" id="kpiPhotos">171 Fotos</div>
+            <div class="kpi-value" id="kpiPhotos">161 Fotos</div>
             <div class="kpi-label">Acervo curado</div>
-            <div class="kpi-sub" id="kpiPhotosSub">165 com GPS EXIF</div>
+            <div class="kpi-sub" id="kpiPhotosSub">156 com GPS EXIF · 5 inferidas</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-value" id="kpiSites">11 Sítios</div>
@@ -123,8 +123,8 @@
           </div>
           <div class="kpi-card">
             <div class="kpi-value" id="kpiDays">10 Dias</div>
-            <div class="kpi-label">01 a 10 de maio</div>
-            <div class="kpi-sub" id="kpiVideosSub">17 vídeos catalogados</div>
+            <div class="kpi-label">01 a 10 de maio de 2026</div>
+            <div class="kpi-sub">3.607,1 km com loops OSRM</div>
           </div>
         </div>
       </div>
@@ -179,7 +179,7 @@
             <div class="map-toolbar">
               <div class="map-filter-group" role="group" aria-label="Camadas de dados do mapa">
                 <button type="button" class="map-chip active" id="toggleGpsBtn" aria-pressed="true">
-                  <span aria-hidden="true">●</span> Fotos GPS (<span id="toggleGpsCount">165</span>)
+                  <span aria-hidden="true">●</span> Fotos GPS (<span id="toggleGpsCount">156</span>)
                 </button>
                 <button type="button" class="map-chip active" id="toggleSitesBtn" aria-pressed="true">
                   <span aria-hidden="true">◆</span> Sítios (<span id="toggleSitesCount">11</span>)
@@ -317,92 +317,53 @@
     </section>
 
     <!-- ==================================================================
-         6. SEÇÃO #galeria — FOTOS (171) & VÍDEOS (17)
+         6. SEÇÃO #galeria — FOTOS (161)
          ================================================================== -->
     <section class="section section-gallery" id="galeria" aria-labelledby="gallery-title">
       <div class="container">
         <header class="section-header">
           <div class="eyebrow eyebrow-light">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span>Acervo Digital Georreferenciado</span>
+            <span>Acervo Digital Georreferenciado · 29,24 MiB</span>
           </div>
-          <h2 class="section-title" id="gallery-title">Galeria de Fotos &amp; Catálogo de Vídeos</h2>
+          <h2 class="section-title" id="gallery-title">Galeria de Fotos</h2>
           <p class="section-desc">
-            Explore as fotografias otimizadas para a web com metadados EXIF, coordenadas e atalho direto para o mapa interativo, além do inventário completo dos vídeos em MP4.
+            Explore as 161 fotografias otimizadas para a web (156 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.
           </p>
         </header>
 
-        <div class="gallery-tabs" role="tablist" aria-label="Tipo de mídia">
-          <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="panelPhotos" id="tabPhotos">
-            Fotos (<span id="tabPhotosCount">171</span>)
-          </button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panelVideos" id="tabVideos">
-            Vídeos Catalogados (<span id="tabVideosCount">17</span>)
-          </button>
-        </div>
-
-        <!-- Aba Fotos -->
-        <div id="panelPhotos" role="tabpanel" aria-labelledby="tabPhotos">
-          <div class="gallery-toolbar">
-            <div class="filter-row">
-              <div class="day-chips" id="dayChips" role="group" aria-label="Filtrar por dia"></div>
-            </div>
-            <div class="filter-row">
-              <label for="siteFilterSelect" class="sr-only">Filtrar por sítio</label>
-              <select id="siteFilterSelect" class="filter-select">
-                <option value="all">Todos os sítios (11)</option>
-              </select>
-
-              <label for="gallerySearch" class="sr-only">Buscar fotos</label>
-              <input type="search" id="gallerySearch" class="filter-search" placeholder="Buscar por arquivo, sítio, cidade ou horário..." />
-
-              <label class="filter-check">
-                <input type="checkbox" id="gpsOnlyCheck" />
-                <span>Somente GPS original</span>
-              </label>
-            </div>
+        <div class="gallery-toolbar">
+          <div class="filter-row">
+            <div class="day-chips" id="dayChips" role="group" aria-label="Filtrar por dia"></div>
           </div>
+          <div class="filter-row">
+            <label for="siteFilterSelect" class="sr-only">Filtrar por sítio</label>
+            <select id="siteFilterSelect" class="filter-select">
+              <option value="all">Todos os sítios (11)</option>
+            </select>
 
-          <div class="gallery-status-bar">
-            <span id="galleryCountText">Exibindo 0 de 171 fotos</span>
-            <button type="button" class="gallery-clear-btn" id="clearFiltersBtn" hidden>Limpar filtros</button>
-          </div>
+            <label for="gallerySearch" class="sr-only">Buscar fotos</label>
+            <input type="search" id="gallerySearch" class="filter-search" placeholder="Buscar por arquivo, sítio, cidade ou horário..." />
 
-          <div class="photo-grid" id="photoGrid"></div>
-
-          <div class="gallery-empty" id="galleryEmpty" hidden>
-            <p><strong>Nenhuma foto encontrada</strong> com os filtros atuais. Tente limpar a busca ou escolher outro dia.</p>
-          </div>
-
-          <div class="gallery-pagination" id="galleryPagination"></div>
-        </div>
-
-        <!-- Aba Vídeos -->
-        <div id="panelVideos" role="tabpanel" aria-labelledby="tabVideos" hidden>
-          <div class="videos-note" role="note">
-            <strong>Por que os vídeos não estão incorporados diretamente aqui?</strong> Os 17 arquivos brutos em MP4 permanecem no acervo local em Google Drive para manter este site leve, rápido e acessível em qualquer conexão (todo o acervo fotográfico web soma cerca de <span id="assetsTotalMb">30,52</span> MB). Abaixo está o inventário completo com data, horário, sítio inferido e tamanho.
-          </div>
-
-          <div class="videos-summary-strip" id="videosSummary"></div>
-
-          <div class="table-card">
-            <div class="table-responsive">
-              <table class="compare-table video-table">
-                <thead>
-                  <tr>
-                    <th>#</th>
-                    <th>Arquivo</th>
-                    <th>Data / Hora</th>
-                    <th>Sítio Inferido</th>
-                    <th>Tamanho</th>
-                    <th>Mapa</th>
-                  </tr>
-                </thead>
-                <tbody id="videosTableBody"></tbody>
-              </table>
-            </div>
+            <label class="filter-check">
+              <input type="checkbox" id="gpsOnlyCheck" />
+              <span>Somente GPS original</span>
+            </label>
           </div>
         </div>
+
+        <div class="gallery-status-bar">
+          <span id="galleryCountText">Exibindo 0 de 161 fotos</span>
+          <button type="button" class="gallery-clear-btn" id="clearFiltersBtn" hidden>Limpar filtros</button>
+        </div>
+
+        <div class="photo-grid" id="photoGrid"></div>
+
+        <div class="gallery-empty" id="galleryEmpty" hidden>
+          <p><strong>Nenhuma foto encontrada</strong> com os filtros atuais. Tente limpar a busca ou escolher outro dia.</p>
+        </div>
+
+        <div class="gallery-pagination" id="galleryPagination"></div>
       </div>
     </section>
   </main>
@@ -429,7 +390,7 @@
             <li><a href="#mapa-historia">Mapa &amp; Tour Guiado</a></li>
             <li><a href="#iderlan-zabele">Iderlan &amp; Museu Zabelê</a></li>
             <li><a href="#comparativo">Planejado × Executado</a></li>
-            <li><a href="#galeria">Galeria (171 fotos) &amp; Vídeos (17)</a></li>
+            <li><a href="#galeria">Galeria (161 fotos)</a></li>
             <li><a href="infografico.html">Infográfico Agêntico →</a></li>
             <li><a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">Repositório no GitHub ↗</a></li>
           </ul>
@@ -438,7 +399,12 @@
         <div>
           <div class="lgpd-box">
             <strong>Aviso de Privacidade &amp; LGPD (Lei nº 13.709/2018)</strong>
-            <span id="footerPrivacy">Dados pessoais privados — como telefones e e-mails pessoais — foram intencionalmente omitidos desta publicação. As coordenadas exibidas referem-se exclusivamente a marcos turísticos, rodovias e pontos de registro fotográfico público.</span>
+            <div id="footerPrivacy">
+              <p>Zero cookies, zero armazenamento local ou de sessão no navegador e zero rastreadores ou ferramentas de análise de audiência. Dados pessoais privados — como telefones, e-mails pessoais e modelo do aparelho fotográfico — foram intencionalmente omitidos desta publicação.</p>
+              <p><strong>Recursos externos:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap e Google Fonts recebem apenas o endereço IP técnico necessário à entrega dos mapas e da tipografia.</p>
+              <p><strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 161 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.</p>
+              <p><strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://github.com/welles-abreu/expedicao-serra-da-capivara-2026" target="_blank" rel="noopener noreferrer">github.com/welles-abreu/expedicao-serra-da-capivara-2026</a>.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -480,9 +446,9 @@
 
   <!-- Scripts de dados e aplicação (ordem obrigatória) -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/expedicao.js"></script>
-  <script src="data/routes.js"></script>
-  <script src="data/narrative.js"></script>
-  <script src="app.js"></script>
+  <script src="data/expedicao.js?v=20261219b"></script>
+  <script src="data/routes.js?v=20261219b"></script>
+  <script src="data/narrative.js?v=20261219b"></script>
+  <script src="app.js?v=20261219b"></script>
 </body>
 </html>

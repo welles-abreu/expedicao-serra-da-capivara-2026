@@ -5,6 +5,7 @@
   [long]$WebQuality = 78,
   [int]$ThumbMaxDim = 420,
   [long]$ThumbQuality = 72,
+  [string[]]$ExcludeFiles = @(),
   [switch]$SkipExisting
 )
 
@@ -285,11 +286,20 @@ Write-Host "Abrindo arquivo ZIP: $ZipPath"
 $zip = [System.IO.Compression.ZipFile]::OpenRead($ZipPath)
 
 $rawPhotos = @()
-$videos = @()
 $errors = @()
 
+$excludeSet = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::OrdinalIgnoreCase)
+foreach ($ef in $ExcludeFiles) {
+  if (-not [string]::IsNullOrWhiteSpace($ef)) {
+    $null = $excludeSet.Add([System.IO.Path]::GetFileName($ef))
+  }
+}
+
 $entries = $zip.Entries | Sort-Object FullName
-$totalJpg = ($entries | Where-Object { $_.FullName.ToLower().EndsWith('.jpg') }).Count
+$totalJpg = ($entries | Where-Object {
+  $n = [System.IO.Path]::GetFileName($_.FullName)
+  (-not [string]::IsNullOrWhiteSpace($n)) -and $n.ToLower().EndsWith('.jpg') -and (-not $excludeSet.Contains($n))
+}).Count
 $processed = 0
 
 foreach ($entry in $entries) {
@@ -299,6 +309,10 @@ foreach ($entry in $entries) {
   $tsFromName = Parse-FileTimestamp $name
 
   if ($ext -eq '.jpg') {
+    if ($excludeSet.Contains($name)) {
+      Write-Host "Ignorando arquivo excluído na moderação: $name"
+      continue
+    }
     $processed++
     if ($processed % 25 -eq 0 -or $processed -eq $totalJpg) {
       Write-Host ("Processando foto {0}/{1}: {2}" -f $processed, $totalJpg, $name)
@@ -315,14 +329,11 @@ foreach ($entry in $entries) {
       $dtExif = ''
       $lat = $null; $lon = $null; $latRef = ''; $lonRef = ''
       $alt = $null; $altRef = 0
-      $make = ''; $model = ''
       $orientation = 1
 
       foreach ($p in $img.PropertyItems) {
         switch ($p.Id) {
           0x9003 { $dtExif = [System.Text.Encoding]::ASCII.GetString($p.Value).Trim([char]0).Trim() }
-          0x010F { $make = [System.Text.Encoding]::ASCII.GetString($p.Value).Trim([char]0).Trim() }
-          0x0110 { $model = [System.Text.Encoding]::ASCII.GetString($p.Value).Trim([char]0).Trim() }
           0x0112 { if ($p.Value.Length -ge 2) { $orientation = [int][BitConverter]::ToUInt16($p.Value, 0) } }
           1 { $latRef = [System.Text.Encoding]::ASCII.GetString($p.Value).Trim([char]0).Trim() }
           2 { $lat = Get-GpsCoord $p }
@@ -380,8 +391,6 @@ foreach ($entry in $entries) {
         $siteId = $nearest.id
       }
 
-      $device = (($make + ' ' + $model).Trim()) -replace '\s+', ' '
-
       $rawPhotos += [PSCustomObject]@{
         file = $name
         webSrc = "assets/photos/web/$name"
@@ -399,7 +408,6 @@ foreach ($entry in $entries) {
         lat = $lat
         lon = $lon
         altitudeM = $alt
-        device = $device
         siteId = $siteId
         webBytes = (Get-Item -LiteralPath $webPath).Length
         thumbBytes = (Get-Item -LiteralPath $thumbPath).Length
@@ -408,23 +416,6 @@ foreach ($entry in $entries) {
       $errors += "${name}: $($_.Exception.Message)"
       Write-Warning "Erro ao processar ${name}: $($_.Exception.Message)"
     }
-  } elseif ($ext -eq '.mp4') {
-    $dtIso = $null; $dateKey = $null; $timeLabel = $null; $sortTicks = 0L
-    if ($null -ne $tsFromName) {
-      $dtIso = $tsFromName.ToString('yyyy-MM-ddTHH:mm:ss')
-      $dateKey = $tsFromName.ToString('yyyy-MM-dd')
-      $timeLabel = $tsFromName.ToString('HH:mm:ss')
-      $sortTicks = $tsFromName.Ticks
-    }
-    $videos += [PSCustomObject]@{
-      file = $name
-      date = $dateKey
-      time = $timeLabel
-      timestamp = $dtIso
-      sortTicks = $sortTicks
-      sizeMb = [Math]::Round($entry.Length / 1MB, 2)
-      siteId = $null
-    }
   }
 }
 
@@ -432,7 +423,6 @@ $zip.Dispose()
 
 # Ordenar cronologicamente
 $rawPhotos = $rawPhotos | Sort-Object sortTicks, file
-$videos = $videos | Sort-Object sortTicks, file
 
 # Inferir sítio/coordenada para as fotos sem GPS original usando vizinho temporal mais próximo
 $gpsPhotos = $rawPhotos | Where-Object { $_.hasOriginalGps }
@@ -470,25 +460,6 @@ foreach ($p in $rawPhotos) {
   }
 }
 
-# Inferir sítio para os vídeos usando foto mais próxima no mesmo dia
-foreach ($v in $videos) {
-  $best = $null
-  $bestDiff = [long]::MaxValue
-  foreach ($p in $rawPhotos) {
-    if ($v.date -and $p.date -ne $v.date) { continue }
-    $diff = [Math]::Abs($p.sortTicks - $v.sortTicks)
-    if ($diff -lt $bestDiff) {
-      $bestDiff = $diff
-      $best = $p
-    }
-  }
-  if ($null -ne $best) {
-    $v.siteId = $best.siteId
-  } else {
-    $v.siteId = 'poco-violeto'
-  }
-}
-
 # Limpar objetos finais e enriquecer com siteName/chapterId
 $photosOut = @()
 $idx = 1
@@ -511,7 +482,6 @@ foreach ($p in $rawPhotos) {
     lat = $p.lat
     lon = $p.lon
     altitudeM = $p.altitudeM
-    device = $p.device
     siteId = $p.siteId
     siteName = $sObj.name
     chapterId = $sObj.chapterId
@@ -519,33 +489,11 @@ foreach ($p in $rawPhotos) {
   $idx++
 }
 
-$videosOut = @()
-$vidx = 1
-foreach ($v in $videos) {
-  $sObj = $siteMap[$v.siteId]
-  $videosOut += [PSCustomObject]@{
-    id = ('video-{0:D2}' -f $vidx)
-    file = $v.file
-    date = $v.date
-    dateLabel = if ($v.date -match '^(\d{4})-(\d{2})-(\d{2})$') { "$($matches[3])/$($matches[2])/$($matches[1])" } else { $v.date }
-    time = $v.time
-    timestamp = $v.timestamp
-    sizeMb = $v.sizeMb
-    siteId = $v.siteId
-    siteName = $sObj.name
-    chapterId = $sObj.chapterId
-    lat = $sObj.lat
-    lon = $sObj.lon
-  }
-  $vidx++
-}
-
 # Estatísticas por sítio
 $sitesOut = @()
 foreach ($s in $sites) {
   $pc = @($photosOut | Where-Object { $_.siteId -eq $s.id }).Count
   $gc = @($photosOut | Where-Object { $_.siteId -eq $s.id -and $_.hasOriginalGps }).Count
-  $vc = @($videosOut | Where-Object { $_.siteId -eq $s.id }).Count
   $cover = ($photosOut | Where-Object { $_.siteId -eq $s.id -and $_.orientation -eq 'landscape' } | Select-Object -First 1)
   if ($null -eq $cover) {
     $cover = ($photosOut | Where-Object { $_.siteId -eq $s.id } | Select-Object -First 1)
@@ -558,7 +506,6 @@ foreach ($s in $sites) {
   foreach ($k in $s.Keys) { $sCopy[$k] = $s[$k] }
   $sCopy['photoCount'] = $pc
   $sCopy['gpsPhotoCount'] = $gc
-  $sCopy['videoCount'] = $vc
   $sCopy['firstTime'] = $firstTime
   $sCopy['lastTime'] = $lastTime
   $sCopy['coverThumb'] = if ($cover) { $cover.thumbSrc } else { '' }
@@ -573,7 +520,6 @@ $inferredCount = @($photosOut | Where-Object { -not $_.hasOriginalGps }).Count
 
 $byDate = @()
 foreach ($dg in ($photosOut | Group-Object date | Sort-Object Name)) {
-  $vCount = @($videosOut | Where-Object { $_.date -eq $dg.Name }).Count
   $gCount = @($dg.Group | Where-Object { $_.hasOriginalGps }).Count
   $label = if ($dg.Name -match '^(\d{4})-(\d{2})-(\d{2})$') { "$($matches[3])/$($matches[2])/$($matches[1])" } else { $dg.Name }
   $byDate += [ordered]@{
@@ -581,7 +527,6 @@ foreach ($dg in ($photosOut | Group-Object date | Sort-Object Name)) {
     dateLabel = $label
     photoCount = $dg.Count
     gpsPhotoCount = $gCount
-    videoCount = $vCount
   }
 }
 
@@ -591,14 +536,13 @@ $payload = [ordered]@{
     subtitle = 'Brasília → Piauí → Pernambuco → Piauí → Brasília'
     period = '1 a 10 de maio de 2026'
     generatedAt = (Get-Date).ToString('yyyy-MM-ddTHH:mm:ssK')
-    source = 'EXIF GPS das fotos + Google Maps (Planos de viagem, geocodificação e rotas)'
-    privacyNote = 'Dados pessoais privados (como telefone pessoal) foram omitidos em conformidade com a LGPD (Lei nº 13.709/2018).'
+    source = 'Coordenadas geográficas das fotos + Google Maps (Planos de viagem, geocodificação e rotas)'
+    privacyNote = 'Em conformidade com a LGPD (Lei nº 13.709/2018), telefones, e-mails pessoais e modelo de aparelho foram omitidos; os arquivos JPG publicados não carregam metadados EXIF binários; todas as imagens passaram por revisão visual de privacidade e adequação etária.'
   }
   stats = [ordered]@{
     totalPhotos = $photosOut.Count
     photosWithOriginalGps = $gpsCount
     photosWithInferredSite = $inferredCount
-    totalVideos = $videosOut.Count
     totalSites = $sitesOut.Count
     totalDays = 10
     totalStates = 4
@@ -613,7 +557,6 @@ $payload = [ordered]@{
   byDate = $byDate
   sites = $sitesOut
   photos = $photosOut
-  videos = $videosOut
 }
 
 $json = $payload | ConvertTo-Json -Depth 8
@@ -625,7 +568,6 @@ $jsPath = Join-Path $dataDir 'expedicao.js'
 
 Write-Host '=== RESUMO DO PROCESSAMENTO ==='
 Write-Host ("Fotos processadas: {0} ({1} com GPS original, {2} com sítio inferido)" -f $photosOut.Count, $gpsCount, $inferredCount)
-Write-Host ("Vídeos catalogados: {0}" -f $videosOut.Count)
 Write-Host ("Tamanho assets web: {0} MB | thumb: {1} MB | total: {2} MB" -f [Math]::Round($totalWebBytes / 1MB, 2), [Math]::Round($totalThumbBytes / 1MB, 2), [Math]::Round(($totalWebBytes + $totalThumbBytes) / 1MB, 2))
 Write-Host ("Erros: {0}" -f $errors.Count)
 if ($errors.Count -gt 0) {

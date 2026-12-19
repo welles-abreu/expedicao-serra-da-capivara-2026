@@ -1,83 +1,86 @@
 # AGENTS.md — Guia de Operação Multiagente
 
-Este arquivo define a arquitetura de agentes, os contratos de dados, as regras obrigatórias e os comandos de verificação para evoluir, auditar ou republicar o repositório **Expedição Serra da Capivara 2026**.
+Este arquivo consolida o guia operacional definitivo para agentes de IA que precisem manter, auditar, expandir ou republicar o repositório **Expedição Serra da Capivara 2026**.
 
 ---
 
-## 1. Contexto e Escopo
+## 1. Contexto e Escopo do Projeto
 
-- **Projeto:** História digital interativa da viagem **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada de **1 a 10 de maio de 2026**.
-- **Objetivo:** Unir evidências georreferenciadas (EXIF/GPS + Google Maps + OSRM) e relato autoral em uma experiência web pública, leve, responsiva e em conformidade com a LGPD.
+- **Projeto:** História digital interativa **exclusivamente fotográfica** da viagem rodoviária **Brasília (DF) → Piauí → Pernambuco → Piauí → Brasília (DF)** realizada de **1 a 10 de maio de 2026** (`10 dias`, `4 estados`: `DF · BA · PI · PE`).
+- **Acervo Oficial Publicado:**
+  - **161 fotografias** (`156` com GPS original, `5` com sítio inferido por proximidade temporal) em duas resoluções (`web/` e `thumb/`, totalizando **322 JPEGs** e **29,24 MiB** — `~186 KB/foto` em média).
+  - **Origem da curadoria:** a partir de **171 fotos originais** no `.zip`, a revisão visual removeu **10 imagens** (5 cenas rupestres sexuais explícitas/sugestivas inadequadas para menores, 4 fotos tremidas/escuras/inutilizáveis e 1 foto com rostos identificáveis de terceiros) e rotacionou **12 vitrines horizontais** de museu em 90°.
+  - **Distribuição por data:** `03/05`: **4** (4 GPS) · `04/05`: **3** (3 GPS) · `06/05`: **125** (123 GPS) · `07/05`: **29** (26 GPS).
+  - **Geografia e rotas:** **11 sítios** geocodificados · **3.128 km** nos trechos principais do Google Maps (**3.607,1 km** com loops locais via OSRM, 8 rotas, 1.396 pontos simplificados).
+  - **Privacidade binária:** **0 tags EXIF sensíveis** nos 322 JPEGs publicados (sem GPS, modelo de câmera, data ou autor embutidos nos binários) e **sem campo `device`** nos JSON/JS.
 - **URLs Públicas:**
-  - Painel Interativo: `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/`
+  - História Interativa: `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/`
   - Infográfico Agêntico: `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html`
   - Repositório GitHub: `https://github.com/welles-abreu/expedicao-serra-da-capivara-2026`
+- **Controlador / Canal do Titular (Art. 18 da LGPD):** Welles Matias de Abreu (`https://github.com/welles-abreu/expedicao-serra-da-capivara-2026`).
 
 ---
 
-## 2. Arquitetura Multiagente (Papéis e Responsabilidades)
+## 2. Arquitetura Multiagente Completa (8 Papéis)
 
-| Papel | ID / Perfil | Responsabilidades |
+| Papel | ID / Perfil | Responsabilidades Principais |
 | :--- | :--- | :--- |
-| **1. Coordenador** | `coordinator` | Planeja pipeline, mantém contratos de dados, orquestra subagentes em paralelo, gerencia `.gitignore`, commits e publicação via `gh` / GitHub Pages. |
-| **2. Navegador (Google Maps)** | `browser-maps` | Opera o Google Maps autenticado, contorna a ausência da Linha do Tempo web via *Planos de viagem* e *Quero visitar*, geocodifica os 11 sítios e valida km/duração oficiais. |
-| **3. Engenheiro de Mídia & Rotas** | `media-routes` | Mantém `scripts/process_photos.ps1` e `scripts/fetch_routes.ps1`; extrai EXIF/GPS, aplica rotação `RotateFlip`, gera `web/` e `thumb/`, cataloga vídeos sem subir `.mp4` e busca polilinhas OSRM. |
-| **4. Curador Editorial** | `editorial-curator` | Redige e revisa `data/narrative.js` (9 capítulos, comparativo Planejado × Executado e reportagem sobre Iderlan & Museu Zabelê) com rigor factual e sem PII. |
-| **5. Cartógrafo Front-End** | `frontend-cartographer` | Mantém `index.html` (mapa Leaflet, Tour Guiado, galeria filtrável, Lightbox e layout responsivo) consumindo `window.EXPEDICAO_DATA`, `window.EXPEDICAO_ROUTES` e a narrativa. |
-| **6. Auditor QA & LGPD** | `qa-auditor` | Audita integridade referencial entre JSON/JS e HTML, detecta bugs em scripts (ex.: `OrderedDictionary.Count`), verifica ausência de telefones/e-mails privados, valida autonomia de `infografico.html` e faz inspeção visual pós-deploy. |
+| **1. Coordenador** | `coordinator` | Planeja pipeline, define contratos JSON/JS, orquestra subagentes em paralelo, gerencia `.gitignore`, aplica cache-busting `?v=`, executa commits e publica via `gh` / GitHub Pages. |
+| **2. Navegador Google Maps** | `browser-maps` | Opera o Google Maps autenticado, contorna a indisponibilidade da Linha do Tempo web via *Planos de viagem* e *Quero visitar*, geocodifica os 11 sítios e valida km/duração oficiais (`3.128 km`). |
+| **3. Engenheiro de Mídia & Rotas** | `media-routes` | Mantém `scripts/process_photos.ps1` e `scripts/fetch_routes.ps1`; extrai GPS/orientação das fotos originais, aplica rotação EXIF antes do resize, aplica rotações manuais, regrava JPEGs sem EXIF binário, remove `device`, gera `web/`/`thumb/` e consulta polilinhas OSRM. |
+| **4. Curador Editorial** | `editorial-curator` | Redige e revisa `data/narrative.json` e `data/narrative.js` (9 capítulos, comparativo Planejado × Executado e destaque humano para Iderlan & Museu Zabelê) com rigor factual e sem PII. |
+| **5. Cartógrafo Front-End** | `frontend-cartographer` | Mantém `index.html`, `app.js` e `styles.css` (mapa Leaflet, fallback SVG offline, Tour Guiado, galeria filtrável das 161 fotos, Lightbox e layout responsivo) consumindo `window.EXPEDICAO_DATA`, `window.EXPEDICAO_ROUTES` e `window.EXPEDICAO_NARRATIVE`. |
+| **6. Arquiteto de Infográfico** | `infographic-architect` | Mantém `infografico.html` **100% autônomo** (zero CDN externa, CSS/SVG/JS inline, compatível com `file://`), além de alinhar `README.md` e `AGENTS.md` com métricas exatas e prompt-modelo copiável/baixável. |
+| **7. Moderador Visual & Adequação Etária** | `visual-moderator` (×3 em paralelo) | Inspeciona visualmente **todas** as imagens (lotes paralelos) verificando adequação para menores, nitidez/exposição, orientação correta (vitrines/quadros) e ausência de rostos identificáveis de terceiros ou dados sensíveis antes da publicação. |
+| **8. Auditor QA & LGPD** | `qa-auditor` | Audita integridade referencial entre JSON/JS/HTML, valida ausência de tags EXIF binárias nos JPEGs, confirma zero telefones/e-mails/`device`, testa autonomia de `infografico.html`, verifica UTF-8 sem BOM e executa inspeção visual pós-deploy. |
 
 ---
 
-## 3. Fluxo e Contratos de Dados
+## 3. Contratos de Dados (`data/`)
 
-```text
-Photos-1-001.zip (local, ignorado no Git)
-  └── scripts/process_photos.ps1
-        ├── assets/photos/web/*.jpg    (até 1280 px, qualidade 78, ~27,56 MB)
-        ├── assets/photos/thumb/*.jpg  (até 420 px, qualidade 72, ~2,96 MB)
-        ├── data/expedicao.json        (meta, stats, byDate, sites, photos, videos)
-        └── data/expedicao.js          (window.EXPEDICAO_DATA = ...)
+Todos os conjuntos de dados consumidos pelo front-end seguem o padrão par **`.json` + wrapper `.js`** (`window.*`), garantindo compatibilidade tanto em `https://` (GitHub Pages) quanto em abertura local via `file://` (sem erros de CORS/`fetch()`).
 
-Waypoints validados no Google Maps
-  └── scripts/fetch_routes.ps1 (API OSRM)
-        ├── data/routes.json           (meta, cities, legs[8], coords simplificadas)
-        └── data/routes.js             (window.EXPEDICAO_ROUTES = ...)
+### 3.1. `data/expedicao.js` (`window.EXPEDICAO_DATA`) / `data/expedicao.json`
+- `meta`: título, subtítulo, período, `generatedAt`, fonte e `privacyNote` LGPD.
+- `stats`: `totalPhotos` (`161`), `photosWithOriginalGps` (`156`), `photosWithInferredSite` (`5`), `totalSites` (`11`), `totalDays` (`10`), `totalStates` (`4`), `statesList`, `roadDistanceKmMain` (`3128`), `estimatedTotalKm` (`3607.1`), `webAssetsMb` (`26.4`), `thumbAssetsMb` (`2.83`), `totalAssetsMb` (`29.24`), `removedAfterModeration` (`10`), `rotatedAfterModeration` (`12`), `errorsCount` (`0`).
+- `byDate`: array com `{ date, dateLabel, photoCount, gpsPhotoCount }` para `03/05`, `04/05`, `06/05` e `07/05`.
+- `sites`: 11 objetos contendo `id`, `name`, `shortName`, `city`, `state`, `date`, `dateLabel`, `chapterId`, `lat`, `lon`, `color`, `category`, `description`, `photoCount`, `gpsPhotoCount`, `firstTime`, `lastTime`, `coverThumb`, `coverWeb`.
+- `photos`: 161 objetos com `id`, `file`, `webSrc`, `thumbSrc`, `date`, `dateLabel`, `time`, `timestamp`, `width`, `height`, `orientation`, `hasOriginalGps`, `gpsInferred`, `lat`, `lon`, `altitudeM`, `siteId`, `siteName`, `chapterId`. **Proibido** incluir o campo `device` ou qualquer identificador de aparelho.
 
-Relato autoral + evidências reconciliadas
-  └── curadoria editorial
-        └── data/narrative.js          (capítulos, comparativo e destaques humanos)
+### 3.2. `data/routes.js` (`window.EXPEDICAO_ROUTES`) / `data/routes.json`
+- `meta`: totais oficiais Google Maps (`3.128 km`) e OSRM com loops (`3.607,1 km`), fonte e contagem de trechos/pontos.
+- `cities`: municípios-chave georreferenciados.
+- `legs`: 8 trechos rodoviários com ID, nome, data, rodovia/via, `googleMapsKm`, `osrmKm` e coordenadas simplificadas (`1.396 pts` no total).
 
-Consumidores finais
-  ├── index.html       (usa assets/photos/* + data/expedicao.js + data/routes.js + data/narrative.js)
-  └── infografico.html (100% autônomo; zero CDN externa; prompt-modelo inline)
-```
-
-### Compatibilidade `https://` e `file://`
-
-- Todos os datasets em `data/` destinados ao front-end devem possuir wrapper `.js` atribuindo a variável global (`window.EXPEDICAO_DATA`, `window.EXPEDICAO_ROUTES`), evitando falhas de CORS/`fetch()` ao abrir `index.html` diretamente pelo sistema de arquivos (`file://`).
-- `infografico.html` **não deve** depender de nenhum arquivo externo, fonte remota ou CDN.
+### 3.3. `data/narrative.js` (`window.EXPEDICAO_NARRATIVE`) / `data/narrative.json`
+- Capítulos editoriais (9 etapas cobrindo 1 a 10/05/2026), tabela comparativa *Planejado × Executado* e destaque especial para **Iderlan & Museu Zabelê**.
+- Referências a `photoId` / `siteId` devem existir em `data/expedicao.json` (zero links quebrados após remoções de moderação).
 
 ---
 
 ## 4. Regras Obrigatórias para Qualquer Agente
 
-1. **Codificação UTF-8 sem BOM:** Gravar sempre HTML, JS, JSON, PS1 e Markdown em UTF-8 sem BOM (`New-Object System.Text.UTF8Encoding($false)` no PowerShell).
-2. **Orientação EXIF antes do Resize:** Em `scripts/process_photos.ps1`, ler a tag EXIF `Orientation` (valores 1–8) e aplicar `RotateFlip` **antes** de redimensionar para `web/` ou `thumb/`. Nunca remover essa etapa.
-3. **Duas resoluções e vídeos fora do Git:** Manter `web/` (1280 px) e `thumb/` (420 px). Nunca commitar `.zip` ou `.mp4` (respeitar `.gitignore`). Vídeos entram apenas como metadados no JSON/JS.
-4. **Precisão no PowerShell:** Cuidado ao usar `.Count` em `OrderedDictionary` ou `Hashtable` e cuidado com aspas/arrays aninhados em `ConvertTo-Json`. Validar sempre o JSON gerado com `ConvertFrom-Json` e confirmar `errorsCount -eq 0`.
-5. **Alinhamento de Rotas (Google Maps × OSRM):** Ao alterar waypoints em `scripts/fetch_routes.ps1`, conferir se `osrmKm` permanece aderente à quilometragem oficial do Google Maps (ex.: `leg1_bsb_barreiras`: 609,3 km vs. 610 km; total principal: `3.128 km`).
-6. **Privacidade / LGPD (Lei nº 13.709/2018):** É **estritamente proibido** incluir números de telefone pessoal (como o do guia Iderlan), e-mails pessoais, documentos ou endereços residenciais privados em qualquer arquivo do repositório (código, dados, HTML ou docs).
-7. **Autonomia do Infográfico:** `infografico.html` deve permanecer **100% autônomo** — zero CDN externa, CSS/SVG/JS inline, com botões funcionais de copiar e baixar o prompt-modelo.
-8. **Transparência de Fontes:** Sempre distinguir claramente *GPS EXIF comprovado*, *sítio inferido por proximidade temporal* (6 fotos) e *deslocamentos reconstruídos sem foto no `.zip`*.
+1. **Escopo exclusivamente fotográfico:** Não adicionar, referenciar ou publicar arquivos de mídia fora do escopo de fotografias JPEG otimizadas (`web/` e `thumb/`). Manter `.zip` originais e temporários fora do Git (respeitar `.gitignore`).
+2. **Revisão visual obrigatória de imagens novas:** Qualquer imagem adicionada ao repositório deve passar previamente por inspeção visual do papel `visual-moderator` (adequação para menores, nitidez, orientação e privacidade de terceiros).
+3. **Rotação EXIF antes do resize:** Em `scripts/process_photos.ps1`, ler a tag EXIF `Orientation` (valores 1–8) e aplicar `RotateFlip` **antes** de redimensionar para `web/` (`1280 px`, q=78) ou `thumb/` (`420 px`, q=72), aplicando também eventuais rotações manuais de vitrines/quadros.
+4. **Strip EXIF binário obrigatório:** Todo JPEG salvo em `assets/photos/web/` e `assets/photos/thumb/` deve sair **sem** tags EXIF sensíveis (GPS, modelo de câmera, fabricante, data ou autor embutidos no binário).
+5. **Minimização LGPD (Lei nº 13.709/2018):** É **estritamente proibido** incluir números de telefone pessoal (como o do guia Iderlan), e-mails pessoais, campo `device`, documentos, placas identificáveis ou endereços residenciais privados em qualquer arquivo (código, dados, HTML ou documentação). Manter sempre a identificação do Controlador / Canal do Titular (Art. 18) nos rodapés e docs.
+6. **Autonomia total de `infografico.html`:** Proibido inserir `<link>`, `<script src>` ou qualquer URL de CDN externa em `infografico.html`. CSS, SVG e JS devem permanecer inline, com botões funcionais de copiar e baixar o prompt-modelo e compatibilidade com `file://`.
+7. **Codificação UTF-8:** Gravar HTML, CSS, JS, JSON e Markdown em **UTF-8 sem BOM** (`New-Object System.Text.UTF8Encoding($false)`). Scripts `.ps1` mantêm **UTF-8 com BOM** para correta interpretação de acentos no Windows PowerShell 5.1.
+8. **Cache-busting `?v=`:** Ao atualizar `data/*.js`, `app.js` ou `styles.css` em uma publicação, atualizar o parâmetro `?v=` nas referências carregadas por `index.html` para evitar cache obsoleto nos navegadores dos visitantes.
+9. **Alinhamento de rotas (Google Maps × OSRM):** Ao alterar waypoints em `scripts/fetch_routes.ps1`, conferir aderência à quilometragem oficial do Google Maps (`3.128 km` principais).
+10. **Transparência metodológica:** Distinguir sempre *GPS original comprovado* (`156`), *sítio inferido por proximidade temporal* (`5`) e *deslocamentos reconstruídos sem foto no `.zip`*.
+11. **Precisão no PowerShell:** Validar sempre os JSONs gerados com `ConvertFrom-Json` e confirmar `errorsCount -eq 0`. Evitar armadilhas com `.Count` em `OrderedDictionary` e aninhamento em `ConvertTo-Json`.
 
 ---
 
-## 5. Comandos de Atualização e Verificação
+## 5. Comandos de Atualização, Auditoria e Publicação
 
-### Regenerar mídia e metadados (PowerShell)
+### Regenerar fotos e metadados (PowerShell)
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File ".\scripts\process_photos.ps1" -ZipPath "C:\caminho\para\Photos-1-001.zip"
+powershell -ExecutionPolicy Bypass -File ".\scripts\process_photos.ps1" `
+  -ZipPath "C:\caminho\para\Photos-1-001.zip"
 ```
 
 ### Regenerar rotas OSRM (PowerShell)
@@ -86,37 +89,55 @@ powershell -ExecutionPolicy Bypass -File ".\scripts\process_photos.ps1" -ZipPath
 powershell -ExecutionPolicy Bypass -File ".\scripts\fetch_routes.ps1"
 ```
 
-### Auditoria rápida de integridade, contagem e UTF-8 sem BOM
+### Auditoria completa de integridade, UTF-8 sem BOM e contagem de arquivos
 
 ```powershell
 # 1. Validar JSONs e métricas principais
 $exp = Get-Content ".\data\expedicao.json" -Raw -Encoding UTF8 | ConvertFrom-Json
 $rt  = Get-Content ".\data\routes.json" -Raw -Encoding UTF8 | ConvertFrom-Json
-"Fotos: $($exp.stats.totalPhotos) | GPS: $($exp.stats.photosWithOriginalGps) | Inferidas: $($exp.stats.photosWithInferredSite) | Vídeos: $($exp.stats.totalVideos) | Erros: $($exp.stats.errorsCount)"
-"Assets MB: $($exp.stats.totalAssetsMb) | Sítios: $($exp.stats.totalSites) | Rotas: $($rt.legs.Count) | Main km: $($rt.meta.totalGoogleMapsMainKm) | OSRM km: $($rt.meta.totalWithLocalLoopsKm)"
+"Fotos: $($exp.stats.totalPhotos) | GPS: $($exp.stats.photosWithOriginalGps) | Inferidas: $($exp.stats.photosWithInferredSite) | Removidas: $($exp.stats.removedAfterModeration) | Rotacionadas: $($exp.stats.rotatedAfterModeration) | Erros: $($exp.stats.errorsCount)"
+"Assets MiB: $($exp.stats.totalAssetsMb) (web=$($exp.stats.webAssetsMb), thumb=$($exp.stats.thumbAssetsMb)) | Sítios: $($exp.stats.totalSites) | Rotas: $($rt.legs.Count) | Main km: $($rt.meta.totalGoogleMapsMainKm) | OSRM km: $($rt.meta.totalWithLocalLoopsKm)"
 
-# 2. Conferir quantidade de arquivos em web/ e thumb/
+# 2. Conferir contagem exata em web/ e thumb/ (esperado: 161 e 161)
 "web: $((Get-ChildItem '.\assets\photos\web' -File).Count) | thumb: $((Get-ChildItem '.\assets\photos\thumb' -File).Count)"
 
-# 3. Checar ausência de BOM UTF-8 nos arquivos principais
-@('infografico.html','README.md','AGENTS.md','data\expedicao.json','data\routes.json') | ForEach-Object {
+# 3. Verificar ausência de campo device em expedicao.json
+Select-String -Path '.\data\expedicao.json','.\data\expedicao.js' -Pattern '"device"'
+
+# 4. Checar ausência de BOM UTF-8 nos arquivos principais
+@('index.html','app.js','styles.css','infografico.html','README.md','AGENTS.md','data\expedicao.json','data\expedicao.js','data\routes.json','data\routes.js','data\narrative.js') | ForEach-Object {
   $b = [System.IO.File]::ReadAllBytes((Resolve-Path $_))
   $bom = ($b.Length -ge 3 -and $b[0] -eq 0xEF -and $b[1] -eq 0xBB -and $b[2] -eq 0xBF)
   "{0}: BOM={1}" -f $_, $bom
 }
 ```
 
-### Varredura LGPD (telefones, e-mails e CDNs externas no infográfico)
+### Varredura LGPD, tags EXIF binárias e autonomia do infográfico
 
 ```powershell
-$targets = @('index.html','infografico.html','README.md','AGENTS.md','data\expedicao.json','data\routes.json','data\narrative.js') | Where-Object { Test-Path $_ }
-# Padrões de telefone brasileiro (com DDD) e e-mail
+# 1. Padrões de telefone brasileiro (com DDD) e e-mail
+$targets = @('index.html','app.js','styles.css','infografico.html','README.md','AGENTS.md','data\expedicao.json','data\routes.json','data\narrative.js') | Where-Object { Test-Path $_ }
 Select-String -Path $targets -Pattern '(\(\d{2}\)\s*9?\d{4}-?\d{4}|\b\d{2}\s+9\d{4}-?\d{4}\b|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})' -AllMatches
-# Garantir zero links CDN externos em infografico.html
-Select-String -Path 'infografico.html' -Pattern 'https?://(cdn|unpkg|fonts\.google|cdnjs|jsdelivr)'
+
+# 2. Garantir zero links CDN / tags externas em infografico.html
+Select-String -Path 'infografico.html' -Pattern '(<link\b|<script\s+src=|https?://(cdn|unpkg|fonts\.google|cdnjs|jsdelivr))'
+
+# 3. Conferir zero tags EXIF binárias sensíveis nos 322 JPEGs (GPS, Make, Model, Artist, DateTimeOriginal)
+Add-Type -AssemblyName System.Drawing
+$sensitiveIds = @(0x010F,0x0110,0x013B,0x9003,0x9004,0x8825,0x0001,0x0002,0x0003,0x0004,0x0006)
+$hits = 0
+Get-ChildItem '.\assets\photos\web','.\assets\photos\thumb' -Filter '*.jpg' | ForEach-Object {
+  $img = [System.Drawing.Image]::FromFile($_.FullName)
+  try {
+    foreach ($p in $img.PropertyItems) {
+      if ($sensitiveIds -contains $p.Id) { $hits++; "$($_.Name): tag 0x$($p.Id.ToString('X4'))" }
+    }
+  } finally { $img.Dispose() }
+}
+"EXIF sensíveis encontrados: $hits"
 ```
 
-### Publicação no GitHub Pages (via `gh` / Git)
+### Publicação no GitHub Pages (via `git` / `gh`)
 
 ```powershell
 git status
@@ -126,6 +147,6 @@ git push origin main
 gh repo view welles-abreu/expedicao-serra-da-capivara-2026 --web
 ```
 
-Após o push, aguardar a build do GitHub Pages e validar visualmente no navegador:
-1. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/` (mapa, rotas, fotos orientadas corretamente, filtros, Tour Guiado e Lightbox).
-2. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html` (SVGs nítidos, layout mobile/desktop, botão *Copiar Prompt Modelo* e download `.md`).
+Após o push, aguardar o build do GitHub Pages e validar visualmente no navegador:
+1. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/` (mapa, 8 rotas, 161 fotos bem orientadas, filtros, Tour Guiado e Lightbox).
+2. `https://welles-abreu.github.io/expedicao-serra-da-capivara-2026/infografico.html` (SVGs nítidos, 8 papéis, layout mobile/desktop, botão *Copiar Prompt Modelo* e download `.md`).

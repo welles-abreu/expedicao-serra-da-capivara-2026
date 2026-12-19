@@ -102,9 +102,9 @@
       lblPlanned: 'Planejado',
       lblExecuted: 'Executado',
       lblEvidence: 'Evidência',
-      galleryEyebrow: 'Acervo Digital Georreferenciado · 25,45 MiB',
+      galleryEyebrow: 'Acervo Digital Georreferenciado · 25,72 MiB',
       galleryTitle: 'Galeria de Fotos',
-      gallerySubtitle: 'Explore as 143 fotografias otimizadas para a web (138 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.',
+      gallerySubtitle: 'Explore as 145 fotografias otimizadas para a web (138 com GPS original e 7 com sítio inferido/referência), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.',
       filterAllDays: 'Todos',
       filterSiteLabel: 'Filtrar por sítio',
       filterSiteAll: 'Todos os sítios',
@@ -131,7 +131,7 @@
       footerLgpdTitle: 'Aviso de Privacidade & LGPD (Lei nº 13.709/2018)',
       footerLgpdP1: 'Zero cookies, zero armazenamento local ou de sessão no navegador e zero rastreadores ou ferramentas de análise de audiência. Dados pessoais privados — como telefones, e-mails pessoais e modelo do aparelho fotográfico — foram intencionalmente omitidos desta publicação.',
       footerLgpdP2: '<strong>Recursos externos:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap e Google Fonts recebem apenas o endereço IP técnico necessário à entrega dos mapas e da tipografia.',
-      footerLgpdP3: '<strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 143 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.',
+      footerLgpdP3: '<strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 145 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.',
       footerLgpdCtrl: '<strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>.',
       footerCopy: '© 2026 Expedição Serra da Capivara · Acervo Fotográfico & Cartografia Digital',
       footerStack: 'Construído em HTML, CSS & JS puro · Leaflet 1.9.4',
@@ -218,9 +218,9 @@
       lblPlanned: 'Planned',
       lblExecuted: 'Executed',
       lblEvidence: 'Evidence',
-      galleryEyebrow: 'Georeferenced Digital Archive · 25.45 MiB',
+      galleryEyebrow: 'Georeferenced Digital Archive · 25.72 MiB',
       galleryTitle: 'Photo Gallery',
-      gallerySubtitle: 'Browse all 143 web-optimized photographs (138 with original EXIF GPS and 5 with inferred site), with coordinates and direct shortcuts to the interactive map. Privacy-reviewed and suitable for all ages — archaeological and funerary museum records appear strictly in scientific and educational context.',
+      gallerySubtitle: 'Browse all 145 web-optimized photographs (138 with original EXIF GPS and 7 with inferred/reference site), with coordinates and direct shortcuts to the interactive map. Privacy-reviewed and suitable for all ages — archaeological and funerary museum records appear strictly in scientific and educational context.',
       filterAllDays: 'All',
       filterSiteLabel: 'Filter by site',
       filterSiteAll: 'All sites',
@@ -247,7 +247,7 @@
       footerLgpdTitle: 'Privacy Notice & LGPD (Brazilian Law No. 13,709/2018)',
       footerLgpdP1: 'Zero cookies, zero browser local or session storage, and zero trackers or analytics tools. Private personal details — such as phone numbers, personal emails, and camera model — were intentionally omitted from this publication.',
       footerLgpdP2: '<strong>External resources:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap, and Google Fonts receive only the technical IP address needed to deliver maps and typography.',
-      footerLgpdP3: '<strong>Archive & suitability:</strong> published <code>.jpg</code> files contain no binary EXIF metadata. All 143 photos underwent visual privacy and all-ages review; archaeological and funerary museum pieces appear strictly in scientific and educational context.',
+      footerLgpdP3: '<strong>Archive & suitability:</strong> published <code>.jpg</code> files contain no binary EXIF metadata. All 145 photos underwent visual privacy and all-ages review; archaeological and funerary museum pieces appear strictly in scientific and educational context.',
       footerLgpdCtrl: '<strong>Controller / Data Subject Channel (LGPD Art. 18):</strong> Welles Matias de Abreu — <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>.',
       footerCopy: '© 2026 Serra da Capivara Expedition · Photo Archive & Digital Cartography',
       footerStack: 'Built in pure HTML, CSS & JS · Leaflet 1.9.4',
@@ -325,7 +325,8 @@
     'footerLgpdCtrl',
     'galleryEyebrow',
     'gallerySubtitle',
-    'kpiPhotosLabel'
+    'kpiPhotosLabel',
+    'filterSiteAll'
   ]);
 
   function ui(key, vars) {
@@ -473,7 +474,40 @@
     return Array.isArray(ATTRACTIONS.pt) ? ATTRACTIONS.pt : [];
   }
 
+  const LOCAL_VISUAL_TIP_OVERRIDES = {
+    pt: {
+      'hero-kpis': {
+        title: 'Indicadores da Expedição',
+        text: 'Resumo auditado: 3.128 km nos trechos principais do Google Maps (3.607,1 km com circuitos locais OSRM), 4 estados (DF · BA · PI · PE), 145 fotos (138 GPS original + 7 inferidas/referência), 12 sítios e 10 dias.'
+      },
+      'leaflet-map': {
+        title: 'Mapa Interativo (Leaflet)',
+        text: 'Alterne camadas (145 fotos, 12 sítios e 9 cidades), mude o mapa-base (Satélite, Relevo ou Ruas) e clique nos marcadores para ver detalhes e abrir no Google Maps.'
+      },
+      'photo-gallery': {
+        title: 'Galeria Filtrável (145 Fotos · 25,72 MiB)',
+        text: 'Filtre por data, sítio, texto ou somente GPS original. As miniaturas são carregadas sob demanda (thumb/) e abrem em Lightbox com atalho direto para o mapa.'
+      }
+    },
+    en: {
+      'hero-kpis': {
+        title: 'Expedition Metrics',
+        text: 'Audited summary: 3,128 km on main Google Maps legs (3,607.1 km with OSRM local loops), 4 states (DF · BA · PI · PE), 145 photos (138 original GPS + 7 inferred/reference), 12 sites, and 10 days.'
+      },
+      'leaflet-map': {
+        title: 'Interactive Map (Leaflet)',
+        text: 'Toggle layers (145 photos, 12 sites, and 9 cities), switch basemaps (Satellite, Topo, or Streets), and click any marker for context and a direct Google Maps link.'
+      },
+      'photo-gallery': {
+        title: 'Filterable Gallery (145 Photos · 25.72 MiB)',
+        text: 'Filter by date, site, keyword, or original GPS only. Thumbnails load lazily (thumb/) and open in a Lightbox with a direct shortcut back to the map.'
+      }
+    }
+  };
+
   function getVisualTip(key) {
+    const localLang = LOCAL_VISUAL_TIP_OVERRIDES[state.lang] || {};
+    if (localLang[key]) return localLang[key];
     const langTips = (I18N.visualTips && I18N.visualTips[state.lang]) || {};
     const ptTips = (I18N.visualTips && I18N.visualTips.pt) || {};
     return langTips[key] || ptTips[key] || null;
@@ -1898,7 +1932,7 @@
   }
 
   /* ========================================================================
-     8. Galeria (143 Fotos)
+     8. Galeria (145 Fotos)
      ======================================================================== */
   function renderGalleryControls() {
     setText('galleryEyebrow', ui('galleryEyebrow'));

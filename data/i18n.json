@@ -3,7 +3,7 @@
     "pt": {
       "hero-kpis": {
         "title": "Indicadores da Expedição",
-        "text": "Resumo auditado: 3.128 km nos trechos principais do Google Maps (3.607,1 km com circuitos locais OSRM), 4 estados (DF · BA · PI · PE), 143 fotos (138 GPS original + 5 inferidas), 11 sítios e 10 dias."
+        "text": "Resumo auditado: 3.128 km nos trechos principais do Google Maps (3.607,1 km com circuitos locais OSRM), 4 estados (DF · BA · PI · PE), 145 fotos (138 GPS original + 7 inferidas/referência), 12 sítios e 10 dias."
       },
       "hero-pedra": {
         "title": "Cartão-Postal da Viagem",
@@ -15,7 +15,7 @@
       },
       "leaflet-map": {
         "title": "Mapa Interativo da Rota",
-        "text": "Alterne camadas (143 fotos, 11 sítios e 9 cidades), mude o mapa-base (Satélite, Relevo ou Ruas) e clique nos marcadores para ver detalhes e abrir no Google Maps."
+        "text": "Alterne camadas (145 fotos, 12 sítios e 9 cidades), mude o mapa-base (Satélite, Relevo ou Ruas) e clique nos marcadores para ver detalhes e abrir no Google Maps."
       },
       "map-legend": {
         "title": "Legenda por Fase",
@@ -46,14 +46,14 @@
         "text": "Tabela comparativa completa dos 9 blocos do roteiro (01/05 a 10/05/2026), indicando o status (planejado, desvio, confirmado ou antecipado) e a fonte de evidência."
       },
       "photo-gallery": {
-        "title": "Galeria Filtrável (143 Fotos · 25,45 MiB)",
+        "title": "Galeria Filtrável (145 Fotos · 25,72 MiB)",
         "text": "Combine filtros de data, sítio, busca textual e opção 'Somente GPS original'. Todas as imagens estão sem metadados EXIF binários e otimizadas para carregamento rápido."
       }
     },
     "en": {
       "hero-kpis": {
         "title": "Expedition Metrics",
-        "text": "Audited summary: 3,128 km on main Google Maps legs (3,607.1 km with OSRM local loops), 4 states (DF · BA · PI · PE), 143 photos (138 original GPS + 5 inferred), 11 sites, and 10 days."
+        "text": "Audited summary: 3,128 km on main Google Maps legs (3,607.1 km with OSRM local loops), 4 states (DF · BA · PI · PE), 145 photos (138 original GPS + 7 inferred/reference), 12 sites, and 10 days."
       },
       "hero-pedra": {
         "title": "Signature Landmark",
@@ -65,7 +65,7 @@
       },
       "leaflet-map": {
         "title": "Interactive Route Map",
-        "text": "Toggle layers (143 photos, 11 sites, and 9 cities), switch basemaps (Satellite, Topo, or Streets), and click any marker for context and a direct Google Maps link."
+        "text": "Toggle layers (145 photos, 12 sites, and 9 cities), switch basemaps (Satellite, Topo, or Streets), and click any marker for context and a direct Google Maps link."
       },
       "map-legend": {
         "title": "Color Legend by Phase",
@@ -96,7 +96,7 @@
         "text": "Full comparison table covering the 9 itinerary blocks (May 1–10, 2026), showing status (planned, detour, confirmed, or moved forward) and evidence source."
       },
       "photo-gallery": {
-        "title": "Filterable Gallery (143 Photos · 25.45 MiB)",
+        "title": "Filterable Gallery (145 Photos · 25.72 MiB)",
         "text": "Combine date, site, text search, and 'Original GPS only' filters. Every published image has binary EXIF metadata stripped and is optimized for fast browsing."
       }
     }
@@ -124,7 +124,7 @@
       "kpiDistSub": "3.607,1 km com circuitos locais OSRM",
       "kpiStatesLabel": "estados/DF conectados",
       "kpiStatesSub": "DF · BA · PI · PE",
-      "kpiPhotosLabel": "fotos publicadas (25,45 MiB)",
+      "kpiPhotosLabel": "fotos publicadas (25,72 MiB)",
       "kpiSitesLabel": "sítios geocodificados",
       "kpiSitesSub": "Clusters GPS e registros de campo",
       "kpiDaysLabel": "dias de expedição",
@@ -185,10 +185,10 @@
       "lblEvidence": "Evidência:",
       "galleryEyebrow": "Acervo Fotográfico Auditado",
       "galleryTitle": "Galeria da Expedição",
-      "gallerySubtitle": "143 fotografias otimizadas (25,45 MiB: 22,98 MiB em versões web e 2,47 MiB em miniaturas), com 138 posições GPS originais e 5 sítios inferidos pela sequência temporal — sem metadados EXIF binários.",
+      "gallerySubtitle": "145 fotografias otimizadas (25,72 MiB: 23,22 MiB em versões web e 2,51 MiB em miniaturas), com 138 posições GPS originais e 7 sítios inferidos ou por referência regional — sem metadados EXIF binários.",
       "filterAllDays": "Todas as datas",
       "filterSiteLabel": "Sítio / local",
-      "filterSiteAll": "Todos os 11 sítios",
+      "filterSiteAll": "Todos os 12 sítios",
       "filterGpsOnly": "Somente GPS original",
       "filterSearchPlaceholder": "Buscar por sítio, data ou arquivo...",
       "filterClear": "Limpar filtros",
@@ -211,7 +211,7 @@
       "footerContactBtn": "Falar com Welles Abreu no LinkedIn",
       "footerLgpdTitle": "Privacidade & LGPD",
       "footerLgpdP1": "Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), telefones, e-mails pessoais e identificações de aparelho foram integralmente omitidos.",
-      "footerLgpdP2": "Das 171 fotos originais, 10 foram removidas na moderação de adequação etária, qualidade e privacidade, 18 repetidas/similares foram deduplicadas e 12 vitrines tiveram rotação corrigida em 90°. As 143 fotografias publicadas não carregam metadados EXIF binários.",
+      "footerLgpdP2": "Das 171 fotos originais, 10 foram removidas na moderação de adequação etária, qualidade e privacidade, 18 repetidas/similares foram deduplicadas, 2 registros de enoturismo (05/05) foram incorporados na revisão e 12 vitrines tiveram rotação corrigida em 90°. As 145 fotografias publicadas não carregam metadados EXIF binários.",
       "footerLgpdP3": "Artefatos e sepultamentos arqueológicos em exposição museológica integram estritamente o contexto científico e educativo. Este site não usa cookies nem rastreamento.",
       "footerLgpdCtrl": "Controlador / Autoria: Welles Matias de Abreu · Contato: https://www.linkedin.com/in/welles-abreu",
       "footerCopy": "© 2026 Welles Matias de Abreu · Expedição Serra da Capivara 2026",
@@ -240,7 +240,7 @@
       "kpiDistSub": "3,607.1 km including OSRM local loops",
       "kpiStatesLabel": "states / DF connected",
       "kpiStatesSub": "DF · BA · PI · PE",
-      "kpiPhotosLabel": "published photos (25.45 MiB)",
+      "kpiPhotosLabel": "published photos (25.72 MiB)",
       "kpiSitesLabel": "geotagged sites",
       "kpiSitesSub": "GPS clusters & field records",
       "kpiDaysLabel": "expedition days",
@@ -301,10 +301,10 @@
       "lblEvidence": "Evidence:",
       "galleryEyebrow": "Audited Photo Archive",
       "galleryTitle": "Expedition Gallery",
-      "gallerySubtitle": "143 optimized photographs (25.45 MiB: 22.98 MiB web and 2.47 MiB thumbnails), with 138 original GPS positions and 5 sites inferred from sequence timing — binary EXIF metadata removed.",
+      "gallerySubtitle": "145 optimized photographs (25.72 MiB: 23.22 MiB web and 2.51 MiB thumbnails), with 138 original GPS positions and 7 sites inferred or regionally referenced — binary EXIF metadata removed.",
       "filterAllDays": "All dates",
       "filterSiteLabel": "Site / location",
-      "filterSiteAll": "All 11 sites",
+      "filterSiteAll": "All 12 sites",
       "filterGpsOnly": "Original GPS only",
       "filterSearchPlaceholder": "Search by site, date, or filename...",
       "filterClear": "Clear filters",
@@ -327,7 +327,7 @@
       "footerContactBtn": "Message Welles Abreu on LinkedIn",
       "footerLgpdTitle": "Privacy & LGPD",
       "footerLgpdP1": "In compliance with Brazil's General Data Protection Law (LGPD, Law No. 13,709/2018), phone numbers, personal emails, and hardware identifiers have been omitted.",
-      "footerLgpdP2": "From 171 originals, 10 were removed during age-appropriateness, quality, and privacy review, 18 repeated/similar shots were deduplicated, and 12 display cases were rotated 90°. The 143 published photographs carry no binary EXIF metadata.",
+      "footerLgpdP2": "From 171 originals, 10 were removed during age-appropriateness, quality, and privacy review, 18 repeated/similar shots were deduplicated, 2 wine-tourism photos (May 5) were added during review, and 12 display cases were rotated 90°. The 145 published photographs carry no binary EXIF metadata.",
       "footerLgpdP3": "Archaeological artifacts and burials on museum display appear strictly within a scientific and educational context. This site uses no cookies or tracking.",
       "footerLgpdCtrl": "Controller / Author: Welles Matias de Abreu · Contact: https://www.linkedin.com/in/welles-abreu",
       "footerCopy": "© 2026 Welles Matias de Abreu · Serra da Capivara Expedition 2026",
@@ -405,16 +405,16 @@
       {
         "id": "dia-05",
         "dayLabel": "Day 5 · May 5, 2026",
-        "title": "Pause on the Velho Chico: wine tourism in Petrolina",
-        "subtitle": "Petrolina (PE) · São Francisco River & semi-arid vineyards",
-        "distanceLabel": "Local stay · Petrolina loop (PE)",
+        "title": "Pause on the Velho Chico: wine tourism in Petrolina and Lagoa Grande",
+        "subtitle": "Petrolina & Lagoa Grande (PE) · Villa Garziera & Rio Sol Winery",
+        "distanceLabel": "Local stay · Petrolina / Lagoa Grande loop (PE)",
         "overnight": "Petrolina (PE)",
-        "statusBadge": "Planned / Urban Stay",
-        "narrative": "After more than 1,800 cumulative kilometers from the Central Plateau to the lower-middle São Francisco, day five serves as a breather in the heart of Pernambuco. Petrolina showcases a remarkable marriage of semi-arid sunshine and irrigated horticulture that allows vineyards to thrive near the equator.\n\nPins saved in 'Travel plans' outline the intended rest and wine-tourism itinerary: riverfront lodging at Nobile Suites Del Rio, lunch at Churrascaria Bela Vista, and visits to Villa Garziera and the Santa Maria – Rio Sol Winery shop.\n\nNo geotagged photographs were recorded on this date in the reviewed archive, keeping the day documented as a planned rest and resupply pause before turning north toward Serra da Capivara.",
+        "statusBadge": "Confirmed by Photos",
+        "narrative": "After more than 1,800 cumulative kilometers from the Central Plateau to the lower-middle São Francisco, day five serves as a breather in the heart of Pernambuco. Between Petrolina and Lagoa Grande, semi-arid sunshine and precision irrigation allow vineyards to thrive near the equator — reaching two to two and a half harvests per year.\n\nThe wine-tourism itinerary saved in 'Travel plans' is confirmed by two photographs added during archive review (without original GPS, placed by regional reference in Lagoa Grande, PE). The day featured a tasting at Villa Garziera — pouring Rio Valley Brut and Garziera Chardonnay & Chenin Blanc 2025 (IP Vale do São Francisco) — and a visit to the barrel room at Vinícola Santa Maria — Rio Sol (Fazenda Planaltino).\n\nPaired with the planned riverfront base at Nobile Suites Del Rio, this pause brings together rest, irrigated scenery, and tropical winemaking before turning north toward Serra da Capivara.",
         "highlights": [
-          "Planned stay at Nobile Suites Del Rio in Petrolina (PE)",
-          "Mapped wine-tourism stops: Villa Garziera and Santa Maria – Rio Sol Winery shop",
-          "Strategic rest by the São Francisco River before archaeological immersion"
+          "May 5 — Tasting at Villa Garziera: Rio Valley Brut and Garziera Chardonnay & Chenin Blanc 2025 (1 photo)",
+          "May 5 — Barrel-room visit at Vinícola Santa Maria — Rio Sol, Fazenda Planaltino, Lagoa Grande, PE (1 photo)",
+          "Rest base in Petrolina (Nobile Suites Del Rio) before archaeological immersion in Serra da Capivara"
         ]
       },
       {
@@ -425,9 +425,9 @@
         "distanceLabel": "305 km · ~4h18 (BR-235 / BR-324)",
         "overnight": "Coronel José Dias — Sítio do Mocó (PI)",
         "statusBadge": "GPS Confirmed · Early Marathon",
-        "narrative": "One of the most intense — and revealing — days of the entire expedition. Departing Petrolina via BR-235 and BR-324, the travelers arrive in the Serra da Capivara region ahead of schedule and turn the afternoon into a full museum and craft marathon, capturing 117 of the 143 published photographs.\n\nThe first GPS fix hits João Pimenta Site Access (11:57) in São Raimundo Nonato. Next, from 13:39 to 14:27, 67 photos cover the Museum of the American Man (FUMDHAM) — including the panel 'The data that changed the prehistory of the Americas,' detailing radiocarbon and thermoluminescence dates from Pedra Furada and Caldeirão dos Rodrigues. Instead of waiting until May 8 as originally planned, the visit to the Museum of Nature in Coronel José Dias moved forward to 15:38–16:30: 43 photos explore its spiral architecture and Brazil's faunal evolution, highlighted by the Saturnalia tupiniquim panel (~225 million years old).\n\nLate afternoon adds a gem at Serra da Capivara Ceramics (17:03–17:08, 6 photos), where plaster molds and drying clay pieces reveal a creative economy inspired by rock art. The day ends with an overnight stay at Baixão do Ouro Park Hotel in Sítio do Mocó — confirmed by a morning photograph taken at 06:06 the next day at the threshold of the great cliffs.",
+        "narrative": "One of the most intense — and revealing — days of the entire expedition. Departing Petrolina via BR-235 and BR-324, the travelers arrive in the Serra da Capivara region ahead of schedule and turn the afternoon into a full museum and craft marathon, capturing 117 of the 145 published photographs.\n\nThe first GPS fix hits João Pimenta Site Access (11:57) in São Raimundo Nonato. Next, from 13:39 to 14:27, 67 photos cover the Museum of the American Man (FUMDHAM) — including the panel 'The data that changed the prehistory of the Americas,' detailing radiocarbon and thermoluminescence dates from Pedra Furada and Caldeirão dos Rodrigues. Instead of waiting until May 8 as originally planned, the visit to the Museum of Nature in Coronel José Dias moved forward to 15:38–16:30: 43 photos explore its spiral architecture and Brazil's faunal evolution, highlighted by the Saturnalia tupiniquim panel (~225 million years old).\n\nLate afternoon adds a gem at Serra da Capivara Ceramics (17:03–17:08, 6 photos), where plaster molds and drying clay pieces reveal a creative economy inspired by rock art. The day ends with an overnight stay at Baixão do Ouro Park Hotel in Sítio do Mocó — confirmed by a morning photograph taken at 06:06 the next day at the threshold of the great cliffs.",
         "highlights": [
-          "117 photos in a single day — 81.8% of the published archive",
+          "117 photos in a single day — 80.7% of the published archive",
           "13:39–14:27 — Museum of the American Man (67 photos)",
           "15:38–16:30 — Early Museum of Nature visit (43 photos, featuring Saturnalia tupiniquim)",
           "17:03–17:08 — Serra da Capivara Ceramics (6 photos); Baixão do Ouro overnight confirmed at 06:06 on May 7"
@@ -547,10 +547,10 @@
         },
         {
           "day": "May 5",
-          "planned": "Petrolina (PE) · Rio Sol / Villa Garziera / Nobile Del Rio",
-          "executed": "Local stay with no geotagged photos",
-          "status": "planejado",
-          "source": "Google Maps + Travel plans"
+          "planned": "Petrolina & Lagoa Grande (PE) · Rio Sol / Villa Garziera / Nobile Del Rio",
+          "executed": "Tasting at Villa Garziera (Rio Valley Brut and Garziera Chardonnay & Chenin Blanc 2025) and barrel-room visit at Vinícola Santa Maria — Rio Sol (2 photos)",
+          "status": "confirmado",
+          "source": "Photos (regional reference) + Travel plans"
         },
         {
           "day": "May 6",
@@ -680,6 +680,12 @@
         "shortName": "Poço Violeto",
         "description": "Clear-water artesian oasis near BR-135 and the Gurguéia River, visited between Bom Jesus and Petrolina.",
         "caption": "Inaugural plaque dated March 22, 2004 (World Water Day) on the flow-control structure for the Gurguéia Valley artesian wells at Poço Violeto (Alvorada do Gurguéia, PI) — morning detour on May 4, 2026."
+      },
+      "enoturismo-sao-francisco": {
+        "name": "Villa Garziera & Rio Sol Winery",
+        "shortName": "Villa Garziera / Rio Sol",
+        "description": "Tropical wine-tourism loop along the São Francisco River in Lagoa Grande (PE): tasting of Rio Valley Brut and Garziera Chardonnay & Chenin Blanc 2025 at Villa Garziera and barrel-room visit at Vinícola Santa Maria (Rio Sol).",
+        "caption": "Tropical wine tourism in Lagoa Grande (PE) along the lower-middle São Francisco River: tasting at Villa Garziera (Rio Valley Brut and Garziera Chardonnay & Chenin Blanc 2025 · IP Vale do São Francisco) and barrel-room visit at Vinícola Santa Maria — Rio Sol (Fazenda Planaltino). Two photographs from May 5, 2026 placed by regional reference (no original GPS)."
       },
       "acesso-joao-pimenta": {
         "name": "João Pimenta Site Access",

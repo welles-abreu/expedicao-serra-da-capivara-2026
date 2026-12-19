@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Expedição Serra da Capivara 2026 — Mapa Georreferenciado &amp; Relato Editorial</title>
-  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 143 fotos, 11 sítios, 4 estados, 3.128 km de rotas, história das atrações e a trajetória de Iderlan e do Museu Zabelê." />
+  <meta name="description" content="Relato editorial e mapa interativo georreferenciado da Expedição Serra da Capivara 2026: 145 fotos, 12 sítios, 4 estados, 3.128 km de rotas, história das atrações e a trajetória de Iderlan e do Museu Zabelê." />
   <meta name="theme-color" content="#1c1614" />
 
   <!-- Tipografia editorial opcional (fallback elegante em CSS) -->
@@ -15,7 +15,7 @@
   <!-- Leaflet 1.9.4 (com fallback offline SVG em app.js) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
 
-  <link rel="stylesheet" href="styles.css?v=20261219e" />
+  <link rel="stylesheet" href="styles.css?v=20261219f" />
 </head>
 <body>
   <a class="skip-link" id="skipLink" href="#mapa-historia">Pular para o mapa interativo</a>
@@ -41,7 +41,7 @@
         <a href="#atracoes" class="nav-link" id="navAttractionsLink">Atrações</a>
         <a href="#iderlan-zabele" class="nav-link" id="navIderlanLink">Iderlan &amp; Zabelê</a>
         <a href="#comparativo" class="nav-link" id="navCompareLink">Planejado × Executado</a>
-        <a href="#galeria" class="nav-link" id="navGalleryLink">Galeria (143)</a>
+        <a href="#galeria" class="nav-link" id="navGalleryLink">Galeria (145)</a>
       </nav>
 
       <div class="topbar-actions">
@@ -130,12 +130,12 @@
               <div class="kpi-sub" id="kpiStatesSub">O &ldquo;S&rdquo; pelo Cerrado e Caatinga</div>
             </div>
             <div class="kpi-card">
-              <div class="kpi-value" id="kpiPhotos">143 Fotos</div>
+              <div class="kpi-value" id="kpiPhotos">145 Fotos</div>
               <div class="kpi-label" id="kpiPhotosLabel">Acervo curado</div>
-              <div class="kpi-sub" id="kpiPhotosSub">138 com GPS EXIF · 5 inferidas</div>
+              <div class="kpi-sub" id="kpiPhotosSub">138 com GPS EXIF · 7 inferidas</div>
             </div>
             <div class="kpi-card">
-              <div class="kpi-value" id="kpiSites">11 Sítios</div>
+              <div class="kpi-value" id="kpiSites">12 Sítios</div>
               <div class="kpi-label" id="kpiSitesLabel">Geocodificados</div>
               <div class="kpi-sub" id="kpiSitesSub">Cânions, museus e parques</div>
             </div>
@@ -205,7 +205,7 @@
                   <span aria-hidden="true">●</span> <span id="layerPhotosLabel">Fotos (138)</span>
                 </button>
                 <button type="button" class="map-chip active" id="toggleSitesBtn" aria-pressed="true">
-                  <span aria-hidden="true">◆</span> <span id="layerSitesLabel">Sítios (11)</span>
+                  <span aria-hidden="true">◆</span> <span id="layerSitesLabel">Sítios (12)</span>
                 </button>
                 <button type="button" class="map-chip active" id="toggleCitiesBtn" aria-pressed="true">
                   <span aria-hidden="true">◉</span> <span id="layerCitiesLabel">Cidades (9)</span>
@@ -383,18 +383,18 @@
     </section>
 
     <!-- ==================================================================
-         7. SEÇÃO #galeria — FOTOS (143)
+         7. SEÇÃO #galeria — FOTOS (145)
          ================================================================== -->
     <section class="section section-gallery" id="galeria" aria-labelledby="gallery-title">
       <div class="container">
         <header class="section-header">
           <div class="eyebrow eyebrow-light">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            <span id="galleryEyebrow">Acervo Digital Georreferenciado · 25,45 MiB</span>
+            <span id="galleryEyebrow">Acervo Digital Georreferenciado · 25,72 MiB</span>
           </div>
           <h2 class="section-title" id="gallery-title">Galeria de Fotos</h2>
           <p class="section-desc" id="gallerySubtitle">
-            Explore as 143 fotografias otimizadas para a web (138 com GPS original e 5 com sítio inferido), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.
+            Explore as 145 fotografias otimizadas para a web (138 com GPS original e 7 com sítio inferido/referência), com coordenadas e atalho direto para o mapa interativo. Acervo revisado para privacidade e livre para todas as idades — registros arqueológicos e funerários de museu aparecem em contexto estritamente científico e educativo.
           </p>
         </header>
 
@@ -405,7 +405,7 @@
           <div class="filter-row">
             <label for="siteFilterSelect" class="sr-only" id="filterSiteLabel">Filtrar por sítio</label>
             <select id="siteFilterSelect" class="filter-select">
-              <option value="all">Todos os sítios (11)</option>
+              <option value="all">Todos os sítios (12)</option>
             </select>
 
             <label for="gallerySearch" class="sr-only" id="filterSearchLabel">Buscar fotos</label>
@@ -419,7 +419,7 @@
         </div>
 
         <div class="gallery-status-bar">
-          <span id="galleryCountText">Exibindo 0 de 143 fotos</span>
+          <span id="galleryCountText">Exibindo 0 de 145 fotos</span>
           <div class="gallery-status-actions">
             <button type="button" class="gallery-clear-btn" id="clearFiltersBtn" hidden>Limpar filtros</button>
             <button type="button" class="visual-tip-badge visual-tip-badge-inline" data-visual-tip-trigger="photo-gallery" aria-label="Explicar galeria de fotos">ⓘ</button>
@@ -460,7 +460,7 @@
             <li><a href="#atracoes" id="footerNavAttractions">História das Atrações</a></li>
             <li><a href="#iderlan-zabele" id="footerNavIderlan">Iderlan &amp; Museu Zabelê</a></li>
             <li><a href="#comparativo" id="footerNavCompare">Planejado × Executado</a></li>
-            <li><a href="#galeria" id="footerNavGallery">Galeria (143 fotos)</a></li>
+            <li><a href="#galeria" id="footerNavGallery">Galeria (145 fotos)</a></li>
           </ul>
         </div>
 
@@ -470,7 +470,7 @@
             <div id="footerPrivacy">
               <p id="footerLgpdP1">Zero cookies, zero armazenamento local ou de sessão no navegador e zero rastreadores ou ferramentas de análise de audiência. Dados pessoais privados — como telefones, e-mails pessoais e modelo do aparelho fotográfico — foram intencionalmente omitidos desta publicação.</p>
               <p id="footerLgpdP2"><strong>Recursos externos:</strong> Leaflet (unpkg), Esri, OpenTopoMap, OpenStreetMap e Google Fonts recebem apenas o endereço IP técnico necessário à entrega dos mapas e da tipografia.</p>
-              <p id="footerLgpdP3"><strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 143 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.</p>
+              <p id="footerLgpdP3"><strong>Acervo e adequação:</strong> os arquivos <code>.jpg</code> publicados não carregam metadados EXIF binários. Todas as 145 fotos passaram por revisão visual de privacidade e adequação livre para todas as idades; peças arqueológicas e funerárias de museu aparecem em contexto estritamente científico e educativo.</p>
               <p id="footerLgpdCtrl"><strong>Controlador / Canal do Titular (Art. 18 da LGPD):</strong> Welles Matias de Abreu — <a href="https://www.linkedin.com/in/welles-abreu" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>.</p>
             </div>
           </div>
@@ -532,11 +532,11 @@
 
   <!-- Scripts de dados e aplicação (ordem obrigatória) -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="data/expedicao.js?v=20261219e"></script>
-  <script src="data/routes.js?v=20261219e"></script>
-  <script src="data/narrative.js?v=20261219e"></script>
-  <script src="data/attractions.js?v=20261219e"></script>
-  <script src="data/i18n.js?v=20261219e"></script>
-  <script src="app.js?v=20261219e"></script>
+  <script src="data/expedicao.js?v=20261219f"></script>
+  <script src="data/routes.js?v=20261219f"></script>
+  <script src="data/narrative.js?v=20261219f"></script>
+  <script src="data/attractions.js?v=20261219f"></script>
+  <script src="data/i18n.js?v=20261219f"></script>
+  <script src="app.js?v=20261219f"></script>
 </body>
 </html>

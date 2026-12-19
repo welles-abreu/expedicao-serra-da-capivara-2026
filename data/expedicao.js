@@ -3,15 +3,15 @@ window.EXPEDICAO_DATA = {
                  "title":  "Expedição Serra da Capivara 2026",
                  "subtitle":  "Brasília → Piauí → Pernambuco → Piauí → Brasília",
                  "period":  "1 a 10 de maio de 2026",
-                 "generatedAt":  "2026-12-19T11:12:20-03:00",
+                 "generatedAt":  "2026-12-19T11:24:31-03:00",
                  "source":  "Coordenadas geográficas das fotos + Google Maps (Planos de viagem, geocodificação e rotas)",
                  "privacyNote":  "Em conformidade com a LGPD (Lei nº 13.709/2018), telefones, e-mails pessoais e identificação de aparelho foram omitidos; os arquivos JPG publicados não carregam metadados EXIF binários; todas as imagens passaram por revisão visual de privacidade, adequação etária e deduplicação."
              },
     "stats":  {
-                  "totalPhotos":  143,
+                  "totalPhotos":  145,
                   "photosWithOriginalGps":  138,
-                  "photosWithInferredSite":  5,
-                  "totalSites":  11,
+                  "photosWithInferredSite":  7,
+                  "totalSites":  12,
                   "totalDays":  10,
                   "totalStates":  4,
                   "statesList":  [
@@ -22,12 +22,13 @@ window.EXPEDICAO_DATA = {
                                  ],
                   "roadDistanceKmMain":  3128,
                   "estimatedTotalKm":  3607.1,
-                  "webAssetsMb":  22.98,
-                  "thumbAssetsMb":  2.47,
-                  "totalAssetsMb":  25.45,
+                  "webAssetsMb":  23.22,
+                  "thumbAssetsMb":  2.51,
+                  "totalAssetsMb":  25.72,
                   "removedAfterModeration":  10,
                   "removedDuplicates":  18,
                   "rotatedAfterModeration":  12,
+                  "addedAfterReview":  2,
                   "errorsCount":  0
               },
     "byDate":  [
@@ -42,6 +43,12 @@ window.EXPEDICAO_DATA = {
                        "dateLabel":  "04/05/2026",
                        "photoCount":  2,
                        "gpsPhotoCount":  2
+                   },
+                   {
+                       "date":  "2026-05-05",
+                       "dateLabel":  "05/05/2026",
+                       "photoCount":  2,
+                       "gpsPhotoCount":  0
                    },
                    {
                        "date":  "2026-05-06",
@@ -119,6 +126,27 @@ window.EXPEDICAO_DATA = {
                       "lastTime":  "09:31:45",
                       "coverThumb":  "assets/photos/thumb/20260504_093145.jpg",
                       "coverWeb":  "assets/photos/web/20260504_093145.jpg"
+                  },
+                  {
+                      "id":  "enoturismo-sao-francisco",
+                      "name":  "Villa Garziera \u0026 Vinícola Rio Sol",
+                      "shortName":  "Villa Garziera / Rio Sol",
+                      "city":  "Lagoa Grande (Vale do São Francisco)",
+                      "state":  "PE",
+                      "date":  "2026-05-05",
+                      "dateLabel":  "05/05/2026",
+                      "chapterId":  "dia-05",
+                      "lat":  -9.0801,
+                      "lon":  -40.1216,
+                      "color":  "#0284c7",
+                      "category":  "enoturismo",
+                      "description":  "Roteiro de enoturismo tropical às margens do Rio São Francisco em Lagoa Grande (PE): degustação de Rio Valley Brut e Garziera Chardonnay \u0026 Chenin Blanc 2025 na Villa Garziera e visita à sala de barricas da Vinícola Santa Maria (Rio Sol).",
+                      "photoCount":  2,
+                      "gpsPhotoCount":  0,
+                      "firstTime":  "11:00:00",
+                      "lastTime":  "14:00:00",
+                      "coverThumb":  "assets/photos/thumb/20260505_110000_villa_garziera.jpg",
+                      "coverWeb":  "assets/photos/web/20260505_110000_villa_garziera.jpg"
                   },
                   {
                       "id":  "acesso-joao-pimenta",
@@ -376,6 +404,48 @@ window.EXPEDICAO_DATA = {
                    },
                    {
                        "id":  "foto-005",
+                       "file":  "20260505_110000_villa_garziera.jpg",
+                       "webSrc":  "assets/photos/web/20260505_110000_villa_garziera.jpg",
+                       "thumbSrc":  "assets/photos/thumb/20260505_110000_villa_garziera.jpg",
+                       "date":  "2026-05-05",
+                       "dateLabel":  "05/05/2026",
+                       "time":  "11:00:00",
+                       "timestamp":  "2026-05-05T11:00:00",
+                       "width":  960,
+                       "height":  1280,
+                       "orientation":  "portrait",
+                       "hasOriginalGps":  false,
+                       "gpsInferred":  true,
+                       "lat":  -9.045,
+                       "lon":  -40.215,
+                       "altitudeM":  null,
+                       "siteId":  "enoturismo-sao-francisco",
+                       "siteName":  "Villa Garziera \u0026 Vinícola Rio Sol",
+                       "chapterId":  "dia-05"
+                   },
+                   {
+                       "id":  "foto-006",
+                       "file":  "20260505_140000_vinicola_rio_sol.jpg",
+                       "webSrc":  "assets/photos/web/20260505_140000_vinicola_rio_sol.jpg",
+                       "thumbSrc":  "assets/photos/thumb/20260505_140000_vinicola_rio_sol.jpg",
+                       "date":  "2026-05-05",
+                       "dateLabel":  "05/05/2026",
+                       "time":  "14:00:00",
+                       "timestamp":  "2026-05-05T14:00:00",
+                       "width":  960,
+                       "height":  1280,
+                       "orientation":  "portrait",
+                       "hasOriginalGps":  false,
+                       "gpsInferred":  true,
+                       "lat":  -9.0801,
+                       "lon":  -40.1216,
+                       "altitudeM":  null,
+                       "siteId":  "enoturismo-sao-francisco",
+                       "siteName":  "Villa Garziera \u0026 Vinícola Rio Sol",
+                       "chapterId":  "dia-05"
+                   },
+                   {
+                       "id":  "foto-007",
                        "file":  "20260506_115740.jpg",
                        "webSrc":  "assets/photos/web/20260506_115740.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_115740.jpg",
@@ -396,7 +466,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-006",
+                       "id":  "foto-008",
                        "file":  "20260506_133900.jpg",
                        "webSrc":  "assets/photos/web/20260506_133900.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_133900.jpg",
@@ -417,7 +487,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-007",
+                       "id":  "foto-009",
                        "file":  "20260506_133913.jpg",
                        "webSrc":  "assets/photos/web/20260506_133913.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_133913.jpg",
@@ -438,7 +508,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-008",
+                       "id":  "foto-010",
                        "file":  "20260506_133923.jpg",
                        "webSrc":  "assets/photos/web/20260506_133923.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_133923.jpg",
@@ -459,7 +529,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-009",
+                       "id":  "foto-011",
                        "file":  "20260506_134143.jpg",
                        "webSrc":  "assets/photos/web/20260506_134143.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134143.jpg",
@@ -480,7 +550,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-010",
+                       "id":  "foto-012",
                        "file":  "20260506_134338.jpg",
                        "webSrc":  "assets/photos/web/20260506_134338.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134338.jpg",
@@ -501,7 +571,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-011",
+                       "id":  "foto-013",
                        "file":  "20260506_134554.jpg",
                        "webSrc":  "assets/photos/web/20260506_134554.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134554.jpg",
@@ -522,7 +592,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-012",
+                       "id":  "foto-014",
                        "file":  "20260506_134803.jpg",
                        "webSrc":  "assets/photos/web/20260506_134803.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134803.jpg",
@@ -543,7 +613,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-013",
+                       "id":  "foto-015",
                        "file":  "20260506_134808.jpg",
                        "webSrc":  "assets/photos/web/20260506_134808.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134808.jpg",
@@ -564,7 +634,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-014",
+                       "id":  "foto-016",
                        "file":  "20260506_134854.jpg",
                        "webSrc":  "assets/photos/web/20260506_134854.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_134854.jpg",
@@ -585,7 +655,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-015",
+                       "id":  "foto-017",
                        "file":  "20260506_135023.jpg",
                        "webSrc":  "assets/photos/web/20260506_135023.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135023.jpg",
@@ -606,7 +676,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-016",
+                       "id":  "foto-018",
                        "file":  "20260506_135125.jpg",
                        "webSrc":  "assets/photos/web/20260506_135125.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135125.jpg",
@@ -627,7 +697,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-017",
+                       "id":  "foto-019",
                        "file":  "20260506_135201.jpg",
                        "webSrc":  "assets/photos/web/20260506_135201.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135201.jpg",
@@ -648,7 +718,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-018",
+                       "id":  "foto-020",
                        "file":  "20260506_135305.jpg",
                        "webSrc":  "assets/photos/web/20260506_135305.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135305.jpg",
@@ -669,7 +739,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-019",
+                       "id":  "foto-021",
                        "file":  "20260506_135318.jpg",
                        "webSrc":  "assets/photos/web/20260506_135318.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135318.jpg",
@@ -690,7 +760,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-020",
+                       "id":  "foto-022",
                        "file":  "20260506_135340.jpg",
                        "webSrc":  "assets/photos/web/20260506_135340.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135340.jpg",
@@ -711,7 +781,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-021",
+                       "id":  "foto-023",
                        "file":  "20260506_135522.jpg",
                        "webSrc":  "assets/photos/web/20260506_135522.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135522.jpg",
@@ -732,7 +802,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-022",
+                       "id":  "foto-024",
                        "file":  "20260506_135648.jpg",
                        "webSrc":  "assets/photos/web/20260506_135648.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135648.jpg",
@@ -753,7 +823,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-023",
+                       "id":  "foto-025",
                        "file":  "20260506_135731.jpg",
                        "webSrc":  "assets/photos/web/20260506_135731.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135731.jpg",
@@ -774,7 +844,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-024",
+                       "id":  "foto-026",
                        "file":  "20260506_135824.jpg",
                        "webSrc":  "assets/photos/web/20260506_135824.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135824.jpg",
@@ -795,7 +865,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-025",
+                       "id":  "foto-027",
                        "file":  "20260506_135856.jpg",
                        "webSrc":  "assets/photos/web/20260506_135856.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135856.jpg",
@@ -816,7 +886,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-026",
+                       "id":  "foto-028",
                        "file":  "20260506_135915.jpg",
                        "webSrc":  "assets/photos/web/20260506_135915.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135915.jpg",
@@ -837,7 +907,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-027",
+                       "id":  "foto-029",
                        "file":  "20260506_135923.jpg",
                        "webSrc":  "assets/photos/web/20260506_135923.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135923.jpg",
@@ -858,7 +928,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-028",
+                       "id":  "foto-030",
                        "file":  "20260506_135931.jpg",
                        "webSrc":  "assets/photos/web/20260506_135931.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135931.jpg",
@@ -879,7 +949,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-029",
+                       "id":  "foto-031",
                        "file":  "20260506_135948.jpg",
                        "webSrc":  "assets/photos/web/20260506_135948.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135948.jpg",
@@ -900,7 +970,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-030",
+                       "id":  "foto-032",
                        "file":  "20260506_135955.jpg",
                        "webSrc":  "assets/photos/web/20260506_135955.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_135955.jpg",
@@ -921,7 +991,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-031",
+                       "id":  "foto-033",
                        "file":  "20260506_140005.jpg",
                        "webSrc":  "assets/photos/web/20260506_140005.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140005.jpg",
@@ -942,7 +1012,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-032",
+                       "id":  "foto-034",
                        "file":  "20260506_140050.jpg",
                        "webSrc":  "assets/photos/web/20260506_140050.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140050.jpg",
@@ -963,7 +1033,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-033",
+                       "id":  "foto-035",
                        "file":  "20260506_140104.jpg",
                        "webSrc":  "assets/photos/web/20260506_140104.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140104.jpg",
@@ -984,7 +1054,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-034",
+                       "id":  "foto-036",
                        "file":  "20260506_140341.jpg",
                        "webSrc":  "assets/photos/web/20260506_140341.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140341.jpg",
@@ -1005,7 +1075,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-035",
+                       "id":  "foto-037",
                        "file":  "20260506_140456.jpg",
                        "webSrc":  "assets/photos/web/20260506_140456.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140456.jpg",
@@ -1026,7 +1096,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-036",
+                       "id":  "foto-038",
                        "file":  "20260506_140511.jpg",
                        "webSrc":  "assets/photos/web/20260506_140511.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140511.jpg",
@@ -1047,7 +1117,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-037",
+                       "id":  "foto-039",
                        "file":  "20260506_140523.jpg",
                        "webSrc":  "assets/photos/web/20260506_140523.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140523.jpg",
@@ -1068,7 +1138,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-038",
+                       "id":  "foto-040",
                        "file":  "20260506_140954.jpg",
                        "webSrc":  "assets/photos/web/20260506_140954.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_140954.jpg",
@@ -1089,7 +1159,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-039",
+                       "id":  "foto-041",
                        "file":  "20260506_141129.jpg",
                        "webSrc":  "assets/photos/web/20260506_141129.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141129.jpg",
@@ -1110,7 +1180,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-040",
+                       "id":  "foto-042",
                        "file":  "20260506_141221.jpg",
                        "webSrc":  "assets/photos/web/20260506_141221.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141221.jpg",
@@ -1131,7 +1201,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-041",
+                       "id":  "foto-043",
                        "file":  "20260506_141332.jpg",
                        "webSrc":  "assets/photos/web/20260506_141332.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141332.jpg",
@@ -1152,7 +1222,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-042",
+                       "id":  "foto-044",
                        "file":  "20260506_141445.jpg",
                        "webSrc":  "assets/photos/web/20260506_141445.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141445.jpg",
@@ -1173,7 +1243,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-043",
+                       "id":  "foto-045",
                        "file":  "20260506_141513.jpg",
                        "webSrc":  "assets/photos/web/20260506_141513.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141513.jpg",
@@ -1194,7 +1264,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-044",
+                       "id":  "foto-046",
                        "file":  "20260506_141639.jpg",
                        "webSrc":  "assets/photos/web/20260506_141639.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141639.jpg",
@@ -1215,7 +1285,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-045",
+                       "id":  "foto-047",
                        "file":  "20260506_141705.jpg",
                        "webSrc":  "assets/photos/web/20260506_141705.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141705.jpg",
@@ -1236,7 +1306,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-046",
+                       "id":  "foto-048",
                        "file":  "20260506_141720.jpg",
                        "webSrc":  "assets/photos/web/20260506_141720.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141720.jpg",
@@ -1257,7 +1327,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-047",
+                       "id":  "foto-049",
                        "file":  "20260506_141803.jpg",
                        "webSrc":  "assets/photos/web/20260506_141803.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141803.jpg",
@@ -1278,7 +1348,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-048",
+                       "id":  "foto-050",
                        "file":  "20260506_141848.jpg",
                        "webSrc":  "assets/photos/web/20260506_141848.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141848.jpg",
@@ -1299,7 +1369,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-049",
+                       "id":  "foto-051",
                        "file":  "20260506_141915.jpg",
                        "webSrc":  "assets/photos/web/20260506_141915.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141915.jpg",
@@ -1320,7 +1390,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-050",
+                       "id":  "foto-052",
                        "file":  "20260506_141922.jpg",
                        "webSrc":  "assets/photos/web/20260506_141922.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141922.jpg",
@@ -1341,7 +1411,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-051",
+                       "id":  "foto-053",
                        "file":  "20260506_141929.jpg",
                        "webSrc":  "assets/photos/web/20260506_141929.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_141929.jpg",
@@ -1362,7 +1432,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-052",
+                       "id":  "foto-054",
                        "file":  "20260506_142021.jpg",
                        "webSrc":  "assets/photos/web/20260506_142021.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142021.jpg",
@@ -1383,7 +1453,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-053",
+                       "id":  "foto-055",
                        "file":  "20260506_142036.jpg",
                        "webSrc":  "assets/photos/web/20260506_142036.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142036.jpg",
@@ -1404,7 +1474,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-054",
+                       "id":  "foto-056",
                        "file":  "20260506_142042.jpg",
                        "webSrc":  "assets/photos/web/20260506_142042.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142042.jpg",
@@ -1425,7 +1495,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-055",
+                       "id":  "foto-057",
                        "file":  "20260506_142215.jpg",
                        "webSrc":  "assets/photos/web/20260506_142215.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142215.jpg",
@@ -1446,7 +1516,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-056",
+                       "id":  "foto-058",
                        "file":  "20260506_142230.jpg",
                        "webSrc":  "assets/photos/web/20260506_142230.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142230.jpg",
@@ -1467,7 +1537,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-057",
+                       "id":  "foto-059",
                        "file":  "20260506_142236.jpg",
                        "webSrc":  "assets/photos/web/20260506_142236.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142236.jpg",
@@ -1488,7 +1558,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-058",
+                       "id":  "foto-060",
                        "file":  "20260506_142248.jpg",
                        "webSrc":  "assets/photos/web/20260506_142248.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142248.jpg",
@@ -1509,7 +1579,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-059",
+                       "id":  "foto-061",
                        "file":  "20260506_142258.jpg",
                        "webSrc":  "assets/photos/web/20260506_142258.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142258.jpg",
@@ -1530,7 +1600,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-060",
+                       "id":  "foto-062",
                        "file":  "20260506_142308.jpg",
                        "webSrc":  "assets/photos/web/20260506_142308.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142308.jpg",
@@ -1551,7 +1621,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-061",
+                       "id":  "foto-063",
                        "file":  "20260506_142319.jpg",
                        "webSrc":  "assets/photos/web/20260506_142319.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142319.jpg",
@@ -1572,7 +1642,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-062",
+                       "id":  "foto-064",
                        "file":  "20260506_142352.jpg",
                        "webSrc":  "assets/photos/web/20260506_142352.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142352.jpg",
@@ -1593,7 +1663,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-063",
+                       "id":  "foto-065",
                        "file":  "20260506_142404.jpg",
                        "webSrc":  "assets/photos/web/20260506_142404.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142404.jpg",
@@ -1614,7 +1684,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-064",
+                       "id":  "foto-066",
                        "file":  "20260506_142438.jpg",
                        "webSrc":  "assets/photos/web/20260506_142438.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142438.jpg",
@@ -1635,7 +1705,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-065",
+                       "id":  "foto-067",
                        "file":  "20260506_142449.jpg",
                        "webSrc":  "assets/photos/web/20260506_142449.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142449.jpg",
@@ -1656,7 +1726,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-066",
+                       "id":  "foto-068",
                        "file":  "20260506_142512.jpg",
                        "webSrc":  "assets/photos/web/20260506_142512.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142512.jpg",
@@ -1677,7 +1747,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-067",
+                       "id":  "foto-069",
                        "file":  "20260506_142529.jpg",
                        "webSrc":  "assets/photos/web/20260506_142529.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142529.jpg",
@@ -1698,7 +1768,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-068",
+                       "id":  "foto-070",
                        "file":  "20260506_142543.jpg",
                        "webSrc":  "assets/photos/web/20260506_142543.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142543.jpg",
@@ -1719,7 +1789,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-069",
+                       "id":  "foto-071",
                        "file":  "20260506_142617.jpg",
                        "webSrc":  "assets/photos/web/20260506_142617.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142617.jpg",
@@ -1740,7 +1810,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-070",
+                       "id":  "foto-072",
                        "file":  "20260506_142652.jpg",
                        "webSrc":  "assets/photos/web/20260506_142652.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142652.jpg",
@@ -1761,7 +1831,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-071",
+                       "id":  "foto-073",
                        "file":  "20260506_142705.jpg",
                        "webSrc":  "assets/photos/web/20260506_142705.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142705.jpg",
@@ -1782,7 +1852,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-072",
+                       "id":  "foto-074",
                        "file":  "20260506_142719.jpg",
                        "webSrc":  "assets/photos/web/20260506_142719.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_142719.jpg",
@@ -1803,7 +1873,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-073",
+                       "id":  "foto-075",
                        "file":  "20260506_153821.jpg",
                        "webSrc":  "assets/photos/web/20260506_153821.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_153821.jpg",
@@ -1824,7 +1894,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-074",
+                       "id":  "foto-076",
                        "file":  "20260506_155011.jpg",
                        "webSrc":  "assets/photos/web/20260506_155011.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155011.jpg",
@@ -1845,7 +1915,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-075",
+                       "id":  "foto-077",
                        "file":  "20260506_155520.jpg",
                        "webSrc":  "assets/photos/web/20260506_155520.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155520.jpg",
@@ -1866,7 +1936,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-076",
+                       "id":  "foto-078",
                        "file":  "20260506_155713.jpg",
                        "webSrc":  "assets/photos/web/20260506_155713.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155713.jpg",
@@ -1887,7 +1957,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-077",
+                       "id":  "foto-079",
                        "file":  "20260506_155717.jpg",
                        "webSrc":  "assets/photos/web/20260506_155717.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155717.jpg",
@@ -1908,7 +1978,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-078",
+                       "id":  "foto-080",
                        "file":  "20260506_155720.jpg",
                        "webSrc":  "assets/photos/web/20260506_155720.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155720.jpg",
@@ -1929,7 +1999,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-079",
+                       "id":  "foto-081",
                        "file":  "20260506_155727.jpg",
                        "webSrc":  "assets/photos/web/20260506_155727.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155727.jpg",
@@ -1950,7 +2020,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-080",
+                       "id":  "foto-082",
                        "file":  "20260506_155738.jpg",
                        "webSrc":  "assets/photos/web/20260506_155738.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155738.jpg",
@@ -1971,7 +2041,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-081",
+                       "id":  "foto-083",
                        "file":  "20260506_155751.jpg",
                        "webSrc":  "assets/photos/web/20260506_155751.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155751.jpg",
@@ -1992,7 +2062,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-082",
+                       "id":  "foto-084",
                        "file":  "20260506_155804.jpg",
                        "webSrc":  "assets/photos/web/20260506_155804.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155804.jpg",
@@ -2013,7 +2083,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-083",
+                       "id":  "foto-085",
                        "file":  "20260506_155815.jpg",
                        "webSrc":  "assets/photos/web/20260506_155815.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155815.jpg",
@@ -2034,7 +2104,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-084",
+                       "id":  "foto-086",
                        "file":  "20260506_155827.jpg",
                        "webSrc":  "assets/photos/web/20260506_155827.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155827.jpg",
@@ -2055,7 +2125,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-085",
+                       "id":  "foto-087",
                        "file":  "20260506_155837.jpg",
                        "webSrc":  "assets/photos/web/20260506_155837.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155837.jpg",
@@ -2076,7 +2146,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-086",
+                       "id":  "foto-088",
                        "file":  "20260506_155941.jpg",
                        "webSrc":  "assets/photos/web/20260506_155941.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_155941.jpg",
@@ -2097,7 +2167,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-087",
+                       "id":  "foto-089",
                        "file":  "20260506_160145.jpg",
                        "webSrc":  "assets/photos/web/20260506_160145.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160145.jpg",
@@ -2118,7 +2188,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-088",
+                       "id":  "foto-090",
                        "file":  "20260506_160205.jpg",
                        "webSrc":  "assets/photos/web/20260506_160205.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160205.jpg",
@@ -2139,7 +2209,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-089",
+                       "id":  "foto-091",
                        "file":  "20260506_160300.jpg",
                        "webSrc":  "assets/photos/web/20260506_160300.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160300.jpg",
@@ -2160,7 +2230,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-090",
+                       "id":  "foto-092",
                        "file":  "20260506_160352.jpg",
                        "webSrc":  "assets/photos/web/20260506_160352.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160352.jpg",
@@ -2181,7 +2251,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-091",
+                       "id":  "foto-093",
                        "file":  "20260506_160404.jpg",
                        "webSrc":  "assets/photos/web/20260506_160404.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160404.jpg",
@@ -2202,7 +2272,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-092",
+                       "id":  "foto-094",
                        "file":  "20260506_160430.jpg",
                        "webSrc":  "assets/photos/web/20260506_160430.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160430.jpg",
@@ -2223,7 +2293,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-093",
+                       "id":  "foto-095",
                        "file":  "20260506_160441.jpg",
                        "webSrc":  "assets/photos/web/20260506_160441.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160441.jpg",
@@ -2244,7 +2314,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-094",
+                       "id":  "foto-096",
                        "file":  "20260506_160447.jpg",
                        "webSrc":  "assets/photos/web/20260506_160447.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160447.jpg",
@@ -2265,7 +2335,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-095",
+                       "id":  "foto-097",
                        "file":  "20260506_160458.jpg",
                        "webSrc":  "assets/photos/web/20260506_160458.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160458.jpg",
@@ -2286,7 +2356,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-096",
+                       "id":  "foto-098",
                        "file":  "20260506_160515.jpg",
                        "webSrc":  "assets/photos/web/20260506_160515.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160515.jpg",
@@ -2307,7 +2377,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-097",
+                       "id":  "foto-099",
                        "file":  "20260506_160537.jpg",
                        "webSrc":  "assets/photos/web/20260506_160537.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160537.jpg",
@@ -2328,7 +2398,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-098",
+                       "id":  "foto-100",
                        "file":  "20260506_160558.jpg",
                        "webSrc":  "assets/photos/web/20260506_160558.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160558.jpg",
@@ -2349,7 +2419,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-099",
+                       "id":  "foto-101",
                        "file":  "20260506_160641.jpg",
                        "webSrc":  "assets/photos/web/20260506_160641.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160641.jpg",
@@ -2370,7 +2440,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-100",
+                       "id":  "foto-102",
                        "file":  "20260506_160649.jpg",
                        "webSrc":  "assets/photos/web/20260506_160649.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160649.jpg",
@@ -2391,7 +2461,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-101",
+                       "id":  "foto-103",
                        "file":  "20260506_160721.jpg",
                        "webSrc":  "assets/photos/web/20260506_160721.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160721.jpg",
@@ -2412,7 +2482,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-102",
+                       "id":  "foto-104",
                        "file":  "20260506_160735.jpg",
                        "webSrc":  "assets/photos/web/20260506_160735.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_160735.jpg",
@@ -2433,7 +2503,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-103",
+                       "id":  "foto-105",
                        "file":  "20260506_162250.jpg",
                        "webSrc":  "assets/photos/web/20260506_162250.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162250.jpg",
@@ -2454,7 +2524,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-104",
+                       "id":  "foto-106",
                        "file":  "20260506_162650.jpg",
                        "webSrc":  "assets/photos/web/20260506_162650.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162650.jpg",
@@ -2475,7 +2545,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-105",
+                       "id":  "foto-107",
                        "file":  "20260506_162848.jpg",
                        "webSrc":  "assets/photos/web/20260506_162848.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162848.jpg",
@@ -2496,7 +2566,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-106",
+                       "id":  "foto-108",
                        "file":  "20260506_162857.jpg",
                        "webSrc":  "assets/photos/web/20260506_162857.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162857.jpg",
@@ -2517,7 +2587,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-107",
+                       "id":  "foto-109",
                        "file":  "20260506_162904.jpg",
                        "webSrc":  "assets/photos/web/20260506_162904.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162904.jpg",
@@ -2538,7 +2608,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-108",
+                       "id":  "foto-110",
                        "file":  "20260506_162915.jpg",
                        "webSrc":  "assets/photos/web/20260506_162915.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162915.jpg",
@@ -2559,7 +2629,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-109",
+                       "id":  "foto-111",
                        "file":  "20260506_162922.jpg",
                        "webSrc":  "assets/photos/web/20260506_162922.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162922.jpg",
@@ -2580,7 +2650,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-110",
+                       "id":  "foto-112",
                        "file":  "20260506_162929.jpg",
                        "webSrc":  "assets/photos/web/20260506_162929.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162929.jpg",
@@ -2601,7 +2671,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-111",
+                       "id":  "foto-113",
                        "file":  "20260506_162935.jpg",
                        "webSrc":  "assets/photos/web/20260506_162935.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162935.jpg",
@@ -2622,7 +2692,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-112",
+                       "id":  "foto-114",
                        "file":  "20260506_162943.jpg",
                        "webSrc":  "assets/photos/web/20260506_162943.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162943.jpg",
@@ -2643,7 +2713,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-113",
+                       "id":  "foto-115",
                        "file":  "20260506_162950.jpg",
                        "webSrc":  "assets/photos/web/20260506_162950.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162950.jpg",
@@ -2664,7 +2734,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-114",
+                       "id":  "foto-116",
                        "file":  "20260506_162953.jpg",
                        "webSrc":  "assets/photos/web/20260506_162953.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_162953.jpg",
@@ -2685,7 +2755,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-115",
+                       "id":  "foto-117",
                        "file":  "20260506_163022.jpg",
                        "webSrc":  "assets/photos/web/20260506_163022.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_163022.jpg",
@@ -2706,7 +2776,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-116",
+                       "id":  "foto-118",
                        "file":  "20260506_170348.jpg",
                        "webSrc":  "assets/photos/web/20260506_170348.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170348.jpg",
@@ -2727,7 +2797,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-117",
+                       "id":  "foto-119",
                        "file":  "20260506_170457.jpg",
                        "webSrc":  "assets/photos/web/20260506_170457.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170457.jpg",
@@ -2748,7 +2818,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-118",
+                       "id":  "foto-120",
                        "file":  "20260506_170553.jpg",
                        "webSrc":  "assets/photos/web/20260506_170553.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170553.jpg",
@@ -2769,7 +2839,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-119",
+                       "id":  "foto-121",
                        "file":  "20260506_170630.jpg",
                        "webSrc":  "assets/photos/web/20260506_170630.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170630.jpg",
@@ -2790,7 +2860,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-120",
+                       "id":  "foto-122",
                        "file":  "20260506_170749.jpg",
                        "webSrc":  "assets/photos/web/20260506_170749.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170749.jpg",
@@ -2811,7 +2881,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-121",
+                       "id":  "foto-123",
                        "file":  "20260506_170843.jpg",
                        "webSrc":  "assets/photos/web/20260506_170843.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260506_170843.jpg",
@@ -2832,7 +2902,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-122",
+                       "id":  "foto-124",
                        "file":  "20260507_060609.jpg",
                        "webSrc":  "assets/photos/web/20260507_060609.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_060609.jpg",
@@ -2853,7 +2923,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-06"
                    },
                    {
-                       "id":  "foto-123",
+                       "id":  "foto-125",
                        "file":  "20260507_094656.jpg",
                        "webSrc":  "assets/photos/web/20260507_094656.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_094656.jpg",
@@ -2874,7 +2944,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-124",
+                       "id":  "foto-126",
                        "file":  "20260507_094816.jpg",
                        "webSrc":  "assets/photos/web/20260507_094816.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_094816.jpg",
@@ -2895,7 +2965,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-125",
+                       "id":  "foto-127",
                        "file":  "20260507_095420.jpg",
                        "webSrc":  "assets/photos/web/20260507_095420.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095420.jpg",
@@ -2916,7 +2986,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-126",
+                       "id":  "foto-128",
                        "file":  "20260507_095536.jpg",
                        "webSrc":  "assets/photos/web/20260507_095536.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095536.jpg",
@@ -2937,7 +3007,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-127",
+                       "id":  "foto-129",
                        "file":  "20260507_095728.jpg",
                        "webSrc":  "assets/photos/web/20260507_095728.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095728.jpg",
@@ -2958,7 +3028,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-128",
+                       "id":  "foto-130",
                        "file":  "20260507_095739.jpg",
                        "webSrc":  "assets/photos/web/20260507_095739.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_095739.jpg",
@@ -2979,7 +3049,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-129",
+                       "id":  "foto-131",
                        "file":  "20260507_104733.jpg",
                        "webSrc":  "assets/photos/web/20260507_104733.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_104733.jpg",
@@ -3000,7 +3070,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-130",
+                       "id":  "foto-132",
                        "file":  "20260507_140800.jpg",
                        "webSrc":  "assets/photos/web/20260507_140800.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_140800.jpg",
@@ -3021,7 +3091,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-131",
+                       "id":  "foto-133",
                        "file":  "20260507_140809.jpg",
                        "webSrc":  "assets/photos/web/20260507_140809.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_140809.jpg",
@@ -3042,7 +3112,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-132",
+                       "id":  "foto-134",
                        "file":  "20260507_141830.jpg",
                        "webSrc":  "assets/photos/web/20260507_141830.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_141830.jpg",
@@ -3063,7 +3133,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-133",
+                       "id":  "foto-135",
                        "file":  "20260507_141835.jpg",
                        "webSrc":  "assets/photos/web/20260507_141835.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_141835.jpg",
@@ -3084,7 +3154,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-134",
+                       "id":  "foto-136",
                        "file":  "20260507_143748.jpg",
                        "webSrc":  "assets/photos/web/20260507_143748.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_143748.jpg",
@@ -3105,7 +3175,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-135",
+                       "id":  "foto-137",
                        "file":  "20260507_145227.jpg",
                        "webSrc":  "assets/photos/web/20260507_145227.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145227.jpg",
@@ -3126,7 +3196,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-136",
+                       "id":  "foto-138",
                        "file":  "20260507_145242.jpg",
                        "webSrc":  "assets/photos/web/20260507_145242.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145242.jpg",
@@ -3147,7 +3217,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-137",
+                       "id":  "foto-139",
                        "file":  "20260507_145358.jpg",
                        "webSrc":  "assets/photos/web/20260507_145358.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145358.jpg",
@@ -3168,7 +3238,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-138",
+                       "id":  "foto-140",
                        "file":  "20260507_145409.jpg",
                        "webSrc":  "assets/photos/web/20260507_145409.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145409.jpg",
@@ -3189,7 +3259,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-139",
+                       "id":  "foto-141",
                        "file":  "20260507_145428.jpg",
                        "webSrc":  "assets/photos/web/20260507_145428.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145428.jpg",
@@ -3210,7 +3280,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-140",
+                       "id":  "foto-142",
                        "file":  "20260507_145542.jpg",
                        "webSrc":  "assets/photos/web/20260507_145542.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145542.jpg",
@@ -3231,7 +3301,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-141",
+                       "id":  "foto-143",
                        "file":  "20260507_145547.jpg",
                        "webSrc":  "assets/photos/web/20260507_145547.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145547.jpg",
@@ -3252,7 +3322,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-142",
+                       "id":  "foto-144",
                        "file":  "20260507_145556.jpg",
                        "webSrc":  "assets/photos/web/20260507_145556.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_145556.jpg",
@@ -3273,7 +3343,7 @@ window.EXPEDICAO_DATA = {
                        "chapterId":  "dia-07"
                    },
                    {
-                       "id":  "foto-143",
+                       "id":  "foto-145",
                        "file":  "20260507_174359.jpg",
                        "webSrc":  "assets/photos/web/20260507_174359.jpg",
                        "thumbSrc":  "assets/photos/thumb/20260507_174359.jpg",

@@ -113,26 +113,26 @@
       "id": "dia-05",
       "number": 5,
       "dayLabel": "Dia 5 · 05/05/2026",
-      "title": "Pausa no Velho Chico: enoturismo em Petrolina",
-      "subtitle": "Petrolina (PE) · Rio São Francisco e vinhos do semiárido",
+      "title": "Pausa no Velho Chico: enoturismo em Petrolina e Lagoa Grande",
+      "subtitle": "Petrolina & Lagoa Grande (PE) · Villa Garziera e Vinícola Rio Sol",
       "phase": "travessia",
       "color": "#0369a1",
       "routeLegId": null,
-      "mapCenter": [-9.3891, -40.5027],
-      "mapZoom": 11,
-      "siteIds": [],
-      "dateFilter": null,
-      "distanceLabel": "Estadia local · Circuito Petrolina (PE)",
+      "mapCenter": [-9.0801, -40.1216],
+      "mapZoom": 10,
+      "siteIds": ["enoturismo-sao-francisco"],
+      "dateFilter": "2026-05-05",
+      "distanceLabel": "Estadia local · Circuito Petrolina / Lagoa Grande (PE)",
       "overnight": "Petrolina (PE)",
-      "statusBadge": "Planejado / Estadia Urbana",
-      "statusType": "planned",
-      "narrative": "Depois de mais de 1.800 quilômetros somados entre o Planalto Central e o submédio São Francisco, o quinto dia funciona como respiro no coração de Pernambuco. Petrolina oferece o encontro singular entre o clima semiárido e a irrigação frutícola que fez brotar vinhedos produtivos sob o sol equatorial.\n\nOs locais salvos em 'Planos de viagem' desenham o roteiro de descanso e enoturismo na cidade: hospedagem prevista no Nobile Suites Del Rio, de frente para o rio; almoço na Churrascaria Bela Vista; e visitas à Villa Garziera e à Loja Vinícola Santa Maria – Rio Sol.\n\nNão há fotografias geocodificadas registradas nesta data no acervo analisado, mantendo o dia documentado como pausa planejada de descanso e abastecimento antes da subida definitiva para a Serra da Capivara.",
+      "statusBadge": "Confirmado por Fotos",
+      "statusType": "confirmed",
+      "narrative": "Depois de mais de 1.800 quilômetros somados entre o Planalto Central e o submédio São Francisco, o quinto dia funciona como respiro no coração de Pernambuco. Entre Petrolina e Lagoa Grande, o encontro singular entre o clima semiárido e a irrigação frutícola fez brotar vinhedos produtivos sob o sol equatorial — capazes de alcançar de duas a duas safras e meia por ano.\n\nO roteiro de enoturismo previsto em 'Planos de viagem' foi confirmado em duas fotografias incorporadas após a revisão do acervo (sem GPS original, situadas por referência regional em Lagoa Grande, PE). O dia incluiu a degustação na Villa Garziera — com os rótulos Rio Valley Brut e Garziera Chardonnay & Chenin Blanc 2025 (IP Vale do São Francisco) — e a visita à sala de barricas da Vinícola Santa Maria — Rio Sol, na Fazenda Planaltino.\n\nAliada à base prevista no Nobile Suites Del Rio, às margens do Velho Chico, a pausa une descanso, paisagem irrigada e vitivinicultura tropical antes da subida definitiva para a Serra da Capivara.",
       "highlights": [
-        "Hospedagem prevista no Nobile Suites Del Rio, em Petrolina (PE)",
-        "Circuito enoturístico mapeado: Villa Garziera e Loja Vinícola Santa Maria – Rio Sol",
-        "Intervalo estratégico às margens do Rio São Francisco antes da imersão arqueológica"
+        "05/05 — Degustação na Villa Garziera: Rio Valley Brut e Garziera Chardonnay & Chenin Blanc 2025 (1 foto)",
+        "05/05 — Visita à sala de barricas da Vinícola Santa Maria — Rio Sol, Fazenda Planaltino, Lagoa Grande, PE (1 foto)",
+        "Base de descanso em Petrolina (Nobile Suites Del Rio) antes da imersão arqueológica na Serra da Capivara"
       ],
-      "coverPhoto": null
+      "coverPhoto": "assets/photos/web/20260505_140000_vinicola_rio_sol.jpg"
     },
     {
       "id": "dia-06",
@@ -157,9 +157,9 @@
       "overnight": "Coronel José Dias — Sítio do Mocó (PI)",
       "statusBadge": "Confirmado por GPS · Maratona Antecipada",
       "statusType": "executed",
-      "narrative": "Um dos dias mais intensos — e reveladores — da expedição. Saindo de Petrolina pela BR-235 e BR-324, os viajantes chegam à região da Serra da Capivara antes do previsto e transformam a tarde em uma verdadeira maratona museológica e artesanal, concentrando 117 das 143 fotografias publicadas de toda a viagem.\n\nO primeiro ponto captado pelo GPS é o Acesso ao Sítio João Pimenta (11h57), em São Raimundo Nonato. Na sequência, entre 13h39 e 14h27, 67 fotos percorrem o Museu do Homem Americano, sede da FUMDHAM — incluindo o painel 'Os dados que mudaram a pré-história da América', que explica as datações de carbono-14 e termoluminescência em Pedra Furada e no Caldeirão dos Rodrigues. De lá, em vez de aguardar até o dia 8 de maio conforme o plano original, a visita ao Museu da Natureza, em Coronel José Dias, foi antecipada para 15h38–16h30: 43 fotos exploram sua arquitetura espiralada e a evolução da fauna brasileira, com destaque para o painel de Saturnalia tupiniquim, dinossauro de cerca de 225 milhões de anos.\n\nO fim da tarde ainda rende uma parada preciosa na Cerâmica Serra da Capivara (17h03–17h08, 6 fotos), onde moldes de gesso e peças em barro cru revelam a economia criativa inspirada nas pinturas rupestres. O dia se encerra com o pernoite no Baixão do Ouro Park Hotel, no povoado Sítio do Mocó — hospedagem confirmada pelo registro fotográfico matinal do dia seguinte, às 06h06, no limiar dos grandes paredões.",
+      "narrative": "Um dos dias mais intensos — e reveladores — da expedição. Saindo de Petrolina pela BR-235 e BR-324, os viajantes chegam à região da Serra da Capivara antes do previsto e transformam a tarde em uma verdadeira maratona museológica e artesanal, concentrando 117 das 145 fotografias publicadas de toda a viagem.\n\nO primeiro ponto captado pelo GPS é o Acesso ao Sítio João Pimenta (11h57), em São Raimundo Nonato. Na sequência, entre 13h39 e 14h27, 67 fotos percorrem o Museu do Homem Americano, sede da FUMDHAM — incluindo o painel 'Os dados que mudaram a pré-história da América', que explica as datações de carbono-14 e termoluminescência em Pedra Furada e no Caldeirão dos Rodrigues. De lá, em vez de aguardar até o dia 8 de maio conforme o plano original, a visita ao Museu da Natureza, em Coronel José Dias, foi antecipada para 15h38–16h30: 43 fotos exploram sua arquitetura espiralada e a evolução da fauna brasileira, com destaque para o painel de Saturnalia tupiniquim, dinossauro de cerca de 225 milhões de anos.\n\nO fim da tarde ainda rende uma parada preciosa na Cerâmica Serra da Capivara (17h03–17h08, 6 fotos), onde moldes de gesso e peças em barro cru revelam a economia criativa inspirada nas pinturas rupestres. O dia se encerra com o pernoite no Baixão do Ouro Park Hotel, no povoado Sítio do Mocó — hospedagem confirmada pelo registro fotográfico matinal do dia seguinte, às 06h06, no limiar dos grandes paredões.",
       "highlights": [
-        "117 fotos concentradas em um único dia — 81,8% do acervo publicado",
+        "117 fotos concentradas em um único dia — 80,7% do acervo publicado",
         "13h39–14h27 — Museu do Homem Americano (67 fotos)",
         "15h38–16h30 — Antecipação confirmada do Museu da Natureza (43 fotos, inclui Saturnalia tupiniquim)",
         "17h03–17h08 — Cerâmica Serra da Capivara (6 fotos); pernoite no Baixão do Ouro Park Hotel confirmado às 06h06 de 07/05"
@@ -250,7 +250,7 @@
     }
   ],
   "plannedVsExecuted": {
-    "methodologyNote": "Transparência metodológica: o Google Maps Web exibiu a mensagem 'A Linha do Tempo não está mais disponível em navegadores da Web' (recurso atualmente restrito ao aplicativo no celular). Por isso, o trajeto executado foi reconstruído cruzando quatro fontes verificáveis: (1) a lista 'Planos de viagem' e os locais salvos na conta Google Maps, (2) a geocodificação exata dos 11 clusters GPS presentes em 138 fotos com coordenada original (além de 5 fotos com sítio inferido pela sequência temporal), (3) os registros de data e hora das 143 fotos publicadas (25,45 MiB: 22,98 MiB em versões web e 2,47 MiB em miniaturas) e (4) as distâncias/rotas oficiais do Google Maps combinadas às geometrias rodoviárias OSRM. Todo o acervo passou por revisão visual e curadoria (171 originais → 10 removidas na moderação de adequação etária, qualidade e privacidade → 18 repetidas/similares removidas → 143 fotos únicas; 12 vitrines rotacionadas em 90°); os arquivos JPG publicados não carregam metadados EXIF binários e identificações pessoais ou de aparelho foram omitidas (LGPD). Artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico.",
+    "methodologyNote": "Transparência metodológica: o Google Maps Web exibiu a mensagem 'A Linha do Tempo não está mais disponível em navegadores da Web' (recurso atualmente restrito ao aplicativo no celular). Por isso, o trajeto executado foi reconstruído cruzando quatro fontes verificáveis: (1) a lista 'Planos de viagem' e os locais salvos na conta Google Maps, (2) a geocodificação exata dos 12 sítios (11 clusters GPS presentes em 138 fotos com coordenada original e 7 fotos com sítio inferido ou referência regional), (3) os registros de data e hora das 145 fotos publicadas (25,72 MiB: 23,22 MiB em versões web e 2,51 MiB em miniaturas) e (4) as distâncias/rotas oficiais do Google Maps combinadas às geometrias rodoviárias OSRM. Todo o acervo passou por revisão visual e curadoria (171 originais → 10 removidas na moderação de adequação etária, qualidade e privacidade → 18 repetidas/similares removidas → +2 incorporadas na revisão de 05/05 → 145 fotos únicas; 12 vitrines rotacionadas em 90°); os arquivos JPG publicados não carregam metadados EXIF binários e identificações pessoais ou de aparelho foram omitidas (LGPD). Artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico.",
     "keyDeviations": [
       {
         "id": "dev-1",
@@ -320,10 +320,10 @@
       },
       {
         "day": "05/05",
-        "planned": "Petrolina (PE) · Vinícolas Rio Sol / Villa Garziera / Nobile Del Rio",
-        "executed": "Estadia local sem fotos geocodificadas",
-        "status": "planejado",
-        "source": "Google Maps + Planos de viagem"
+        "planned": "Petrolina & Lagoa Grande (PE) · Vinícolas Rio Sol / Villa Garziera / Nobile Del Rio",
+        "executed": "Degustação na Villa Garziera (Rio Valley Brut e Garziera Chardonnay & Chenin Blanc 2025) e visita à sala de barricas da Vinícola Santa Maria — Rio Sol (2 fotos)",
+        "status": "confirmado",
+        "source": "Fotos (referência regional) + Planos de viagem"
       },
       {
         "day": "06/05",
@@ -443,6 +443,7 @@
     "canions-viana": "Painel de gravuras rupestres incisadas e vestígios de pigmento ocre no arenito estratificado dos Cânions do Viana (Pitombeira, Bom Jesus, PI). Registro às 09h54 de 03/05/2026 — primeiro sítio geocodificado da expedição.",
     "galinhada-claudiana": "Terreiro rural sombreado com cerca de varas e espelho d'água na comunidade Conceição (Bom Jesus, PI), local da parada gastronômica espontânea às 13h24 de 03/05/2026 que substituiu o piquenique previsto.",
     "poco-violeto": "Placa inaugural de 22 de março de 2004 (Dia Mundial da Água) sobre o equipamento de controle de vazão dos poços jorrantes do Vale do Gurguéia, no Poço Violeto (Alvorada do Gurguéia, PI) — desvio matinal de 04/05/2026.",
+    "enoturismo-sao-francisco": "Roteiro de enoturismo tropical em Lagoa Grande (PE), às margens do submédio Rio São Francisco: degustação na Villa Garziera (Rio Valley Brut e Garziera Chardonnay & Chenin Blanc 2025 · IP Vale do São Francisco) e visita à sala de barricas da Vinícola Santa Maria — Rio Sol, na Fazenda Planaltino. Duas fotografias de 05/05/2026 com referência regional (sem GPS original).",
     "acesso-joao-pimenta": "Arbusto florido junto ao muro de pedra no Acesso ao Sítio João Pimenta (São Raimundo Nonato, PI). Registro às 11h57 de 06/05/2026 que marca a chegada antecipada à região da Serra da Capivara.",
     "museu-homem-americano": "Painel expositivo 'Os dados que mudaram a pré-história da América' no Museu do Homem Americano (FUMDHAM, São Raimundo Nonato, PI), detalhando as datações de até 100 mil anos em Pedra Furada e 18.600 anos no Caldeirão dos Rodrigues. Visita de 06/05/2026 (67 fotos). Artefatos e sepultamentos arqueológicos em vitrines integram estritamente o contexto científico e museológico.",
     "museu-natureza": "Painel de Saturnalia tupiniquim — dinossauro de cerca de 225 milhões de anos com fósseis encontrados no Rio Grande do Sul — exibido no Museu da Natureza (Coronel José Dias, PI). Visita antecipada de 08/05 para 06/05/2026 (43 fotos).",

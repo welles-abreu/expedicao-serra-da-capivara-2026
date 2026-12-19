@@ -69,16 +69,16 @@ window.EXPEDICAO_ATTRACTIONS = {
       "location": "Petrolina & Lagoa Grande, PE",
       "subtitle": "A ousadia da vitivinicultura irrigada que produz até duas safras e meia por ano",
       "dateLabel": "04–05/05/2026",
-      "siteId": null,
-      "lat": -9.3891,
-      "lon": -40.5027,
-      "photo": null,
-      "photoAlt": "Sem registro fotográfico geocodificado neste trecho planejado de Petrolina (PE)",
+      "siteId": "enoturismo-sao-francisco",
+      "lat": -9.0801,
+      "lon": -40.1216,
+      "photo": "assets/photos/web/20260505_110000_villa_garziera.jpg",
+      "photoAlt": "Degustação na Villa Garziera, em Lagoa Grande (PE), apresentando os rótulos Rio Valley Brut e Garziera Chardonnay & Chenin Blanc 2025 (IP Vale do São Francisco)",
       "paragraphs": [
         "No submédio do Rio São Francisco, o encontro entre sol constante, solo fértil e irrigação controlada reescreveu a geografia produtiva do sertão pernambucano. Em Petrolina e na vizinha Lagoa Grande, parreirais verdejantes crescem a cerca de 8° a 9° de latitude sul, rompendo a tradição mundial de uma única colheita anual: com o manejo preciso da água, as videiras alcançam de duas safras a duas safras e meia por ano.",
-        "No roteiro de descanso entre o Piauí meridional e a Serra da Capivara, os 'Planos de viagem' da expedição registraram referências icônicas do enoturismo local — como a Rio Sol (Vinícola Santa Maria) e a Villa Garziera — além do Nobile Suites Del Rio às margens do Velho Chico. Como não houve fotografias geocodificadas em 05/05/2026, a etapa integra o mapa e o acervo como parada planejada de descanso e abastecimento."
+        "No roteiro entre o Piauí meridional e a Serra da Capivara, a parada de 05/05/2026 incluiu duas fotografias com referência regional em Lagoa Grande (PE): a degustação na Villa Garziera — com os rótulos Rio Valley Brut e Garziera Chardonnay & Chenin Blanc 2025 (IP Vale do São Francisco) — e a visita à sala de barricas da Vinícola Santa Maria — Rio Sol, na Fazenda Planaltino, além da base planejada no Nobile Suites Del Rio às margens do Velho Chico."
       ],
-      "highlight": "Polo singular de vitivinicultura tropical irrigada no semiárido (2 a 2,5 safras/ano). Etapa registrada como estadia planejada sem fotos GPS."
+      "highlight": "Polo singular de vitivinicultura tropical irrigada no semiárido (2 a 2,5 safras/ano). Confirmado por 2 fotos em Lagoa Grande (PE) com referência regional: Villa Garziera e Vinícola Rio Sol."
     },
     {
       "id": "museu-homem-americano",
@@ -96,7 +96,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Exposição do Museu do Homem Americano (FUMDHAM), em São Raimundo Nonato (PI), parte da visita registrada em 67 fotografias em 06/05/2026",
       "paragraphs": [
         "Fundado em 1998 pela Fundação Museu do Homem Americano (FUMDHAM), o museu materializa décadas de pesquisas conduzidas sob a liderança de Niède Guidon. Seu acervo reúne artefatos líticos lascados, urnas funerárias cerâmicas, reconstituições de sepultamentos e painéis científicos que explicam as datações de carbono-14 e termoluminescência em sítios como Pedra Furada e Caldeirão dos Rodrigues — incluindo peças emblemáticas da pré-história brasileira, como o esqueleto conhecido como Zuzu, datado em cerca de 9.920 anos.",
-        "Na tarde de 06/05/2026, entre 13h39 e 14h27, a expedição registrou 67 fotografias no local — o maior volume individual de todo o acervo de 143 fotos. Os artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico de divulgação do patrimônio histórico."
+        "Na tarde de 06/05/2026, entre 13h39 e 14h27, a expedição registrou 67 fotografias no local — o maior volume individual de todo o acervo de 145 fotos. Os artefatos e sepultamentos arqueológicos em exposição integram estritamente o contexto científico e museológico de divulgação do patrimônio histórico."
       ],
       "highlight": "Criado em 1998 (FUMDHAM): 67 fotos na visita de 06/05/2026, destacando o legado de Niède Guidon, acervo lítico, urnas e o contexto de Zuzu (~9.920 anos)."
     },
@@ -271,16 +271,16 @@ window.EXPEDICAO_ATTRACTIONS = {
       "location": "Petrolina & Lagoa Grande, PE",
       "subtitle": "Irrigated viticulture capable of producing two to two and a half harvests per year",
       "dateLabel": "May 4–5, 2026",
-      "siteId": null,
-      "lat": -9.3891,
-      "lon": -40.5027,
-      "photo": null,
-      "photoAlt": "No geotagged photograph recorded during this planned stay in Petrolina (PE)",
+      "siteId": "enoturismo-sao-francisco",
+      "lat": -9.0801,
+      "lon": -40.1216,
+      "photo": "assets/photos/web/20260505_110000_villa_garziera.jpg",
+      "photoAlt": "Wine tasting at Villa Garziera in Lagoa Grande (PE), featuring Rio Valley Brut and Garziera Chardonnay & Chenin Blanc 2025 (IP Vale do São Francisco)",
       "paragraphs": [
         "In the lower-middle São Francisco River Valley, steady equatorial sunshine, fertile soil, and precision irrigation reshaped the agricultural geography of Pernambuco's backlands. Around Petrolina and neighboring Lagoa Grande, lush vineyards thrive at roughly 8° to 9° south latitude, breaking the global norm of a single annual harvest: carefully managed irrigation lets growers achieve two to two and a half harvests every year.",
-        "As a resting pause between southern Piauí and Serra da Capivara, the expedition's Google Maps 'Travel plans' saved key wine-tourism landmarks — including Rio Sol (Vinícola Santa Maria) and Villa Garziera — alongside riverfront lodging at Nobile Suites Del Rio. Because no geotagged photographs were taken on May 5, 2026, this leg appears on the map as a planned rest and refueling stop."
+        "Along the route between southern Piauí and Serra da Capivara, the May 5, 2026 stop is documented by two regionally referenced photographs in Lagoa Grande (PE): a tasting at Villa Garziera — featuring Rio Valley Brut and Garziera Chardonnay & Chenin Blanc 2025 (IP Vale do São Francisco) — and a visit to the barrel room at Vinícola Santa Maria — Rio Sol (Fazenda Planaltino), complementing the planned riverfront stay at Nobile Suites Del Rio."
       ],
-      "highlight": "Unique tropical irrigated wine region in the semi-arid Northeast (2–2.5 harvests/year). Logged as a planned stay with no GPS photos."
+      "highlight": "Unique tropical irrigated wine region in the semi-arid Northeast (2–2.5 harvests/year). Confirmed by 2 regionally referenced photos in Lagoa Grande (PE): Villa Garziera and Rio Sol Winery."
     },
     {
       "id": "museu-homem-americano",
@@ -298,7 +298,7 @@ window.EXPEDICAO_ATTRACTIONS = {
       "photoAlt": "Exhibition inside the Museum of the American Man (FUMDHAM), São Raimundo Nonato (PI), documented across 67 photographs on May 6, 2026",
       "paragraphs": [
         "Founded in 1998 by the Museum of the American Man Foundation (FUMDHAM), this institution showcases decades of research led by archaeologist Niède Guidon. Its collection brings together flaked stone tools, ceramic funerary urns, burial reconstructions, and scientific panels explaining radiocarbon and thermoluminescence dates from sites like Pedra Furada and Caldeirão dos Rodrigues — including landmark prehistoric remains such as the Zuzu skeleton, dated to roughly 9,920 years ago.",
-        "On the afternoon of May 6, 2026, between 13:39 and 14:27, the expedition captured 67 photographs here — the largest single-site cluster within the 143-photo archive. Displayed artifacts and archaeological burials appear strictly within a scientific and museum-education context."
+        "On the afternoon of May 6, 2026, between 13:39 and 14:27, the expedition captured 67 photographs here — the largest single-site cluster within the 145-photo archive. Displayed artifacts and archaeological burials appear strictly within a scientific and museum-education context."
       ],
       "highlight": "Founded in 1998 (FUMDHAM): 67 photos on May 6, 2026 highlighting Niède Guidon's legacy, lithic artifacts, urns, and the Zuzu context (~9,920 years)."
     },
